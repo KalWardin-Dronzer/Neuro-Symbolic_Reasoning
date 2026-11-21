@@ -1,0 +1,7052 @@
+[
+  {
+    "id": "kqa-val-01694",
+    "question": "Dance is comprised of which performing arts?",
+    "answer": "choreography",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Moulin Rouge!",
+        "relation": "main subject",
+        "object": "dance"
+      },
+      {
+        "id": "F2",
+        "subject": "Channing Tatum",
+        "relation": "occupation",
+        "object": "dance"
+      },
+      {
+        "id": "F3",
+        "subject": "dance",
+        "relation": "has part",
+        "object": "choreography"
+      },
+      {
+        "id": "F4",
+        "subject": "dance",
+        "relation": "IAB code",
+        "object": "203"
+      },
+      {
+        "id": "F5",
+        "subject": "Madonna",
+        "relation": "occupation",
+        "object": "dance"
+      },
+      {
+        "id": "F6",
+        "subject": "Axis",
+        "relation": "has part",
+        "object": "Kingdom of Bulgaria"
+      },
+      {
+        "id": "F7",
+        "subject": "dance",
+        "relation": "PhilPapers topic",
+        "object": "dance"
+      },
+      {
+        "id": "F8",
+        "subject": "dance",
+        "relation": "famous people",
+        "object": "P!nk"
+      }
+    ],
+    "gold_plan": {
+      "start": "dance",
+      "steps": [
+        {
+          "relation": "has part",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3"
+    ]
+  },
+  {
+    "id": "kqa-val-09776",
+    "question": "What is the ISNI of the person educated at DePauw University?",
+    "answer": "0000 0000 5119 3149",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "DePauw University",
+        "relation": "located in the administrative territorial entity",
+        "object": "Indiana"
+      },
+      {
+        "id": "F2",
+        "subject": "DePauw University",
+        "relation": "students count",
+        "object": "2350"
+      },
+      {
+        "id": "F3",
+        "subject": "Ally McBeal",
+        "relation": "cast member",
+        "object": "Scott Adsit"
+      },
+      {
+        "id": "F4",
+        "subject": "Scott Adsit",
+        "relation": "educated at",
+        "object": "DePauw University"
+      },
+      {
+        "id": "F5",
+        "subject": "DePauw University",
+        "relation": "significant event",
+        "object": "mixed-sex education"
+      },
+      {
+        "id": "F6",
+        "subject": "Scott Adsit",
+        "relation": "ISNI",
+        "object": "0000 0000 5119 3149"
+      },
+      {
+        "id": "F7",
+        "subject": "Sal Buscema",
+        "relation": "educated at",
+        "object": "Fiorello H. LaGuardia High School"
+      },
+      {
+        "id": "F8",
+        "subject": "David Zucker",
+        "relation": "ISNI",
+        "object": "0000 0000 4014 9919"
+      }
+    ],
+    "gold_plan": {
+      "start": "DePauw University",
+      "steps": [
+        {
+          "relation": "educated at",
+          "direction": "backward"
+        },
+        {
+          "relation": "ISNI",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4",
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-val-00136",
+    "question": "What is the ISNI of the person that is the screen writer of Lawrence of Arabia?",
+    "answer": "0000 0001 1479 8373",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Lawrence of Arabia",
+        "relation": "film release region",
+        "object": "Italy"
+      },
+      {
+        "id": "F2",
+        "subject": "Robert Bolt",
+        "relation": "date of death",
+        "object": "1995-02-21"
+      },
+      {
+        "id": "F3",
+        "subject": "Lawrence of Arabia",
+        "relation": "nominated for",
+        "object": "Academy Award for Best Film Editing"
+      },
+      {
+        "id": "F4",
+        "subject": "Superman",
+        "relation": "screenwriter",
+        "object": "Mario Puzo"
+      },
+      {
+        "id": "F5",
+        "subject": "Robert Bolt",
+        "relation": "date of birth",
+        "object": "1924-08-15"
+      },
+      {
+        "id": "F6",
+        "subject": "Robert Bolt",
+        "relation": "ISNI",
+        "object": "0000 0001 1479 8373"
+      },
+      {
+        "id": "F7",
+        "subject": "Janis Joplin",
+        "relation": "ISNI",
+        "object": "0000 0000 8086 9937"
+      },
+      {
+        "id": "F8",
+        "subject": "Lawrence of Arabia",
+        "relation": "screenwriter",
+        "object": "Robert Bolt"
+      }
+    ],
+    "gold_plan": {
+      "start": "Lawrence of Arabia",
+      "steps": [
+        {
+          "relation": "screenwriter",
+          "direction": "forward"
+        },
+        {
+          "relation": "ISNI",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F8",
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-val-07975",
+    "question": "For the distributor of Fullmetal Alchemist the Movie: Conqueror of Shamballa, what is the business' Corporate Number (Japan)?",
+    "answer": "6010001034809",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Shochiku",
+        "relation": "Corporate Number (Japan)",
+        "object": "6010001034809"
+      },
+      {
+        "id": "F2",
+        "subject": "Fullmetal Alchemist the Movie: Conqueror of Shamballa",
+        "relation": "title",
+        "object": "劇場版 鋼の錬金術師 シャンバラを征く者"
+      },
+      {
+        "id": "F3",
+        "subject": "Fullmetal Alchemist the Movie: Conqueror of Shamballa",
+        "relation": "country of origin",
+        "object": "Japan"
+      },
+      {
+        "id": "F4",
+        "subject": "Shochiku",
+        "relation": "headquarters location",
+        "object": "Tokyo"
+      },
+      {
+        "id": "F5",
+        "subject": "Tokyo Yakult Swallows",
+        "relation": "Corporate Number (Japan)",
+        "object": "8010401029745"
+      },
+      {
+        "id": "F6",
+        "subject": "Fullmetal Alchemist the Movie: Conqueror of Shamballa",
+        "relation": "distributor",
+        "object": "Shochiku"
+      },
+      {
+        "id": "F7",
+        "subject": "Dallas",
+        "relation": "distributor",
+        "object": "Lorimar Television"
+      },
+      {
+        "id": "F8",
+        "subject": "Fullmetal Alchemist the Movie: Conqueror of Shamballa",
+        "relation": "narrative location",
+        "object": "Munich"
+      }
+    ],
+    "gold_plan": {
+      "start": "Fullmetal Alchemist the Movie: Conqueror of Shamballa",
+      "steps": [
+        {
+          "relation": "distributor",
+          "direction": "forward"
+        },
+        {
+          "relation": "Corporate Number (Japan)",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F6",
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-val-01568",
+    "question": "When was Alan Parsons born?",
+    "answer": "1948-12-20",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Alan Parsons",
+        "relation": "place of birth",
+        "object": "London"
+      },
+      {
+        "id": "F2",
+        "subject": "Walter Brennan",
+        "relation": "date of birth",
+        "object": "1894-07-25"
+      },
+      {
+        "id": "F3",
+        "subject": "Alan Parsons",
+        "relation": "date of birth",
+        "object": "1948-12-20"
+      },
+      {
+        "id": "F4",
+        "subject": "Alan Parsons",
+        "relation": "ISNI",
+        "object": "0000 0000 7828 4294"
+      },
+      {
+        "id": "F5",
+        "subject": "Alan Parsons",
+        "relation": "occupation",
+        "object": "record producer"
+      },
+      {
+        "id": "F6",
+        "subject": "Alan Parsons",
+        "relation": "official website",
+        "object": "http://www.alanparsonsmusic.com"
+      },
+      {
+        "id": "F7",
+        "subject": "Alan Parsons",
+        "relation": "record label",
+        "object": "EMI"
+      },
+      {
+        "id": "F8",
+        "subject": "Alan Parsons",
+        "relation": "country of citizenship",
+        "object": "United Kingdom"
+      }
+    ],
+    "gold_plan": {
+      "start": "Alan Parsons",
+      "steps": [
+        {
+          "relation": "date of birth",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3"
+    ]
+  },
+  {
+    "id": "kqa-val-00082",
+    "question": "What is the Twitter username of the father of Asia Argento?",
+    "answer": "DarioArgento",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Asia Argento",
+        "relation": "occupation",
+        "object": "film producer"
+      },
+      {
+        "id": "F2",
+        "subject": "Dario Argento",
+        "relation": "Twitter username",
+        "object": "DarioArgento"
+      },
+      {
+        "id": "F3",
+        "subject": "Jason Robards",
+        "relation": "father",
+        "object": "Jason Robards"
+      },
+      {
+        "id": "F4",
+        "subject": "xXx",
+        "relation": "cast member",
+        "object": "Asia Argento"
+      },
+      {
+        "id": "F5",
+        "subject": "Asia Argento",
+        "relation": "Instagram username",
+        "object": "asiaargento"
+      },
+      {
+        "id": "F6",
+        "subject": "Pitbull",
+        "relation": "Twitter username",
+        "object": "Pitbull"
+      },
+      {
+        "id": "F7",
+        "subject": "The Phantom of the Opera",
+        "relation": "director",
+        "object": "Dario Argento"
+      },
+      {
+        "id": "F8",
+        "subject": "Asia Argento",
+        "relation": "father",
+        "object": "Dario Argento"
+      }
+    ],
+    "gold_plan": {
+      "start": "Asia Argento",
+      "steps": [
+        {
+          "relation": "father",
+          "direction": "forward"
+        },
+        {
+          "relation": "Twitter username",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F8",
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-val-03939",
+    "question": "Sussex is the work place of which person?",
+    "answer": "Stephen Dillane",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Never Let Me Go",
+        "relation": "narrative location",
+        "object": "Sussex"
+      },
+      {
+        "id": "F2",
+        "subject": "Clive Barker",
+        "relation": "work location",
+        "object": "London"
+      },
+      {
+        "id": "F3",
+        "subject": "Stephen Dillane",
+        "relation": "ethnic group",
+        "object": "English people"
+      },
+      {
+        "id": "F4",
+        "subject": "Stephen Dillane",
+        "relation": "ISNI",
+        "object": "0000 0001 0855 4735"
+      },
+      {
+        "id": "F5",
+        "subject": "Stephen Dillane",
+        "relation": "work location",
+        "object": "Sussex"
+      },
+      {
+        "id": "F6",
+        "subject": "Spike Milligan",
+        "relation": "place of burial",
+        "object": "Sussex"
+      },
+      {
+        "id": "F7",
+        "subject": "Sussex County",
+        "relation": "named after",
+        "object": "Sussex"
+      },
+      {
+        "id": "F8",
+        "subject": "Stephen Dillane",
+        "relation": "place of birth",
+        "object": "Kensington"
+      }
+    ],
+    "gold_plan": {
+      "start": "Sussex",
+      "steps": [
+        {
+          "relation": "work location",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F5"
+    ]
+  },
+  {
+    "id": "kqa-val-02491",
+    "question": "Which language is officially used by Bangalore?",
+    "answer": "Kannada",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Kannada",
+        "relation": "number of speakers",
+        "object": "43506272"
+      },
+      {
+        "id": "F2",
+        "subject": "Burkina Faso",
+        "relation": "official language",
+        "object": "French"
+      },
+      {
+        "id": "F3",
+        "subject": "Bangalore",
+        "relation": "licence plate code",
+        "object": "KA 41"
+      },
+      {
+        "id": "F4",
+        "subject": "Kamal Haasan",
+        "relation": "languages spoken, written or signed",
+        "object": "Kannada"
+      },
+      {
+        "id": "F5",
+        "subject": "Bangalore",
+        "relation": "country",
+        "object": "India"
+      },
+      {
+        "id": "F6",
+        "subject": "Feroz Khan",
+        "relation": "place of birth",
+        "object": "Bangalore"
+      },
+      {
+        "id": "F7",
+        "subject": "Bangalore",
+        "relation": "official language",
+        "object": "Kannada"
+      },
+      {
+        "id": "F8",
+        "subject": "Kannada",
+        "relation": "ISO 639-2 code",
+        "object": "kan"
+      }
+    ],
+    "gold_plan": {
+      "start": "Bangalore",
+      "steps": [
+        {
+          "relation": "official language",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-10610",
+    "question": "What body fluid comprises blood plasma as a component?",
+    "answer": "blood",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Jonas Brothers",
+        "relation": "has part",
+        "object": "Kevin Jonas"
+      },
+      {
+        "id": "F2",
+        "subject": "blood plasma",
+        "relation": "UMLS CUI",
+        "object": "C0032105"
+      },
+      {
+        "id": "F3",
+        "subject": "blood",
+        "relation": "TA98 Latin term",
+        "object": "sanguis"
+      },
+      {
+        "id": "F4",
+        "subject": "blood",
+        "relation": "has part",
+        "object": "blood plasma"
+      },
+      {
+        "id": "F5",
+        "subject": "Spanish Empire",
+        "relation": "continent",
+        "object": "Africa"
+      },
+      {
+        "id": "F6",
+        "subject": "blood plasma",
+        "relation": "has part",
+        "object": "glucose"
+      },
+      {
+        "id": "F7",
+        "subject": "serum",
+        "relation": "part of",
+        "object": "blood"
+      },
+      {
+        "id": "F8",
+        "subject": "blood",
+        "relation": "UMLS CUI",
+        "object": "C0005767"
+      }
+    ],
+    "gold_plan": {
+      "start": "blood plasma",
+      "steps": [
+        {
+          "relation": "has part",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4"
+    ]
+  },
+  {
+    "id": "kqa-val-00093",
+    "question": "What year did the school that educated Mickey Rourke start?",
+    "answer": "1969",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Angelina Jolie",
+        "relation": "educated at",
+        "object": "Lee Strasberg Theatre and Film Institute"
+      },
+      {
+        "id": "F2",
+        "subject": "Hugo Friedhofer",
+        "relation": "educated at",
+        "object": "University of California, Berkeley"
+      },
+      {
+        "id": "F3",
+        "subject": "Mickey Rourke",
+        "relation": "educated at",
+        "object": "Lee Strasberg Theatre and Film Institute"
+      },
+      {
+        "id": "F4",
+        "subject": "Lee Strasberg Theatre and Film Institute",
+        "relation": "inception",
+        "object": "1969"
+      },
+      {
+        "id": "F5",
+        "subject": "Sony Pictures",
+        "relation": "inception",
+        "object": "1991"
+      },
+      {
+        "id": "F6",
+        "subject": "Mickey Rourke",
+        "relation": "nickname",
+        "object": "Sir Eddy Cook / Le cendrier humain"
+      },
+      {
+        "id": "F7",
+        "subject": "Rosario Dawson",
+        "relation": "educated at",
+        "object": "Lee Strasberg Theatre and Film Institute"
+      },
+      {
+        "id": "F8",
+        "subject": "Mickey Rourke",
+        "relation": "date of birth",
+        "object": "1952-09-16"
+      }
+    ],
+    "gold_plan": {
+      "start": "Mickey Rourke",
+      "steps": [
+        {
+          "relation": "educated at",
+          "direction": "forward"
+        },
+        {
+          "relation": "inception",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3",
+      "F4"
+    ]
+  },
+  {
+    "id": "kqa-val-10314",
+    "question": "What is the short name of the Guns N' Roses' record label?",
+    "answer": "Geffen",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Newfoundland and Labrador",
+        "relation": "short name",
+        "object": "N.L."
+      },
+      {
+        "id": "F2",
+        "subject": "Axl Rose",
+        "relation": "member of",
+        "object": "Guns N’ Roses"
+      },
+      {
+        "id": "F3",
+        "subject": "John Lennon",
+        "relation": "record label",
+        "object": "Geffen Records"
+      },
+      {
+        "id": "F4",
+        "subject": "Duff McKagan",
+        "relation": "member of",
+        "object": "Guns N’ Roses"
+      },
+      {
+        "id": "F5",
+        "subject": "Geffen Records",
+        "relation": "short name",
+        "object": "Geffen"
+      },
+      {
+        "id": "F6",
+        "subject": "Art Garfunkel",
+        "relation": "record label",
+        "object": "Columbia Records"
+      },
+      {
+        "id": "F7",
+        "subject": "Robbie Robertson",
+        "relation": "record label",
+        "object": "Geffen Records"
+      },
+      {
+        "id": "F8",
+        "subject": "Guns N’ Roses",
+        "relation": "record label",
+        "object": "Geffen Records"
+      }
+    ],
+    "gold_plan": {
+      "start": "Guns N’ Roses",
+      "steps": [
+        {
+          "relation": "record label",
+          "direction": "forward"
+        },
+        {
+          "relation": "short name",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F8",
+      "F5"
+    ]
+  },
+  {
+    "id": "kqa-val-11472",
+    "question": "What is Evan Rachel Wood's Twitter username?",
+    "answer": "evanrachelwood",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Evan Rachel Wood",
+        "relation": "CANTIC-ID",
+        "object": "a10943006"
+      },
+      {
+        "id": "F2",
+        "subject": "Evan Rachel Wood",
+        "relation": "Twitter username",
+        "object": "evanrachelwood"
+      },
+      {
+        "id": "F3",
+        "subject": "Evan Rachel Wood",
+        "relation": "ISNI",
+        "object": "0000 0001 2124 7836"
+      },
+      {
+        "id": "F4",
+        "subject": "The Missing",
+        "relation": "cast member",
+        "object": "Evan Rachel Wood"
+      },
+      {
+        "id": "F5",
+        "subject": "Evan Rachel Wood",
+        "relation": "nominated for",
+        "object": "Screen Actors Guild Award for Outstanding Performance by a Female Actor in a Leading Role"
+      },
+      {
+        "id": "F6",
+        "subject": "Evan Rachel Wood",
+        "relation": "name in native language",
+        "object": "Evan Rachel Wood"
+      },
+      {
+        "id": "F7",
+        "subject": "Evan Rachel Wood",
+        "relation": "country of citizenship",
+        "object": "United States of America"
+      },
+      {
+        "id": "F8",
+        "subject": "National Baseball Hall of Fame and Museum",
+        "relation": "Twitter username",
+        "object": "Baseballhall"
+      }
+    ],
+    "gold_plan": {
+      "start": "Evan Rachel Wood",
+      "steps": [
+        {
+          "relation": "Twitter username",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-val-00680",
+    "question": "What is the Twitter username of the association football club whose headquarters location is Monterrey?",
+    "answer": "Rayados",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Club de Fútbol Monterrey",
+        "relation": "Twitter username",
+        "object": "Rayados"
+      },
+      {
+        "id": "F2",
+        "subject": "Club de Fútbol Monterrey",
+        "relation": "inception",
+        "object": "1945-01-01"
+      },
+      {
+        "id": "F3",
+        "subject": "Mexico City",
+        "relation": "twinned administrative body",
+        "object": "Monterrey"
+      },
+      {
+        "id": "F4",
+        "subject": "Club de Fútbol Monterrey",
+        "relation": "country",
+        "object": "Mexico"
+      },
+      {
+        "id": "F5",
+        "subject": "Monterrey",
+        "relation": "inception",
+        "object": "1596-09-20"
+      },
+      {
+        "id": "F6",
+        "subject": "Joss Stone",
+        "relation": "Twitter username",
+        "object": "jossstone"
+      },
+      {
+        "id": "F7",
+        "subject": "Club de Fútbol Monterrey",
+        "relation": "headquarters location",
+        "object": "Monterrey"
+      },
+      {
+        "id": "F8",
+        "subject": "Origin Systems",
+        "relation": "headquarters location",
+        "object": "Austin"
+      }
+    ],
+    "gold_plan": {
+      "start": "Monterrey",
+      "steps": [
+        {
+          "relation": "headquarters location",
+          "direction": "backward"
+        },
+        {
+          "relation": "Twitter username",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7",
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-val-05336",
+    "question": "What is the Stack Exchange tag for video?",
+    "answer": "https://stackoverflow.com/tags/video",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Android",
+        "relation": "Stack Exchange tag",
+        "object": "https://stackoverflow.com/tags/android"
+      },
+      {
+        "id": "F2",
+        "subject": "anemia",
+        "relation": "ICD-9-CM",
+        "object": "285.8"
+      },
+      {
+        "id": "F3",
+        "subject": "South Korea",
+        "relation": "UNDP country code",
+        "object": "ROK"
+      },
+      {
+        "id": "F4",
+        "subject": "massively multiplayer online game",
+        "relation": "OLAC video game genre vocabulary",
+        "object": "1047"
+      },
+      {
+        "id": "F5",
+        "subject": "Ernest Rutherford",
+        "relation": "Dictionary of New Zealand Biography",
+        "object": "3r37"
+      },
+      {
+        "id": "F6",
+        "subject": "Jesus Christ",
+        "relation": "feast day",
+        "object": "Christmas"
+      },
+      {
+        "id": "F7",
+        "subject": "video",
+        "relation": "Stack Exchange tag",
+        "object": "https://stackoverflow.com/tags/video"
+      },
+      {
+        "id": "F8",
+        "subject": "United States presidential election, 2008",
+        "relation": "office contested",
+        "object": "President of the United States"
+      }
+    ],
+    "gold_plan": {
+      "start": "video",
+      "steps": [
+        {
+          "relation": "Stack Exchange tag",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-06013",
+    "question": "What is the Munzinger IBA for the person who founded Geffen Records?",
+    "answer": "00000020265",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Neil Young",
+        "relation": "record label",
+        "object": "Geffen Records"
+      },
+      {
+        "id": "F2",
+        "subject": "Slash",
+        "relation": "record label",
+        "object": "Geffen Records"
+      },
+      {
+        "id": "F3",
+        "subject": "David Geffen",
+        "relation": "Munzinger IBA",
+        "object": "00000020265"
+      },
+      {
+        "id": "F4",
+        "subject": "Alan Bates",
+        "relation": "Munzinger IBA",
+        "object": "00000020717"
+      },
+      {
+        "id": "F5",
+        "subject": "David Geffen",
+        "relation": "found",
+        "object": "Geffen Records"
+      },
+      {
+        "id": "F6",
+        "subject": "Joni Mitchell",
+        "relation": "record label",
+        "object": "Geffen Records"
+      },
+      {
+        "id": "F7",
+        "subject": "Sean Combs",
+        "relation": "found",
+        "object": "Bad Boy Records"
+      },
+      {
+        "id": "F8",
+        "subject": "David Geffen",
+        "relation": "educated at",
+        "object": "University of Texas at Austin"
+      }
+    ],
+    "gold_plan": {
+      "start": "Geffen Records",
+      "steps": [
+        {
+          "relation": "found",
+          "direction": "backward"
+        },
+        {
+          "relation": "Munzinger IBA",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F5",
+      "F3"
+    ]
+  },
+  {
+    "id": "kqa-val-11112",
+    "question": "What is the official website of the United States city that is an administrative division of Dutchess County?",
+    "answer": "http://www.cityofpoughkeepsie.com/",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Hereford United F.C.",
+        "relation": "official website",
+        "object": "http://www.herefordunited.co.uk/"
+      },
+      {
+        "id": "F2",
+        "subject": "Colorado",
+        "relation": "contains administrative territorial entity",
+        "object": "Weld County"
+      },
+      {
+        "id": "F3",
+        "subject": "Columbia County",
+        "relation": "shares border with",
+        "object": "Dutchess County"
+      },
+      {
+        "id": "F4",
+        "subject": "Dutchess County",
+        "relation": "population",
+        "object": "297162"
+      },
+      {
+        "id": "F5",
+        "subject": "Dutchess County",
+        "relation": "contains administrative territorial entity",
+        "object": "Poughkeepsie"
+      },
+      {
+        "id": "F6",
+        "subject": "Poughkeepsie",
+        "relation": "native label",
+        "object": "Poughkeepsie"
+      },
+      {
+        "id": "F7",
+        "subject": "Poughkeepsie",
+        "relation": "postal code",
+        "object": "12601–12604"
+      },
+      {
+        "id": "F8",
+        "subject": "Poughkeepsie",
+        "relation": "official website",
+        "object": "http://www.cityofpoughkeepsie.com/"
+      }
+    ],
+    "gold_plan": {
+      "start": "Dutchess County",
+      "steps": [
+        {
+          "relation": "contains administrative territorial entity",
+          "direction": "forward"
+        },
+        {
+          "relation": "official website",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F5",
+      "F8"
+    ]
+  },
+  {
+    "id": "kqa-val-10478",
+    "question": "Which public company has the legal-form of business and is a subsidiary of Sony Interactive Entertainment?",
+    "answer": "public limited company",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Warner Bros.",
+        "relation": "subsidiary",
+        "object": "Regency Enterprises"
+      },
+      {
+        "id": "F2",
+        "subject": "Sony Interactive Entertainment",
+        "relation": "subsidiary",
+        "object": "SCE Studio Liverpool"
+      },
+      {
+        "id": "F3",
+        "subject": "public limited company",
+        "relation": "country",
+        "object": "Ireland"
+      },
+      {
+        "id": "F4",
+        "subject": "Codemasters",
+        "relation": "legal form",
+        "object": "public limited company"
+      },
+      {
+        "id": "F5",
+        "subject": "Virgin Group",
+        "relation": "legal form",
+        "object": "public limited company"
+      },
+      {
+        "id": "F6",
+        "subject": "Spider-Man",
+        "relation": "publisher",
+        "object": "Sony Interactive Entertainment"
+      },
+      {
+        "id": "F7",
+        "subject": "SCE Studio Liverpool",
+        "relation": "parent organization",
+        "object": "Sony Interactive Entertainment"
+      },
+      {
+        "id": "F8",
+        "subject": "SCE Studio Liverpool",
+        "relation": "legal form",
+        "object": "public limited company"
+      }
+    ],
+    "gold_plan": {
+      "start": "Sony Interactive Entertainment",
+      "steps": [
+        {
+          "relation": "subsidiary",
+          "direction": "forward"
+        },
+        {
+          "relation": "legal form",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2",
+      "F8"
+    ]
+  },
+  {
+    "id": "kqa-val-02479",
+    "question": "What cemetery was John F. Seitz buried at?",
+    "answer": "Holy Cross Cemetery",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Mack Sennett",
+        "relation": "place of burial",
+        "object": "Holy Cross Cemetery"
+      },
+      {
+        "id": "F2",
+        "subject": "Norman Foster",
+        "relation": "place of burial",
+        "object": "Holy Cross Cemetery"
+      },
+      {
+        "id": "F3",
+        "subject": "Sullivan's Travels",
+        "relation": "director of photography",
+        "object": "John F. Seitz"
+      },
+      {
+        "id": "F4",
+        "subject": "Holy Cross Cemetery",
+        "relation": "time of earliest written record",
+        "object": "1939"
+      },
+      {
+        "id": "F5",
+        "subject": "Lon Chaney",
+        "relation": "place of burial",
+        "object": "Forest Lawn Memorial Park"
+      },
+      {
+        "id": "F6",
+        "subject": "John F. Seitz",
+        "relation": "nominated for",
+        "object": "Academy Award for Best Cinematography"
+      },
+      {
+        "id": "F7",
+        "subject": "Rosalind Russell",
+        "relation": "place of burial",
+        "object": "Holy Cross Cemetery"
+      },
+      {
+        "id": "F8",
+        "subject": "John F. Seitz",
+        "relation": "place of burial",
+        "object": "Holy Cross Cemetery"
+      }
+    ],
+    "gold_plan": {
+      "start": "John F. Seitz",
+      "steps": [
+        {
+          "relation": "place of burial",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F8"
+    ]
+  },
+  {
+    "id": "kqa-val-05487",
+    "question": "Amitabh Bachchan studied at the university affiliated with which college?",
+    "answer": "St. Stephen's College",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Abhishek Bachchan",
+        "relation": "father",
+        "object": "Amitabh Bachchan"
+      },
+      {
+        "id": "F2",
+        "subject": "Dave Goelz",
+        "relation": "educated at",
+        "object": "Art Center College of Design"
+      },
+      {
+        "id": "F3",
+        "subject": "Harvard Business School",
+        "relation": "affiliation",
+        "object": "Harvard University"
+      },
+      {
+        "id": "F4",
+        "subject": "University of Delhi",
+        "relation": "country",
+        "object": "India"
+      },
+      {
+        "id": "F5",
+        "subject": "Amitabh Bachchan",
+        "relation": "educated at",
+        "object": "University of Delhi"
+      },
+      {
+        "id": "F6",
+        "subject": "University of Delhi",
+        "relation": "nickname",
+        "object": "DU"
+      },
+      {
+        "id": "F7",
+        "subject": "St. Stephen's College",
+        "relation": "affiliation",
+        "object": "University of Delhi"
+      },
+      {
+        "id": "F8",
+        "subject": "St. Stephen's College",
+        "relation": "inception",
+        "object": "1881"
+      }
+    ],
+    "gold_plan": {
+      "start": "Amitabh Bachchan",
+      "steps": [
+        {
+          "relation": "educated at",
+          "direction": "forward"
+        },
+        {
+          "relation": "affiliation",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F5",
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-04382",
+    "question": "Which vocal academic discipline is associated with Damon Albarn?",
+    "answer": "baritone",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Roy Orbison",
+        "relation": "voice type",
+        "object": "baritone"
+      },
+      {
+        "id": "F2",
+        "subject": "Dick Van Dyke",
+        "relation": "voice type",
+        "object": "baritone"
+      },
+      {
+        "id": "F3",
+        "subject": "Damon Albarn",
+        "relation": "voice type",
+        "object": "baritone"
+      },
+      {
+        "id": "F4",
+        "subject": "Nick Cave",
+        "relation": "voice type",
+        "object": "baritone"
+      },
+      {
+        "id": "F5",
+        "subject": "Damon Albarn",
+        "relation": "ISNI",
+        "object": "0000 0001 0875 4251"
+      },
+      {
+        "id": "F6",
+        "subject": "melodica",
+        "relation": "famous people",
+        "object": "Damon Albarn"
+      },
+      {
+        "id": "F7",
+        "subject": "Damon Albarn",
+        "relation": "instrument",
+        "object": "melodica"
+      },
+      {
+        "id": "F8",
+        "subject": "Iggy Pop",
+        "relation": "voice type",
+        "object": "baritone"
+      }
+    ],
+    "gold_plan": {
+      "start": "Damon Albarn",
+      "steps": [
+        {
+          "relation": "voice type",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3"
+    ]
+  },
+  {
+    "id": "kqa-val-03593",
+    "question": "What is Eddie Vedder's record label?",
+    "answer": "J Records",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Pink Floyd",
+        "relation": "record label",
+        "object": "EMI"
+      },
+      {
+        "id": "F2",
+        "subject": "J Records",
+        "relation": "official website",
+        "object": "http://www.jrecords.com"
+      },
+      {
+        "id": "F3",
+        "subject": "Eddie Vedder",
+        "relation": "instrument",
+        "object": "ukulele"
+      },
+      {
+        "id": "F4",
+        "subject": "Eddie Vedder",
+        "relation": "ISNI",
+        "object": "0000 0001 1471 0124"
+      },
+      {
+        "id": "F5",
+        "subject": "Eddie Vedder",
+        "relation": "record label",
+        "object": "J Records"
+      },
+      {
+        "id": "F6",
+        "subject": "Clive Davis",
+        "relation": "found",
+        "object": "J Records"
+      },
+      {
+        "id": "F7",
+        "subject": "J Records",
+        "relation": "country",
+        "object": "United States of America"
+      },
+      {
+        "id": "F8",
+        "subject": "Into the Wild",
+        "relation": "performer",
+        "object": "Eddie Vedder"
+      }
+    ],
+    "gold_plan": {
+      "start": "Eddie Vedder",
+      "steps": [
+        {
+          "relation": "record label",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F5"
+    ]
+  },
+  {
+    "id": "kqa-val-00344",
+    "question": "Which person was born in Coral Gables?",
+    "answer": "Mimi Rogers",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "University of Miami",
+        "relation": "located in the administrative territorial entity",
+        "object": "Coral Gables"
+      },
+      {
+        "id": "F2",
+        "subject": "Coral Gables",
+        "relation": "country",
+        "object": "United States of America"
+      },
+      {
+        "id": "F3",
+        "subject": "Coral Gables",
+        "relation": "official website",
+        "object": "http://www.coralgables.com/"
+      },
+      {
+        "id": "F4",
+        "subject": "Coral Gables",
+        "relation": "twinned administrative body",
+        "object": "Pisa"
+      },
+      {
+        "id": "F5",
+        "subject": "Mimi Rogers",
+        "relation": "place of birth",
+        "object": "Coral Gables"
+      },
+      {
+        "id": "F6",
+        "subject": "The Doors",
+        "relation": "cast member",
+        "object": "Mimi Rogers"
+      },
+      {
+        "id": "F7",
+        "subject": "Michael Kahn",
+        "relation": "place of birth",
+        "object": "Brooklyn"
+      },
+      {
+        "id": "F8",
+        "subject": "Mimi Rogers",
+        "relation": "ISNI",
+        "object": "0000 0000 8130 7100"
+      }
+    ],
+    "gold_plan": {
+      "start": "Coral Gables",
+      "steps": [
+        {
+          "relation": "place of birth",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F5"
+    ]
+  },
+  {
+    "id": "kqa-val-06652",
+    "question": "When was Urbana created?",
+    "answer": "1833",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Urbana",
+        "relation": "population",
+        "object": "42014"
+      },
+      {
+        "id": "F2",
+        "subject": "Urbana",
+        "relation": "located in the administrative territorial entity",
+        "object": "Champaign County"
+      },
+      {
+        "id": "F3",
+        "subject": "Urbana",
+        "relation": "inception",
+        "object": "1833"
+      },
+      {
+        "id": "F4",
+        "subject": "Urbana",
+        "relation": "capital of",
+        "object": "Champaign County"
+      },
+      {
+        "id": "F5",
+        "subject": "Urbana",
+        "relation": "postal code",
+        "object": "61801"
+      },
+      {
+        "id": "F6",
+        "subject": "Jay Bennett",
+        "relation": "place of death",
+        "object": "Urbana"
+      },
+      {
+        "id": "F7",
+        "subject": "Urbana",
+        "relation": "country",
+        "object": "United States of America"
+      },
+      {
+        "id": "F8",
+        "subject": "Reliance Entertainment",
+        "relation": "inception",
+        "object": "2005-01-01"
+      }
+    ],
+    "gold_plan": {
+      "start": "Urbana",
+      "steps": [
+        {
+          "relation": "inception",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3"
+    ]
+  },
+  {
+    "id": "kqa-val-03918",
+    "question": "What is the work period start of the person who attended Scottish Church College?",
+    "answer": "1976",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Michael Cimino",
+        "relation": "educated at",
+        "object": "Michigan State University"
+      },
+      {
+        "id": "F2",
+        "subject": "Robert Evans",
+        "relation": "work period (start)",
+        "object": "1957"
+      },
+      {
+        "id": "F3",
+        "subject": "Scottish Church College",
+        "relation": "country",
+        "object": "India"
+      },
+      {
+        "id": "F4",
+        "subject": "Mithun Chakraborty",
+        "relation": "educated at",
+        "object": "University of Calcutta"
+      },
+      {
+        "id": "F5",
+        "subject": "Mithun Chakraborty",
+        "relation": "work period (start)",
+        "object": "1976"
+      },
+      {
+        "id": "F6",
+        "subject": "Mithun Chakraborty",
+        "relation": "place of birth",
+        "object": "Kolkata"
+      },
+      {
+        "id": "F7",
+        "subject": "Mithun Chakraborty",
+        "relation": "educated at",
+        "object": "Scottish Church College"
+      },
+      {
+        "id": "F8",
+        "subject": "Mithun Chakraborty",
+        "relation": "languages spoken, written or signed",
+        "object": "Urdu"
+      }
+    ],
+    "gold_plan": {
+      "start": "Scottish Church College",
+      "steps": [
+        {
+          "relation": "educated at",
+          "direction": "backward"
+        },
+        {
+          "relation": "work period (start)",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7",
+      "F5"
+    ]
+  },
+  {
+    "id": "kqa-val-04681",
+    "question": "Which war precedes the Third Crusade?",
+    "answer": "Second Crusade",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Third Crusade",
+        "relation": "end time",
+        "object": "1192"
+      },
+      {
+        "id": "F2",
+        "subject": "Second Crusade",
+        "relation": "participant",
+        "object": "Holy Roman Empire"
+      },
+      {
+        "id": "F3",
+        "subject": "Third Crusade",
+        "relation": "start time",
+        "object": "1189"
+      },
+      {
+        "id": "F4",
+        "subject": "Second Crusade",
+        "relation": "participant",
+        "object": "Denmark"
+      },
+      {
+        "id": "F5",
+        "subject": "Second Crusade",
+        "relation": "location",
+        "object": "Egypt"
+      },
+      {
+        "id": "F6",
+        "subject": "64th Academy Awards",
+        "relation": "follows",
+        "object": "63rd Academy Awards"
+      },
+      {
+        "id": "F7",
+        "subject": "Third Crusade",
+        "relation": "follows",
+        "object": "Second Crusade"
+      },
+      {
+        "id": "F8",
+        "subject": "Second Crusade",
+        "relation": "participant",
+        "object": "Kingdom of Portugal"
+      }
+    ],
+    "gold_plan": {
+      "start": "Third Crusade",
+      "steps": [
+        {
+          "relation": "follows",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-08615",
+    "question": "Nicholas Tse is cast in which visual artwork?",
+    "answer": "Bodyguards and Assassins",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Bodyguards and Assassins",
+        "relation": "filming location",
+        "object": "Shanghai"
+      },
+      {
+        "id": "F2",
+        "subject": "Bodyguards and Assassins",
+        "relation": "nominated for",
+        "object": "Hong Kong Film Award for Best Film"
+      },
+      {
+        "id": "F3",
+        "subject": "Cinderella",
+        "relation": "cast member",
+        "object": "Bernadette Peters"
+      },
+      {
+        "id": "F4",
+        "subject": "Bodyguards and Assassins",
+        "relation": "nominated for",
+        "object": "Hong Kong Film Award for Best New Performer"
+      },
+      {
+        "id": "F5",
+        "subject": "Nicholas Tse",
+        "relation": "country of citizenship",
+        "object": "People's Republic of China"
+      },
+      {
+        "id": "F6",
+        "subject": "Nicholas Tse",
+        "relation": "country of citizenship",
+        "object": "Canada"
+      },
+      {
+        "id": "F7",
+        "subject": "Bodyguards and Assassins",
+        "relation": "cast member",
+        "object": "Nicholas Tse"
+      },
+      {
+        "id": "F8",
+        "subject": "Bodyguards and Assassins",
+        "relation": "nominated for",
+        "object": "Hong Kong Film Award for Best Supporting Actor"
+      }
+    ],
+    "gold_plan": {
+      "start": "Nicholas Tse",
+      "steps": [
+        {
+          "relation": "cast member",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-09924",
+    "question": "What is the IPI name number for Frank Loesser?",
+    "answer": "00018339583",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Frank Loesser",
+        "relation": "ISNI",
+        "object": "0000 0000 8118 776X"
+      },
+      {
+        "id": "F2",
+        "subject": "George Frideric Handel",
+        "relation": "IPI name number",
+        "object": "00013146331"
+      },
+      {
+        "id": "F3",
+        "subject": "Frank Loesser",
+        "relation": "official website",
+        "object": "http://www.frankloesser.com/"
+      },
+      {
+        "id": "F4",
+        "subject": "Celebrity",
+        "relation": "composer",
+        "object": "Frank Loesser"
+      },
+      {
+        "id": "F5",
+        "subject": "Frank Loesser",
+        "relation": "date of birth",
+        "object": "1910-06-29"
+      },
+      {
+        "id": "F6",
+        "subject": "Frank Loesser",
+        "relation": "IPI name number",
+        "object": "00018339583"
+      },
+      {
+        "id": "F7",
+        "subject": "Academy Award for Best Original Song",
+        "relation": "winner",
+        "object": "Frank Loesser"
+      },
+      {
+        "id": "F8",
+        "subject": "Guys and Dolls",
+        "relation": "composer",
+        "object": "Frank Loesser"
+      }
+    ],
+    "gold_plan": {
+      "start": "Frank Loesser",
+      "steps": [
+        {
+          "relation": "IPI name number",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-val-00414",
+    "question": "What is PopCap Games' inception time?",
+    "answer": "2000",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "PopCap Games",
+        "relation": "location of formation",
+        "object": "Seattle"
+      },
+      {
+        "id": "F2",
+        "subject": "PopCap Games",
+        "relation": "parent organization",
+        "object": "Electronic Arts"
+      },
+      {
+        "id": "F3",
+        "subject": "Electronic Arts",
+        "relation": "subsidiary",
+        "object": "PopCap Games"
+      },
+      {
+        "id": "F4",
+        "subject": "PopCap Games",
+        "relation": "headquarters location",
+        "object": "Seattle"
+      },
+      {
+        "id": "F5",
+        "subject": "PopCap Games",
+        "relation": "country",
+        "object": "United States of America"
+      },
+      {
+        "id": "F6",
+        "subject": "PopCap Games",
+        "relation": "official website",
+        "object": "http://www.popcap.com/"
+      },
+      {
+        "id": "F7",
+        "subject": "PopCap Games",
+        "relation": "inception",
+        "object": "2000"
+      },
+      {
+        "id": "F8",
+        "subject": "Def Leppard",
+        "relation": "inception",
+        "object": "1977"
+      }
+    ],
+    "gold_plan": {
+      "start": "PopCap Games",
+      "steps": [
+        {
+          "relation": "inception",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-11153",
+    "question": "When was a university, headquartered in Allahabad, established ?",
+    "answer": "1887",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Allahabad University",
+        "relation": "headquarters location",
+        "object": "Allahabad"
+      },
+      {
+        "id": "F2",
+        "subject": "David Grisman",
+        "relation": "instrument",
+        "object": "Allahabad"
+      },
+      {
+        "id": "F3",
+        "subject": "Alameda County",
+        "relation": "inception",
+        "object": "1853-03-25"
+      },
+      {
+        "id": "F4",
+        "subject": "Allahabad University",
+        "relation": "inception",
+        "object": "1887"
+      },
+      {
+        "id": "F5",
+        "subject": "Lehigh University",
+        "relation": "headquarters location",
+        "object": "Bethlehem"
+      },
+      {
+        "id": "F6",
+        "subject": "Allahabad University",
+        "relation": "ISNI",
+        "object": "0000 0001 0213 924X"
+      },
+      {
+        "id": "F7",
+        "subject": "Allahabad",
+        "relation": "official website",
+        "object": "http://allahabad.nic.in/"
+      },
+      {
+        "id": "F8",
+        "subject": "Allahabad",
+        "relation": "postal code",
+        "object": "211001"
+      }
+    ],
+    "gold_plan": {
+      "start": "Allahabad",
+      "steps": [
+        {
+          "relation": "headquarters location",
+          "direction": "backward"
+        },
+        {
+          "relation": "inception",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1",
+      "F4"
+    ]
+  },
+  {
+    "id": "kqa-val-06312",
+    "question": "Which award did Rickey Henderson receive?",
+    "answer": "National Baseball Hall of Fame and Museum",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Snow White and the Seven Dwarfs",
+        "relation": "award received",
+        "object": "National Film Registry"
+      },
+      {
+        "id": "F2",
+        "subject": "National Baseball Hall of Fame and Museum",
+        "relation": "Twitter username",
+        "object": "Baseballhall"
+      },
+      {
+        "id": "F3",
+        "subject": "Rickey Henderson",
+        "relation": "award received",
+        "object": "National Baseball Hall of Fame and Museum"
+      },
+      {
+        "id": "F4",
+        "subject": "Rickey Henderson",
+        "relation": "member of sports team",
+        "object": "Seattle Mariners"
+      },
+      {
+        "id": "F5",
+        "subject": "National Baseball Hall of Fame and Museum",
+        "relation": "Instagram username",
+        "object": "baseballhall"
+      },
+      {
+        "id": "F6",
+        "subject": "Jackie Robinson",
+        "relation": "award received",
+        "object": "National Baseball Hall of Fame and Museum"
+      },
+      {
+        "id": "F7",
+        "subject": "Rickey Henderson",
+        "relation": "member of sports team",
+        "object": "Toronto Blue Jays"
+      },
+      {
+        "id": "F8",
+        "subject": "Rickey Henderson",
+        "relation": "place of birth",
+        "object": "Chicago"
+      }
+    ],
+    "gold_plan": {
+      "start": "Rickey Henderson",
+      "steps": [
+        {
+          "relation": "award received",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3"
+    ]
+  },
+  {
+    "id": "kqa-val-11052",
+    "question": "What film comes after Shanghai Noon?",
+    "answer": "Shanghai Knights",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Shanghai Noon",
+        "relation": "cast member",
+        "object": "Jackie Chan"
+      },
+      {
+        "id": "F2",
+        "subject": "Shanghai Knights",
+        "relation": "filming location",
+        "object": "Czech Republic"
+      },
+      {
+        "id": "F3",
+        "subject": "Shanghai Noon",
+        "relation": "exploitation visa number",
+        "object": "100251"
+      },
+      {
+        "id": "F4",
+        "subject": "Terminator 2: Judgment Day",
+        "relation": "follows",
+        "object": "The Terminator"
+      },
+      {
+        "id": "F5",
+        "subject": "Shanghai Noon",
+        "relation": "composer",
+        "object": "Randy Edelman"
+      },
+      {
+        "id": "F6",
+        "subject": "Shanghai Knights",
+        "relation": "title",
+        "object": "Shanghai Knights"
+      },
+      {
+        "id": "F7",
+        "subject": "Shanghai Knights",
+        "relation": "follows",
+        "object": "Shanghai Noon"
+      },
+      {
+        "id": "F8",
+        "subject": "Shanghai Knights",
+        "relation": "nominated for",
+        "object": "MTV Movie Award for Best Fight"
+      }
+    ],
+    "gold_plan": {
+      "start": "Shanghai Noon",
+      "steps": [
+        {
+          "relation": "follows",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-09481",
+    "question": "What is Jackson Browne's ISNI?",
+    "answer": "0000 0000 7827 2285",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Jackson Browne",
+        "relation": "country of citizenship",
+        "object": "United States of America"
+      },
+      {
+        "id": "F2",
+        "subject": "soft rock",
+        "relation": "famous people",
+        "object": "Jackson Browne"
+      },
+      {
+        "id": "F3",
+        "subject": "Jackson Browne",
+        "relation": "record label",
+        "object": "Asylum Records"
+      },
+      {
+        "id": "F4",
+        "subject": "Peter Cook",
+        "relation": "ISNI",
+        "object": "0000 0000 5181 5331"
+      },
+      {
+        "id": "F5",
+        "subject": "Jackson Browne",
+        "relation": "award received",
+        "object": "Rock and Roll Hall of Fame"
+      },
+      {
+        "id": "F6",
+        "subject": "country rock",
+        "relation": "famous people",
+        "object": "Jackson Browne"
+      },
+      {
+        "id": "F7",
+        "subject": "Jackson Browne",
+        "relation": "ISNI",
+        "object": "0000 0000 7827 2285"
+      },
+      {
+        "id": "F8",
+        "subject": "Jackson Browne",
+        "relation": "place of birth",
+        "object": "Heidelberg"
+      }
+    ],
+    "gold_plan": {
+      "start": "Jackson Browne",
+      "steps": [
+        {
+          "relation": "ISNI",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-06463",
+    "question": "What is the official website Ajith Kumar?",
+    "answer": "http://www.ajiththeactor.com/",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Hannibal",
+        "relation": "official website",
+        "object": "http://www.nbc.com/hannibal/"
+      },
+      {
+        "id": "F2",
+        "subject": "Ajith Kumar",
+        "relation": "date of birth",
+        "object": "1971-05-01"
+      },
+      {
+        "id": "F3",
+        "subject": "Ajith Kumar",
+        "relation": "residence",
+        "object": "Chennai"
+      },
+      {
+        "id": "F4",
+        "subject": "Newfoundland",
+        "relation": "perimeter",
+        "object": "4800 kilometre"
+      },
+      {
+        "id": "F5",
+        "subject": "Trondheim",
+        "relation": "Norwegian municipality number",
+        "object": "1601"
+      },
+      {
+        "id": "F6",
+        "subject": "Ajith Kumar",
+        "relation": "official website",
+        "object": "http://www.ajiththeactor.com/"
+      },
+      {
+        "id": "F7",
+        "subject": "Ajith Kumar",
+        "relation": "country of citizenship",
+        "object": "India"
+      },
+      {
+        "id": "F8",
+        "subject": "Ajith Kumar",
+        "relation": "ISNI",
+        "object": "0000 0001 1871 3189"
+      }
+    ],
+    "gold_plan": {
+      "start": "Ajith Kumar",
+      "steps": [
+        {
+          "relation": "official website",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-val-04828",
+    "question": "Eastern Kentucky University goes by which name on Giphy ?",
+    "answer": "eku",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Eastern Kentucky University",
+        "relation": "Giphy username",
+        "object": "eku"
+      },
+      {
+        "id": "F2",
+        "subject": "Eastern Kentucky University",
+        "relation": "official website",
+        "object": "http://www.eku.edu"
+      },
+      {
+        "id": "F3",
+        "subject": "Eastern Kentucky University",
+        "relation": "inception",
+        "object": "1874"
+      },
+      {
+        "id": "F4",
+        "subject": "Eastern Kentucky University",
+        "relation": "ISNI",
+        "object": "0000 0001 0150 9587"
+      },
+      {
+        "id": "F5",
+        "subject": "Michael Bolton",
+        "relation": "Giphy username",
+        "object": "michaelbolton"
+      },
+      {
+        "id": "F6",
+        "subject": "Eastern Kentucky University",
+        "relation": "Twitter username",
+        "object": "EKUStories"
+      },
+      {
+        "id": "F7",
+        "subject": "Eastern Kentucky University",
+        "relation": "DOI prefix",
+        "object": "10.26681"
+      },
+      {
+        "id": "F8",
+        "subject": "Eastern Kentucky University",
+        "relation": "country",
+        "object": "United States of America"
+      }
+    ],
+    "gold_plan": {
+      "start": "Eastern Kentucky University",
+      "steps": [
+        {
+          "relation": "Giphy username",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-val-03281",
+    "question": "What is the Amazon author page for F.Scott Fitzgerald?",
+    "answer": "B000AQ0J28",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "F. Scott Fitzgerald",
+        "relation": "medical condition",
+        "object": "bipolar disorder"
+      },
+      {
+        "id": "F2",
+        "subject": "F. Scott Fitzgerald",
+        "relation": "Libris-URI",
+        "object": "sq46672b0d63qwc"
+      },
+      {
+        "id": "F3",
+        "subject": "The Great Gatsby",
+        "relation": "screenwriter",
+        "object": "F. Scott Fitzgerald"
+      },
+      {
+        "id": "F4",
+        "subject": "Winston Churchill",
+        "relation": "Amazon author page",
+        "object": "B000APW3RS"
+      },
+      {
+        "id": "F5",
+        "subject": "F. Scott Fitzgerald",
+        "relation": "date of death",
+        "object": "1940-12-21"
+      },
+      {
+        "id": "F6",
+        "subject": "The Curious Case of Benjamin Button",
+        "relation": "after a work by",
+        "object": "F. Scott Fitzgerald"
+      },
+      {
+        "id": "F7",
+        "subject": "F. Scott Fitzgerald",
+        "relation": "Amazon author page",
+        "object": "B000AQ0J28"
+      },
+      {
+        "id": "F8",
+        "subject": "F. Scott Fitzgerald",
+        "relation": "manner of death",
+        "object": "natural causes"
+      }
+    ],
+    "gold_plan": {
+      "start": "F. Scott Fitzgerald",
+      "steps": [
+        {
+          "relation": "Amazon author page",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-09851",
+    "question": "When was the organization that belongs to the allegiance of Adolf Hitler dissolved?",
+    "answer": "1945-01-01",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Adolf Hitler",
+        "relation": "nickname",
+        "object": "Bohemian Corporal"
+      },
+      {
+        "id": "F2",
+        "subject": "Waffen-SS",
+        "relation": "dissolved, abolished or demolished",
+        "object": "1945-01-01"
+      },
+      {
+        "id": "F3",
+        "subject": "Waffen-SS",
+        "relation": "inception",
+        "object": "1933-03-01"
+      },
+      {
+        "id": "F4",
+        "subject": "Waffen-SS",
+        "relation": "allegiance",
+        "object": "Adolf Hitler"
+      },
+      {
+        "id": "F5",
+        "subject": "William Tecumseh Sherman",
+        "relation": "allegiance",
+        "object": "United States of America"
+      },
+      {
+        "id": "F6",
+        "subject": "World War II",
+        "relation": "has cause",
+        "object": "Adolf Hitler"
+      },
+      {
+        "id": "F7",
+        "subject": "GT Interactive Software",
+        "relation": "dissolved, abolished or demolished",
+        "object": "1999"
+      },
+      {
+        "id": "F8",
+        "subject": "Adolf Hitler",
+        "relation": "work location",
+        "object": "Vienna"
+      }
+    ],
+    "gold_plan": {
+      "start": "Adolf Hitler",
+      "steps": [
+        {
+          "relation": "allegiance",
+          "direction": "backward"
+        },
+        {
+          "relation": "dissolved, abolished or demolished",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4",
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-val-00023",
+    "question": "What is the IPTC Newscode of the sport of Johnny Yong Bosch?",
+    "answer": "mediatopic/20000969",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "judo",
+        "relation": "IPTC Newscode",
+        "object": "mediatopic/20000969"
+      },
+      {
+        "id": "F2",
+        "subject": "Johnny Yong Bosch",
+        "relation": "sport",
+        "object": "judo"
+      },
+      {
+        "id": "F3",
+        "subject": "1. FC Kaiserslautern",
+        "relation": "sport",
+        "object": "association football"
+      },
+      {
+        "id": "F4",
+        "subject": "photography",
+        "relation": "IPTC Newscode",
+        "object": "subjectcode/01013000"
+      },
+      {
+        "id": "F5",
+        "subject": "Johnny Yong Bosch",
+        "relation": "country for sport",
+        "object": "United States of America"
+      },
+      {
+        "id": "F6",
+        "subject": "Bleach: Memories of Nobody",
+        "relation": "cast member",
+        "object": "Johnny Yong Bosch"
+      },
+      {
+        "id": "F7",
+        "subject": "Clube de Regatas do Flamengo",
+        "relation": "sport",
+        "object": "judo"
+      },
+      {
+        "id": "F8",
+        "subject": "indie rock",
+        "relation": "famous people",
+        "object": "Johnny Yong Bosch"
+      }
+    ],
+    "gold_plan": {
+      "start": "Johnny Yong Bosch",
+      "steps": [
+        {
+          "relation": "sport",
+          "direction": "forward"
+        },
+        {
+          "relation": "IPTC Newscode",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2",
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-val-01179",
+    "question": "The General Electric founder is a member of which association?",
+    "answer": "American Philosophical Society",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Kiribati",
+        "relation": "member of",
+        "object": "African, Caribbean and Pacific Group of States"
+      },
+      {
+        "id": "F2",
+        "subject": "General Electric",
+        "relation": "employees",
+        "object": "313000"
+      },
+      {
+        "id": "F3",
+        "subject": "General Electric",
+        "relation": "employees",
+        "object": "295000"
+      },
+      {
+        "id": "F4",
+        "subject": "American Philosophical Society",
+        "relation": "founded by",
+        "object": "Benjamin Franklin"
+      },
+      {
+        "id": "F5",
+        "subject": "Warner Music Group",
+        "relation": "founded by",
+        "object": "Warner Bros."
+      },
+      {
+        "id": "F6",
+        "subject": "Thomas Alva Edison",
+        "relation": "CANTIC-ID",
+        "object": "a10583488"
+      },
+      {
+        "id": "F7",
+        "subject": "Thomas Alva Edison",
+        "relation": "member of",
+        "object": "American Philosophical Society"
+      },
+      {
+        "id": "F8",
+        "subject": "General Electric",
+        "relation": "founded by",
+        "object": "Thomas Alva Edison"
+      }
+    ],
+    "gold_plan": {
+      "start": "General Electric",
+      "steps": [
+        {
+          "relation": "founded by",
+          "direction": "forward"
+        },
+        {
+          "relation": "member of",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F8",
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-03169",
+    "question": "When was the release of the software license published by Apache Software Foundation?",
+    "answer": "1995",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Superman Returns",
+        "relation": "publisher",
+        "object": "Electronic Arts"
+      },
+      {
+        "id": "F2",
+        "subject": "Apache License",
+        "relation": "official website",
+        "object": "https://www.apache.org/licenses/"
+      },
+      {
+        "id": "F3",
+        "subject": "The Best Exotic Marigold Hotel",
+        "relation": "publication date",
+        "object": "2011-11-30"
+      },
+      {
+        "id": "F4",
+        "subject": "Apache Software Foundation",
+        "relation": "GitHub username",
+        "object": "apache"
+      },
+      {
+        "id": "F5",
+        "subject": "Apache Software Foundation",
+        "relation": "ACM Classification Code (2012)",
+        "object": "10011263"
+      },
+      {
+        "id": "F6",
+        "subject": "Apache Software Foundation",
+        "relation": "Twitter username",
+        "object": "TheASF"
+      },
+      {
+        "id": "F7",
+        "subject": "Apache License",
+        "relation": "publication date",
+        "object": "1995"
+      },
+      {
+        "id": "F8",
+        "subject": "Apache License",
+        "relation": "publisher",
+        "object": "Apache Software Foundation"
+      }
+    ],
+    "gold_plan": {
+      "start": "Apache Software Foundation",
+      "steps": [
+        {
+          "relation": "publisher",
+          "direction": "backward"
+        },
+        {
+          "relation": "publication date",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F8",
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-04986",
+    "question": "When was Radio Days published?",
+    "answer": "1987-01-01",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Radio Days",
+        "relation": "cast member",
+        "object": "Jeff Daniels"
+      },
+      {
+        "id": "F2",
+        "subject": "Radio Days",
+        "relation": "publication date",
+        "object": "1987-01-01"
+      },
+      {
+        "id": "F3",
+        "subject": "Big Miracle",
+        "relation": "publication date",
+        "object": "2012-02-16"
+      },
+      {
+        "id": "F4",
+        "subject": "Radio Days",
+        "relation": "cast member",
+        "object": "Wallace Shawn"
+      },
+      {
+        "id": "F5",
+        "subject": "Radio Days",
+        "relation": "duration",
+        "object": "84 minute"
+      },
+      {
+        "id": "F6",
+        "subject": "Radio Days",
+        "relation": "cast member",
+        "object": "Danny Aiello"
+      },
+      {
+        "id": "F7",
+        "subject": "Radio Days",
+        "relation": "nominated for",
+        "object": "Academy Award for Best Writing, Original Screenplay"
+      },
+      {
+        "id": "F8",
+        "subject": "Radio Days",
+        "relation": "cast member",
+        "object": "William H. Macy"
+      }
+    ],
+    "gold_plan": {
+      "start": "Radio Days",
+      "steps": [
+        {
+          "relation": "publication date",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-val-07700",
+    "question": "When was Sal Buscema's sibling born?",
+    "answer": "1927-12-11",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "John Buscema",
+        "relation": "cause of death",
+        "object": "cancer"
+      },
+      {
+        "id": "F2",
+        "subject": "Curly Howard",
+        "relation": "sibling",
+        "object": "Shemp Howard"
+      },
+      {
+        "id": "F3",
+        "subject": "John Buscema",
+        "relation": "date of birth",
+        "object": "1927-12-11"
+      },
+      {
+        "id": "F4",
+        "subject": "John Buscema",
+        "relation": "sibling",
+        "object": "Sal Buscema"
+      },
+      {
+        "id": "F5",
+        "subject": "John Buscema",
+        "relation": "ISNI",
+        "object": "0000 0001 0884 6455"
+      },
+      {
+        "id": "F6",
+        "subject": "Virginia Madsen",
+        "relation": "date of birth",
+        "object": "1961-09-11"
+      },
+      {
+        "id": "F7",
+        "subject": "John Buscema",
+        "relation": "manner of death",
+        "object": "natural causes"
+      },
+      {
+        "id": "F8",
+        "subject": "Sal Buscema",
+        "relation": "place of birth",
+        "object": "Brooklyn"
+      }
+    ],
+    "gold_plan": {
+      "start": "Sal Buscema",
+      "steps": [
+        {
+          "relation": "sibling",
+          "direction": "backward"
+        },
+        {
+          "relation": "date of birth",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4",
+      "F3"
+    ]
+  },
+  {
+    "id": "kqa-val-01751",
+    "question": "Which website officially represents Jimmy Van Heusen?",
+    "answer": "http://www.jimmyvanheusen.com",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Jimmy Van Heusen",
+        "relation": "occupation",
+        "object": "pianist"
+      },
+      {
+        "id": "F2",
+        "subject": "Jimmy Van Heusen",
+        "relation": "date of birth",
+        "object": "1913-01-26"
+      },
+      {
+        "id": "F3",
+        "subject": "Jimmy Van Heusen",
+        "relation": "award received",
+        "object": "36th Academy Awards"
+      },
+      {
+        "id": "F4",
+        "subject": "Jimmy Van Heusen",
+        "relation": "official website",
+        "object": "http://www.jimmyvanheusen.com"
+      },
+      {
+        "id": "F5",
+        "subject": "Jimmy Van Heusen",
+        "relation": "place of death",
+        "object": "Rancho Mirage"
+      },
+      {
+        "id": "F6",
+        "subject": "Jimmy Van Heusen",
+        "relation": "educated at",
+        "object": "Syracuse University"
+      },
+      {
+        "id": "F7",
+        "subject": "Jimmy Van Heusen",
+        "relation": "award received",
+        "object": "32nd Academy Awards"
+      },
+      {
+        "id": "F8",
+        "subject": "Carroll County",
+        "relation": "official website",
+        "object": "http://www.carr.org"
+      }
+    ],
+    "gold_plan": {
+      "start": "Jimmy Van Heusen",
+      "steps": [
+        {
+          "relation": "official website",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4"
+    ]
+  },
+  {
+    "id": "kqa-val-04466",
+    "question": "What is the local dialing code of the ocunty town that is the formation location of Marillion?",
+    "answer": "01296",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Buckinghamshire",
+        "relation": "capital",
+        "object": "Aylesbury"
+      },
+      {
+        "id": "F2",
+        "subject": "Aylesbury",
+        "relation": "country",
+        "object": "United Kingdom"
+      },
+      {
+        "id": "F3",
+        "subject": "Marillion",
+        "relation": "genre",
+        "object": "neo-progressive rock"
+      },
+      {
+        "id": "F4",
+        "subject": "Marillion",
+        "relation": "location of formation",
+        "object": "Aylesbury"
+      },
+      {
+        "id": "F5",
+        "subject": "Microsoft",
+        "relation": "location of formation",
+        "object": "Albuquerque"
+      },
+      {
+        "id": "F6",
+        "subject": "Aylesbury",
+        "relation": "local dialing code",
+        "object": "01296"
+      },
+      {
+        "id": "F7",
+        "subject": "Aylesbury",
+        "relation": "OS grid reference",
+        "object": "SP818138"
+      },
+      {
+        "id": "F8",
+        "subject": "Grants Pass",
+        "relation": "local dialing code",
+        "object": "458"
+      }
+    ],
+    "gold_plan": {
+      "start": "Marillion",
+      "steps": [
+        {
+          "relation": "location of formation",
+          "direction": "forward"
+        },
+        {
+          "relation": "local dialing code",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4",
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-val-02392",
+    "question": "What is the ISNI of the person who is the spouse of Johnny Cash?",
+    "answer": "0000 0000 7293 9018",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Johnny Cash",
+        "relation": "spouse",
+        "object": "June Carter Cash"
+      },
+      {
+        "id": "F2",
+        "subject": "Ava Gardner",
+        "relation": "spouse",
+        "object": "Frank Sinatra"
+      },
+      {
+        "id": "F3",
+        "subject": "Walk the Line",
+        "relation": "characters",
+        "object": "June Carter Cash"
+      },
+      {
+        "id": "F4",
+        "subject": "Walk the Line",
+        "relation": "characters",
+        "object": "Johnny Cash"
+      },
+      {
+        "id": "F5",
+        "subject": "Johnny Cash",
+        "relation": "date of birth",
+        "object": "1932-02-26"
+      },
+      {
+        "id": "F6",
+        "subject": "University of Northern Colorado",
+        "relation": "ISNI",
+        "object": "0000 0001 2097 3086"
+      },
+      {
+        "id": "F7",
+        "subject": "June Carter Cash",
+        "relation": "ISNI",
+        "object": "0000 0000 7293 9018"
+      },
+      {
+        "id": "F8",
+        "subject": "June Carter Cash",
+        "relation": "spouse",
+        "object": "Johnny Cash"
+      }
+    ],
+    "gold_plan": {
+      "start": "Johnny Cash",
+      "steps": [
+        {
+          "relation": "spouse",
+          "direction": "forward"
+        },
+        {
+          "relation": "ISNI",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1",
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-01732",
+    "question": "How long was The Virgin Suicides?",
+    "answer": "97 minute",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "The Virgin Suicides",
+        "relation": "genre",
+        "object": "film based on literature"
+      },
+      {
+        "id": "F2",
+        "subject": "The Virgin Suicides",
+        "relation": "cast member",
+        "object": "Kathleen Turner"
+      },
+      {
+        "id": "F3",
+        "subject": "The Virgin Suicides",
+        "relation": "duration",
+        "object": "97 minute"
+      },
+      {
+        "id": "F4",
+        "subject": "The Virgin Suicides",
+        "relation": "film release region",
+        "object": "United States of America"
+      },
+      {
+        "id": "F5",
+        "subject": "The Virgin Suicides",
+        "relation": "cast member",
+        "object": "Josh Hartnett"
+      },
+      {
+        "id": "F6",
+        "subject": "Rain Man",
+        "relation": "duration",
+        "object": "128 minute"
+      },
+      {
+        "id": "F7",
+        "subject": "The Virgin Suicides",
+        "relation": "publication date",
+        "object": "1999-05-19"
+      },
+      {
+        "id": "F8",
+        "subject": "The Virgin Suicides",
+        "relation": "cast member",
+        "object": "Danny DeVito"
+      }
+    ],
+    "gold_plan": {
+      "start": "The Virgin Suicides",
+      "steps": [
+        {
+          "relation": "duration",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3"
+    ]
+  },
+  {
+    "id": "kqa-val-08500",
+    "question": "What is the ISNI of the person that was in One Life to Live?",
+    "answer": "0000 0001 1440 635X",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Ryan Phillippe",
+        "relation": "ISNI",
+        "object": "0000 0001 1440 635X"
+      },
+      {
+        "id": "F2",
+        "subject": "New Orleans",
+        "relation": "cast member",
+        "object": "Louis Armstrong"
+      },
+      {
+        "id": "F3",
+        "subject": "One Life to Live",
+        "relation": "country of origin",
+        "object": "United States of America"
+      },
+      {
+        "id": "F4",
+        "subject": "One Life to Live",
+        "relation": "cast member",
+        "object": "Ryan Phillippe"
+      },
+      {
+        "id": "F5",
+        "subject": "Ryan Phillippe",
+        "relation": "award received",
+        "object": "8th Screen Actors Guild Awards"
+      },
+      {
+        "id": "F6",
+        "subject": "One Life to Live",
+        "relation": "nominated for",
+        "object": "Daytime Emmy Award for Outstanding Drama Series"
+      },
+      {
+        "id": "F7",
+        "subject": "Ryan Phillippe",
+        "relation": "occupation",
+        "object": "film producer"
+      },
+      {
+        "id": "F8",
+        "subject": "Ontario",
+        "relation": "ISNI",
+        "object": "0000 0001 2097 5137"
+      }
+    ],
+    "gold_plan": {
+      "start": "One Life to Live",
+      "steps": [
+        {
+          "relation": "cast member",
+          "direction": "forward"
+        },
+        {
+          "relation": "ISNI",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4",
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-val-10390",
+    "question": "When was the film published that stars Johnny Lever?",
+    "answer": "1998-01-01",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Kuch Kuch Hota Hai",
+        "relation": "cast member",
+        "object": "Johnny Lever"
+      },
+      {
+        "id": "F2",
+        "subject": "Kuch Kuch Hota Hai",
+        "relation": "nominated for",
+        "object": "Filmfare Award for Best Actor"
+      },
+      {
+        "id": "F3",
+        "subject": "Kuch Kuch Hota Hai",
+        "relation": "cast member",
+        "object": "Kajol"
+      },
+      {
+        "id": "F4",
+        "subject": "Johnny Lever",
+        "relation": "ISNI",
+        "object": "0000 0000 7266 8975"
+      },
+      {
+        "id": "F5",
+        "subject": "Kuch Kuch Hota Hai",
+        "relation": "nominated for",
+        "object": "Filmfare Award for Best Actress"
+      },
+      {
+        "id": "F6",
+        "subject": "Kuch Kuch Hota Hai",
+        "relation": "publication date",
+        "object": "1998-01-01"
+      },
+      {
+        "id": "F7",
+        "subject": "Contact",
+        "relation": "cast member",
+        "object": "Jena Malone"
+      },
+      {
+        "id": "F8",
+        "subject": "Rise of the Planet of the Apes",
+        "relation": "publication date",
+        "object": "2011-08-05"
+      }
+    ],
+    "gold_plan": {
+      "start": "Johnny Lever",
+      "steps": [
+        {
+          "relation": "cast member",
+          "direction": "backward"
+        },
+        {
+          "relation": "publication date",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1",
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-val-10083",
+    "question": "tell me the Deutsche Synchronkartei actor-ID for Wendy Melvoin.",
+    "answer": "80348",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Wendy Melvoin",
+        "relation": "ISNI",
+        "object": "0000 0001 0899 4108"
+      },
+      {
+        "id": "F2",
+        "subject": "Wendy Melvoin",
+        "relation": "occupation",
+        "object": "singer-songwriter"
+      },
+      {
+        "id": "F3",
+        "subject": "Wendy Melvoin",
+        "relation": "Deutsche Synchronkartei actor-ID",
+        "object": "80348"
+      },
+      {
+        "id": "F4",
+        "subject": "Wendy Melvoin",
+        "relation": "date of birth",
+        "object": "1964-01-26"
+      },
+      {
+        "id": "F5",
+        "subject": "Tony Todd",
+        "relation": "Deutsche Synchronkartei actor-ID",
+        "object": "4254"
+      },
+      {
+        "id": "F6",
+        "subject": "Wendy Melvoin",
+        "relation": "country of citizenship",
+        "object": "United States of America"
+      },
+      {
+        "id": "F7",
+        "subject": "Wendy Melvoin",
+        "relation": "place of birth",
+        "object": "Los Angeles"
+      },
+      {
+        "id": "F8",
+        "subject": "Wendy Melvoin",
+        "relation": "record label",
+        "object": "Columbia Records"
+      }
+    ],
+    "gold_plan": {
+      "start": "Wendy Melvoin",
+      "steps": [
+        {
+          "relation": "Deutsche Synchronkartei actor-ID",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3"
+    ]
+  },
+  {
+    "id": "kqa-val-03826",
+    "question": "Who is the partner of Jude Law?",
+    "answer": "Sienna Miller",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "The Imaginarium of Doctor Parnassus",
+        "relation": "cast member",
+        "object": "Jude Law"
+      },
+      {
+        "id": "F2",
+        "subject": "Jude Law",
+        "relation": "occupation",
+        "object": "film producer"
+      },
+      {
+        "id": "F3",
+        "subject": "Sienna Miller",
+        "relation": "educated at",
+        "object": "Lee Strasberg Theatre and Film Institute"
+      },
+      {
+        "id": "F4",
+        "subject": "Anna Karenina",
+        "relation": "cast member",
+        "object": "Jude Law"
+      },
+      {
+        "id": "F5",
+        "subject": "Sienna Miller",
+        "relation": "date of birth",
+        "object": "1981-12-28"
+      },
+      {
+        "id": "F6",
+        "subject": "Sherlock Holmes",
+        "relation": "cast member",
+        "object": "Jude Law"
+      },
+      {
+        "id": "F7",
+        "subject": "Marcello Mastroianni",
+        "relation": "partner",
+        "object": "Claudia Cardinale"
+      },
+      {
+        "id": "F8",
+        "subject": "Jude Law",
+        "relation": "partner",
+        "object": "Sienna Miller"
+      }
+    ],
+    "gold_plan": {
+      "start": "Jude Law",
+      "steps": [
+        {
+          "relation": "partner",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F8"
+    ]
+  },
+  {
+    "id": "kqa-val-07699",
+    "question": "What is the Dewey Decimal Classification of Port-au-Prince?",
+    "answer": "2--729452",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Montreal",
+        "relation": "twinned administrative body",
+        "object": "Port-au-Prince"
+      },
+      {
+        "id": "F2",
+        "subject": "Port-au-Prince",
+        "relation": "twinned administrative body",
+        "object": "Montreal"
+      },
+      {
+        "id": "F3",
+        "subject": "Port-au-Prince",
+        "relation": "area",
+        "object": "36040000 square metre"
+      },
+      {
+        "id": "F4",
+        "subject": "Jordan",
+        "relation": "Dewey Decimal Classification",
+        "object": "2--5695"
+      },
+      {
+        "id": "F5",
+        "subject": "Port-au-Prince",
+        "relation": "twinned administrative body",
+        "object": "Miami"
+      },
+      {
+        "id": "F6",
+        "subject": "Port-au-Prince",
+        "relation": "WOEID",
+        "object": "96110"
+      },
+      {
+        "id": "F7",
+        "subject": "Port-au-Prince",
+        "relation": "Dewey Decimal Classification",
+        "object": "2--729452"
+      },
+      {
+        "id": "F8",
+        "subject": "Jerry Duplessis",
+        "relation": "place of birth",
+        "object": "Port-au-Prince"
+      }
+    ],
+    "gold_plan": {
+      "start": "Port-au-Prince",
+      "steps": [
+        {
+          "relation": "Dewey Decimal Classification",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-09680",
+    "question": "Which school was Rock Hudson educated in?",
+    "answer": "New Trier High School",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "New Trier High School",
+        "relation": "official website",
+        "object": "http://www.newtrier.k12.il.us/"
+      },
+      {
+        "id": "F2",
+        "subject": "Rock Hudson",
+        "relation": "cause of death",
+        "object": "lung cancer"
+      },
+      {
+        "id": "F3",
+        "subject": "Rock Hudson",
+        "relation": "date of birth",
+        "object": "1925-11-17"
+      },
+      {
+        "id": "F4",
+        "subject": "Kevin Bacon",
+        "relation": "educated at",
+        "object": "Miami University"
+      },
+      {
+        "id": "F5",
+        "subject": "Rock Hudson",
+        "relation": "educated at",
+        "object": "New Trier High School"
+      },
+      {
+        "id": "F6",
+        "subject": "Rock Hudson",
+        "relation": "military branch",
+        "object": "United States Navy"
+      },
+      {
+        "id": "F7",
+        "subject": "Virginia Madsen",
+        "relation": "educated at",
+        "object": "New Trier High School"
+      },
+      {
+        "id": "F8",
+        "subject": "Lili Taylor",
+        "relation": "educated at",
+        "object": "New Trier High School"
+      }
+    ],
+    "gold_plan": {
+      "start": "Rock Hudson",
+      "steps": [
+        {
+          "relation": "educated at",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F5"
+    ]
+  },
+  {
+    "id": "kqa-val-00784",
+    "question": "What band is signed to the Kill Rock Stars label?",
+    "answer": "The Decemberists",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Britney Spears",
+        "relation": "record label",
+        "object": "RCA Records"
+      },
+      {
+        "id": "F2",
+        "subject": "indie rock",
+        "relation": "famous people",
+        "object": "The Decemberists"
+      },
+      {
+        "id": "F3",
+        "subject": "Kill Rock Stars",
+        "relation": "country",
+        "object": "United States of America"
+      },
+      {
+        "id": "F4",
+        "subject": "Kill Rock Stars",
+        "relation": "inception",
+        "object": "1991"
+      },
+      {
+        "id": "F5",
+        "subject": "Kill Rock Stars",
+        "relation": "headquarters location",
+        "object": "Portland"
+      },
+      {
+        "id": "F6",
+        "subject": "Kill Rock Stars",
+        "relation": "location of formation",
+        "object": "Olympia"
+      },
+      {
+        "id": "F7",
+        "subject": "The Decemberists",
+        "relation": "record label",
+        "object": "Kill Rock Stars"
+      },
+      {
+        "id": "F8",
+        "subject": "The Decemberists",
+        "relation": "official website",
+        "object": "http://decemberists.com/"
+      }
+    ],
+    "gold_plan": {
+      "start": "Kill Rock Stars",
+      "steps": [
+        {
+          "relation": "record label",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-10100",
+    "question": "Which person was born in the capital of Jammu and Kashmir?",
+    "answer": "Joanna Lumley",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Joanna Lumley",
+        "relation": "ISNI",
+        "object": "0000 0001 1456 1181"
+      },
+      {
+        "id": "F2",
+        "subject": "Jammu and Kashmir",
+        "relation": "ISO 3166-2 code",
+        "object": "IN-JK"
+      },
+      {
+        "id": "F3",
+        "subject": "Jammu and Kashmir",
+        "relation": "official language",
+        "object": "Urdu"
+      },
+      {
+        "id": "F4",
+        "subject": "Toledo",
+        "relation": "capital of",
+        "object": "Lucas County"
+      },
+      {
+        "id": "F5",
+        "subject": "Srinagar",
+        "relation": "population",
+        "object": "1180570"
+      },
+      {
+        "id": "F6",
+        "subject": "Srinagar",
+        "relation": "capital of",
+        "object": "Jammu and Kashmir"
+      },
+      {
+        "id": "F7",
+        "subject": "Joanna Lumley",
+        "relation": "place of birth",
+        "object": "Srinagar"
+      },
+      {
+        "id": "F8",
+        "subject": "Parker Posey",
+        "relation": "place of birth",
+        "object": "Baltimore"
+      }
+    ],
+    "gold_plan": {
+      "start": "Jammu and Kashmir",
+      "steps": [
+        {
+          "relation": "capital of",
+          "direction": "backward"
+        },
+        {
+          "relation": "place of birth",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F6",
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-05013",
+    "question": "What is the university in Pomona?",
+    "answer": "California State Polytechnic University, Pomona",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "California State Polytechnic University, Pomona",
+        "relation": "located in the administrative territorial entity",
+        "object": "Pomona"
+      },
+      {
+        "id": "F2",
+        "subject": "Keble College",
+        "relation": "located in the administrative territorial entity",
+        "object": "Oxford"
+      },
+      {
+        "id": "F3",
+        "subject": "Pomona",
+        "relation": "shares border with",
+        "object": "Claremont"
+      },
+      {
+        "id": "F4",
+        "subject": "California State Polytechnic University, Pomona",
+        "relation": "located at street address (DEPRECATED)",
+        "object": "3801 W Temple Ave"
+      },
+      {
+        "id": "F5",
+        "subject": "California State Polytechnic University, Pomona",
+        "relation": "parent organization",
+        "object": "California State University"
+      },
+      {
+        "id": "F6",
+        "subject": "Todd Field",
+        "relation": "place of birth",
+        "object": "Pomona"
+      },
+      {
+        "id": "F7",
+        "subject": "California State Polytechnic University, Pomona",
+        "relation": "part of",
+        "object": "California State University"
+      },
+      {
+        "id": "F8",
+        "subject": "California State Polytechnic University, Pomona",
+        "relation": "postal code",
+        "object": "91768"
+      }
+    ],
+    "gold_plan": {
+      "start": "Pomona",
+      "steps": [
+        {
+          "relation": "located in the administrative territorial entity",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-val-02855",
+    "question": "What is the area of Middletown?",
+    "answer": "109.724077 square kilometre",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Middletown",
+        "relation": "currency",
+        "object": "United States dollar"
+      },
+      {
+        "id": "F2",
+        "subject": "Middletown",
+        "relation": "elevation above sea level",
+        "object": "12 metre"
+      },
+      {
+        "id": "F3",
+        "subject": "Middletown",
+        "relation": "official website",
+        "object": "http://www.cityofmiddletown.com/"
+      },
+      {
+        "id": "F4",
+        "subject": "Middletown",
+        "relation": "located in the administrative territorial entity",
+        "object": "Middlesex County"
+      },
+      {
+        "id": "F5",
+        "subject": "Middletown",
+        "relation": "native label",
+        "object": "Middletown"
+      },
+      {
+        "id": "F6",
+        "subject": "Belarus",
+        "relation": "area",
+        "object": "207600.496983 square kilometre"
+      },
+      {
+        "id": "F7",
+        "subject": "Middlesex County",
+        "relation": "capital",
+        "object": "Middletown"
+      },
+      {
+        "id": "F8",
+        "subject": "Middletown",
+        "relation": "area",
+        "object": "109.724077 square kilometre"
+      }
+    ],
+    "gold_plan": {
+      "start": "Middletown",
+      "steps": [
+        {
+          "relation": "area",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F8"
+    ]
+  },
+  {
+    "id": "kqa-val-02683",
+    "question": "What neighborhood borders Studio City?",
+    "answer": "Sherman Oaks",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Spartanburg County",
+        "relation": "shares border with",
+        "object": "Polk County"
+      },
+      {
+        "id": "F2",
+        "subject": "Hans J. Salter",
+        "relation": "place of death",
+        "object": "Studio City"
+      },
+      {
+        "id": "F3",
+        "subject": "Desperate Housewives",
+        "relation": "filming location",
+        "object": "Studio City"
+      },
+      {
+        "id": "F4",
+        "subject": "Studio City",
+        "relation": "shares border with",
+        "object": "Sherman Oaks"
+      },
+      {
+        "id": "F5",
+        "subject": "Mickey Rooney",
+        "relation": "place of death",
+        "object": "Studio City"
+      },
+      {
+        "id": "F6",
+        "subject": "Ed Begley, Jr.",
+        "relation": "residence",
+        "object": "Sherman Oaks"
+      },
+      {
+        "id": "F7",
+        "subject": "Freddie Hubbard",
+        "relation": "place of death",
+        "object": "Sherman Oaks"
+      },
+      {
+        "id": "F8",
+        "subject": "Sherman Oaks",
+        "relation": "country",
+        "object": "United States of America"
+      }
+    ],
+    "gold_plan": {
+      "start": "Studio City",
+      "steps": [
+        {
+          "relation": "shares border with",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4"
+    ]
+  },
+  {
+    "id": "kqa-val-07555",
+    "question": "When did Adolph Deutsch die?",
+    "answer": "1980-01-01",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Academy Award for Best Original Musical Score",
+        "relation": "winner",
+        "object": "Adolph Deutsch"
+      },
+      {
+        "id": "F2",
+        "subject": "Adolph Deutsch",
+        "relation": "date of death",
+        "object": "1980-01-01"
+      },
+      {
+        "id": "F3",
+        "subject": "Adolph Deutsch",
+        "relation": "ISNI",
+        "object": "0000 0001 0917 8145"
+      },
+      {
+        "id": "F4",
+        "subject": "Sukumari",
+        "relation": "date of death",
+        "object": "2013-03-26"
+      },
+      {
+        "id": "F5",
+        "subject": "Adolph Deutsch",
+        "relation": "nominated for",
+        "object": "Academy Award for Best Original Musical Score"
+      },
+      {
+        "id": "F6",
+        "subject": "Adolph Deutsch",
+        "relation": "country of citizenship",
+        "object": "United Kingdom"
+      },
+      {
+        "id": "F7",
+        "subject": "Adolph Deutsch",
+        "relation": "award received",
+        "object": "27th Academy Awards"
+      },
+      {
+        "id": "F8",
+        "subject": "Some Like It Hot",
+        "relation": "composer",
+        "object": "Adolph Deutsch"
+      }
+    ],
+    "gold_plan": {
+      "start": "Adolph Deutsch",
+      "steps": [
+        {
+          "relation": "date of death",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-val-07759",
+    "question": "What is Etta James' Libris-URI?",
+    "answer": "sq47cxzb5dpg6qd",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Etta James",
+        "relation": "date of birth",
+        "object": "1938-01-25"
+      },
+      {
+        "id": "F2",
+        "subject": "Michael Haneke",
+        "relation": "Libris-URI",
+        "object": "ljx14pv43knngxf"
+      },
+      {
+        "id": "F3",
+        "subject": "Etta James",
+        "relation": "Libris-URI",
+        "object": "sq47cxzb5dpg6qd"
+      },
+      {
+        "id": "F4",
+        "subject": "Etta James",
+        "relation": "award received",
+        "object": "2005 Grammy Awards"
+      },
+      {
+        "id": "F5",
+        "subject": "Etta James",
+        "relation": "award received",
+        "object": "Rock and Roll Hall of Fame"
+      },
+      {
+        "id": "F6",
+        "subject": "Etta James",
+        "relation": "record label",
+        "object": "Elektra Records"
+      },
+      {
+        "id": "F7",
+        "subject": "Etta James",
+        "relation": "award received",
+        "object": "2003 Grammy Awards"
+      },
+      {
+        "id": "F8",
+        "subject": "Etta James",
+        "relation": "date of death",
+        "object": "2012-01-20"
+      }
+    ],
+    "gold_plan": {
+      "start": "Etta James",
+      "steps": [
+        {
+          "relation": "Libris-URI",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3"
+    ]
+  },
+  {
+    "id": "kqa-val-08212",
+    "question": "What administrative territorial entity is in the country of the Palestinian National Authority?",
+    "answer": "West Bank",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "West Bank",
+        "relation": "FIPS 10-4 (countries and regions)",
+        "object": "WE"
+      },
+      {
+        "id": "F2",
+        "subject": "West Bank",
+        "relation": "country",
+        "object": "Palestinian National Authority"
+      },
+      {
+        "id": "F3",
+        "subject": "Second Intifada",
+        "relation": "participant",
+        "object": "Palestinian National Authority"
+      },
+      {
+        "id": "F4",
+        "subject": "Palestinian National Authority",
+        "relation": "ISNI",
+        "object": "0000 0001 2230 8442"
+      },
+      {
+        "id": "F5",
+        "subject": "West Bank",
+        "relation": "inception",
+        "object": "1949"
+      },
+      {
+        "id": "F6",
+        "subject": "Yasser Arafat",
+        "relation": "country of citizenship",
+        "object": "Palestinian National Authority"
+      },
+      {
+        "id": "F7",
+        "subject": "Accrington Stanley F.C.",
+        "relation": "country",
+        "object": "United Kingdom"
+      },
+      {
+        "id": "F8",
+        "subject": "Palestinian National Authority",
+        "relation": "continent",
+        "object": "Asia"
+      }
+    ],
+    "gold_plan": {
+      "start": "Palestinian National Authority",
+      "steps": [
+        {
+          "relation": "country",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-val-09418",
+    "question": "When was salsa created?",
+    "answer": "1960-01-01",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "salsa",
+        "relation": "famous people",
+        "object": "Marc Anthony"
+      },
+      {
+        "id": "F2",
+        "subject": "Marc Anthony",
+        "relation": "genre",
+        "object": "salsa"
+      },
+      {
+        "id": "F3",
+        "subject": "Darwin",
+        "relation": "from fictional universe",
+        "object": "Marvel Universe"
+      },
+      {
+        "id": "F4",
+        "subject": "CBS Records",
+        "relation": "inception",
+        "object": "2006"
+      },
+      {
+        "id": "F5",
+        "subject": "salsa",
+        "relation": "famous people",
+        "object": "Carlos Santana"
+      },
+      {
+        "id": "F6",
+        "subject": "salsa",
+        "relation": "inception",
+        "object": "1960-01-01"
+      },
+      {
+        "id": "F7",
+        "subject": "salsa",
+        "relation": "famous people",
+        "object": "Emilio Estefan"
+      },
+      {
+        "id": "F8",
+        "subject": "salsa",
+        "relation": "country of origin",
+        "object": "United States of America"
+      }
+    ],
+    "gold_plan": {
+      "start": "salsa",
+      "steps": [
+        {
+          "relation": "inception",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-val-05652",
+    "question": "When was the higher education institution that employs Mao Zedong founded?",
+    "answer": "1898",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Mao Zedong",
+        "relation": "employer",
+        "object": "Peking University"
+      },
+      {
+        "id": "F2",
+        "subject": "Communist Party of China",
+        "relation": "chairperson",
+        "object": "Mao Zedong"
+      },
+      {
+        "id": "F3",
+        "subject": "Mao Zedong",
+        "relation": "NLC authorities",
+        "object": "52530"
+      },
+      {
+        "id": "F4",
+        "subject": "Peking University",
+        "relation": "inception",
+        "object": "1898"
+      },
+      {
+        "id": "F5",
+        "subject": "Virginia Military Institute",
+        "relation": "inception",
+        "object": "1839"
+      },
+      {
+        "id": "F6",
+        "subject": "Mao Zedong",
+        "relation": "date of death",
+        "object": "1976-09-09"
+      },
+      {
+        "id": "F7",
+        "subject": "John Quincy Adams",
+        "relation": "employer",
+        "object": "Harvard University"
+      },
+      {
+        "id": "F8",
+        "subject": "Peking University",
+        "relation": "employees",
+        "object": "4206"
+      }
+    ],
+    "gold_plan": {
+      "start": "Mao Zedong",
+      "steps": [
+        {
+          "relation": "employer",
+          "direction": "forward"
+        },
+        {
+          "relation": "inception",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1",
+      "F4"
+    ]
+  },
+  {
+    "id": "kqa-val-01580",
+    "question": "What is the official website of Sheena Easton?",
+    "answer": "http://www.sheenaeaston.com",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Sheena Easton",
+        "relation": "country of citizenship",
+        "object": "United States of America"
+      },
+      {
+        "id": "F2",
+        "subject": "Sheena Easton",
+        "relation": "official website",
+        "object": "http://www.sheenaeaston.com"
+      },
+      {
+        "id": "F3",
+        "subject": "MTV Video Music Award for Best Male Video",
+        "relation": "winner",
+        "object": "Sheena Easton"
+      },
+      {
+        "id": "F4",
+        "subject": "Sheena Easton",
+        "relation": "date of birth",
+        "object": "1959-04-27"
+      },
+      {
+        "id": "F5",
+        "subject": "I Now Pronounce You Chuck and Larry",
+        "relation": "official website",
+        "object": "http://www.chuckandlarry.com/"
+      },
+      {
+        "id": "F6",
+        "subject": "video game music",
+        "relation": "famous people",
+        "object": "Sheena Easton"
+      },
+      {
+        "id": "F7",
+        "subject": "dance-pop",
+        "relation": "famous people",
+        "object": "Sheena Easton"
+      },
+      {
+        "id": "F8",
+        "subject": "Sheena Easton",
+        "relation": "genre",
+        "object": "adult contemporary music"
+      }
+    ],
+    "gold_plan": {
+      "start": "Sheena Easton",
+      "steps": [
+        {
+          "relation": "official website",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-val-06423",
+    "question": "Which person was born in the capital city of Myanmar?",
+    "answer": "James Wilby",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Myanmar",
+        "relation": "official name",
+        "object": "Repubblica dell'Unione della Birmania"
+      },
+      {
+        "id": "F2",
+        "subject": "Bohemia",
+        "relation": "capital",
+        "object": "Prague"
+      },
+      {
+        "id": "F3",
+        "subject": "Yangon",
+        "relation": "elevation above sea level",
+        "object": "15 metre"
+      },
+      {
+        "id": "F4",
+        "subject": "James Wilby",
+        "relation": "award received",
+        "object": "8th Screen Actors Guild Awards"
+      },
+      {
+        "id": "F5",
+        "subject": "Myanmar",
+        "relation": "capital",
+        "object": "Yangon"
+      },
+      {
+        "id": "F6",
+        "subject": "Myanmar",
+        "relation": "Human Development Index",
+        "object": "0.352"
+      },
+      {
+        "id": "F7",
+        "subject": "Ekta Kapoor",
+        "relation": "place of birth",
+        "object": "Mumbai"
+      },
+      {
+        "id": "F8",
+        "subject": "James Wilby",
+        "relation": "place of birth",
+        "object": "Yangon"
+      }
+    ],
+    "gold_plan": {
+      "start": "Myanmar",
+      "steps": [
+        {
+          "relation": "capital",
+          "direction": "forward"
+        },
+        {
+          "relation": "place of birth",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F5",
+      "F8"
+    ]
+  },
+  {
+    "id": "kqa-val-03546",
+    "question": "What is the Munzinger IBA of Geoffrey Lewis's child?",
+    "answer": "00000021782",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Geoffrey Lewis",
+        "relation": "child",
+        "object": "Juliette Lewis"
+      },
+      {
+        "id": "F2",
+        "subject": "Geoffrey Lewis",
+        "relation": "occupation",
+        "object": "film director"
+      },
+      {
+        "id": "F3",
+        "subject": "James Earl Jones",
+        "relation": "Munzinger IBA",
+        "object": "00000020752"
+      },
+      {
+        "id": "F4",
+        "subject": "Geoffrey Lewis",
+        "relation": "manner of death",
+        "object": "natural causes"
+      },
+      {
+        "id": "F5",
+        "subject": "Keith Carradine",
+        "relation": "child",
+        "object": "Martha Plimpton"
+      },
+      {
+        "id": "F6",
+        "subject": "Juliette Lewis",
+        "relation": "country of citizenship",
+        "object": "United States of America"
+      },
+      {
+        "id": "F7",
+        "subject": "Juliette Lewis",
+        "relation": "Munzinger IBA",
+        "object": "00000021782"
+      },
+      {
+        "id": "F8",
+        "subject": "Juliette Lewis",
+        "relation": "place of birth",
+        "object": "Los Angeles"
+      }
+    ],
+    "gold_plan": {
+      "start": "Geoffrey Lewis",
+      "steps": [
+        {
+          "relation": "child",
+          "direction": "forward"
+        },
+        {
+          "relation": "Munzinger IBA",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1",
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-03550",
+    "question": "Tallinn is headquarters of which soccer club?",
+    "answer": "FC Levadia Tallinn",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Dagenham & Redbridge F.C.",
+        "relation": "headquarters location",
+        "object": "London"
+      },
+      {
+        "id": "F2",
+        "subject": "Tallinn",
+        "relation": "official name",
+        "object": "Таллин"
+      },
+      {
+        "id": "F3",
+        "subject": "FC Levadia Tallinn",
+        "relation": "headquarters location",
+        "object": "Tallinn"
+      },
+      {
+        "id": "F4",
+        "subject": "FC Levadia Tallinn",
+        "relation": "official name",
+        "object": "Tallinna Football Club Levadia"
+      },
+      {
+        "id": "F5",
+        "subject": "Tallinn",
+        "relation": "ISNI",
+        "object": "0000 0004 0396 7508"
+      },
+      {
+        "id": "F6",
+        "subject": "Tallinn",
+        "relation": "official name",
+        "object": "Tallinn"
+      },
+      {
+        "id": "F7",
+        "subject": "Stockholm",
+        "relation": "twinned administrative body",
+        "object": "Tallinn"
+      },
+      {
+        "id": "F8",
+        "subject": "Moscow",
+        "relation": "twinned administrative body",
+        "object": "Tallinn"
+      }
+    ],
+    "gold_plan": {
+      "start": "Tallinn",
+      "steps": [
+        {
+          "relation": "headquarters location",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3"
+    ]
+  },
+  {
+    "id": "kqa-val-00934",
+    "question": "Which person is famous for comet?",
+    "answer": "Louis Armstrong",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "indie folk",
+        "relation": "famous people",
+        "object": "Zooey Deschanel"
+      },
+      {
+        "id": "F2",
+        "subject": "cornet",
+        "relation": "famous people",
+        "object": "Louis Armstrong"
+      },
+      {
+        "id": "F3",
+        "subject": "Louis Armstrong",
+        "relation": "work period (start)",
+        "object": "1914"
+      },
+      {
+        "id": "F4",
+        "subject": "Louis Armstrong",
+        "relation": "pseudonym",
+        "object": "Pops"
+      },
+      {
+        "id": "F5",
+        "subject": "Louis Armstrong",
+        "relation": "ISNI",
+        "object": "0000 0001 1019 8071"
+      },
+      {
+        "id": "F6",
+        "subject": "Louis Armstrong",
+        "relation": "official website",
+        "object": "http://www.louisarmstronghouse.org/"
+      },
+      {
+        "id": "F7",
+        "subject": "cornet",
+        "relation": "Hornbostel-Sachs classification",
+        "object": "423.232"
+      },
+      {
+        "id": "F8",
+        "subject": "Louis Armstrong",
+        "relation": "Munzinger IBA",
+        "object": "00000003508"
+      }
+    ],
+    "gold_plan": {
+      "start": "cornet",
+      "steps": [
+        {
+          "relation": "famous people",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-val-11582",
+    "question": "When was the US city where Jeff Gordon was born founded?",
+    "answer": "1851",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Jeff Gordon",
+        "relation": "place of birth",
+        "object": "Vallejo"
+      },
+      {
+        "id": "F2",
+        "subject": "Jeff Gordon",
+        "relation": "date of birth",
+        "object": "1971-08-04"
+      },
+      {
+        "id": "F3",
+        "subject": "Jeff Gordon",
+        "relation": "sport",
+        "object": "auto racing"
+      },
+      {
+        "id": "F4",
+        "subject": "Vallejo",
+        "relation": "official website",
+        "object": "http://www.ci.vallejo.ca.us"
+      },
+      {
+        "id": "F5",
+        "subject": "University of Pennsylvania",
+        "relation": "inception",
+        "object": "1740"
+      },
+      {
+        "id": "F6",
+        "subject": "Vallejo",
+        "relation": "inception",
+        "object": "1851"
+      },
+      {
+        "id": "F7",
+        "subject": "Morgan Spurlock",
+        "relation": "place of birth",
+        "object": "Parkersburg"
+      },
+      {
+        "id": "F8",
+        "subject": "Jeff Gordon",
+        "relation": "mass",
+        "object": "68 kilogram"
+      }
+    ],
+    "gold_plan": {
+      "start": "Jeff Gordon",
+      "steps": [
+        {
+          "relation": "place of birth",
+          "direction": "forward"
+        },
+        {
+          "relation": "inception",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1",
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-val-01739",
+    "question": "What is the official website of the human settlement that is the capital of County Wexford?",
+    "answer": "http://www.wexfordcorp.ie",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "John Barry",
+        "relation": "place of birth",
+        "object": "County Wexford"
+      },
+      {
+        "id": "F2",
+        "subject": "Wexford",
+        "relation": "capital of",
+        "object": "County Wexford"
+      },
+      {
+        "id": "F3",
+        "subject": "Olympia",
+        "relation": "capital of",
+        "object": "Washington"
+      },
+      {
+        "id": "F4",
+        "subject": "County Wexford",
+        "relation": "country",
+        "object": "Ireland"
+      },
+      {
+        "id": "F5",
+        "subject": "Wexford",
+        "relation": "official website",
+        "object": "http://www.wexfordcorp.ie"
+      },
+      {
+        "id": "F6",
+        "subject": "Wexford",
+        "relation": "elevation above sea level",
+        "object": "1 metre"
+      },
+      {
+        "id": "F7",
+        "subject": "County Wexford",
+        "relation": "LAU",
+        "object": "IE02406"
+      },
+      {
+        "id": "F8",
+        "subject": "Philadelphia Phillies",
+        "relation": "official website",
+        "object": "https://www.mlb.com/phillies"
+      }
+    ],
+    "gold_plan": {
+      "start": "County Wexford",
+      "steps": [
+        {
+          "relation": "capital of",
+          "direction": "backward"
+        },
+        {
+          "relation": "official website",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2",
+      "F5"
+    ]
+  },
+  {
+    "id": "kqa-val-05349",
+    "question": "Which city in the US contains the university in which George S. Clinton studied ?",
+    "answer": "Murfreesboro",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "George S. Clinton",
+        "relation": "educated at",
+        "object": "Middle Tennessee State University"
+      },
+      {
+        "id": "F2",
+        "subject": "Ocala",
+        "relation": "located in the administrative territorial entity",
+        "object": "Florida"
+      },
+      {
+        "id": "F3",
+        "subject": "George S. Clinton",
+        "relation": "official website",
+        "object": "http://www.georgesclinton.com"
+      },
+      {
+        "id": "F4",
+        "subject": "M. Night Shyamalan",
+        "relation": "educated at",
+        "object": "New York University"
+      },
+      {
+        "id": "F5",
+        "subject": "Murfreesboro",
+        "relation": "population",
+        "object": "108755"
+      },
+      {
+        "id": "F6",
+        "subject": "Middle Tennessee State University",
+        "relation": "located in the administrative territorial entity",
+        "object": "Murfreesboro"
+      },
+      {
+        "id": "F7",
+        "subject": "Murfreesboro",
+        "relation": "inception",
+        "object": "1811"
+      },
+      {
+        "id": "F8",
+        "subject": "Middle Tennessee State University",
+        "relation": "Twitter username",
+        "object": "mtsunews"
+      }
+    ],
+    "gold_plan": {
+      "start": "George S. Clinton",
+      "steps": [
+        {
+          "relation": "educated at",
+          "direction": "forward"
+        },
+        {
+          "relation": "located in the administrative territorial entity",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1",
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-val-01654",
+    "question": "Tell me the film festival edition that follows the film festival edition that follows 58th Berlin International Film Festival",
+    "answer": "60th Berlin International Film Festival",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "59th Berlin International Film Festival",
+        "relation": "followed by",
+        "object": "60th Berlin International Film Festival"
+      },
+      {
+        "id": "F2",
+        "subject": "60th Berlin International Film Festival",
+        "relation": "followed by",
+        "object": "61st Berlin International Film Festival"
+      },
+      {
+        "id": "F3",
+        "subject": "59th Berlin International Film Festival",
+        "relation": "location",
+        "object": "Berlin"
+      },
+      {
+        "id": "F4",
+        "subject": "58th Berlin International Film Festival",
+        "relation": "followed by",
+        "object": "59th Berlin International Film Festival"
+      },
+      {
+        "id": "F5",
+        "subject": "Hellboy",
+        "relation": "followed by",
+        "object": "Hellboy II: The Golden Army"
+      },
+      {
+        "id": "F6",
+        "subject": "59th Berlin International Film Festival",
+        "relation": "edition number",
+        "object": "59"
+      },
+      {
+        "id": "F7",
+        "subject": "59th Berlin International Film Festival",
+        "relation": "follows",
+        "object": "58th Berlin International Film Festival"
+      },
+      {
+        "id": "F8",
+        "subject": "Satellite Awards 2009",
+        "relation": "followed by",
+        "object": "Satellite Awards 2010"
+      }
+    ],
+    "gold_plan": {
+      "start": "58th Berlin International Film Festival",
+      "steps": [
+        {
+          "relation": "followed by",
+          "direction": "forward"
+        },
+        {
+          "relation": "followed by",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4",
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-val-00270",
+    "question": "Who is Douglas Fairbanks' spouse?",
+    "answer": "Mary Pickford",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Mary Pickford",
+        "relation": "spouse",
+        "object": "Douglas Fairbanks"
+      },
+      {
+        "id": "F2",
+        "subject": "Douglas Fairbanks",
+        "relation": "occupation",
+        "object": "stunt performer"
+      },
+      {
+        "id": "F3",
+        "subject": "Mary Pickford",
+        "relation": "place of burial",
+        "object": "Forest Lawn Memorial Park"
+      },
+      {
+        "id": "F4",
+        "subject": "Mary Pickford",
+        "relation": "religion",
+        "object": "Catholicism"
+      },
+      {
+        "id": "F5",
+        "subject": "Robin Hood",
+        "relation": "screenwriter",
+        "object": "Douglas Fairbanks"
+      },
+      {
+        "id": "F6",
+        "subject": "Liam Neeson",
+        "relation": "spouse",
+        "object": "Natasha Richardson"
+      },
+      {
+        "id": "F7",
+        "subject": "Mary Pickford",
+        "relation": "work period (start)",
+        "object": "1909"
+      },
+      {
+        "id": "F8",
+        "subject": "Mary Pickford",
+        "relation": "residence",
+        "object": "Toronto"
+      }
+    ],
+    "gold_plan": {
+      "start": "Douglas Fairbanks",
+      "steps": [
+        {
+          "relation": "spouse",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-val-11787",
+    "question": "How much did the movie produced by Bob Balaban cost?",
+    "answer": "19800000 United States dollar",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "2010: The Year We Make Contact",
+        "relation": "cast member",
+        "object": "Bob Balaban"
+      },
+      {
+        "id": "F2",
+        "subject": "The Quiet American",
+        "relation": "producer",
+        "object": "Joseph L. Mankiewicz"
+      },
+      {
+        "id": "F3",
+        "subject": "Gosford Park",
+        "relation": "cost",
+        "object": "19800000 United States dollar"
+      },
+      {
+        "id": "F4",
+        "subject": "Gosford Park",
+        "relation": "nominated for",
+        "object": "Academy Award for Best Costume Design"
+      },
+      {
+        "id": "F5",
+        "subject": "Gosford Park",
+        "relation": "producer",
+        "object": "Bob Balaban"
+      },
+      {
+        "id": "F6",
+        "subject": "Gosford Park",
+        "relation": "cast member",
+        "object": "Emily Watson"
+      },
+      {
+        "id": "F7",
+        "subject": "Gosford Park",
+        "relation": "nominated for",
+        "object": "BAFTA Award for Best Makeup and Hair"
+      },
+      {
+        "id": "F8",
+        "subject": "Superman Returns",
+        "relation": "cost",
+        "object": "270000000 United States dollar"
+      }
+    ],
+    "gold_plan": {
+      "start": "Bob Balaban",
+      "steps": [
+        {
+          "relation": "producer",
+          "direction": "backward"
+        },
+        {
+          "relation": "cost",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F5",
+      "F3"
+    ]
+  },
+  {
+    "id": "kqa-val-01369",
+    "question": "When was Tom Hanks born?",
+    "answer": "1956-07-09",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Tom Hanks",
+        "relation": "occupation",
+        "object": "television director"
+      },
+      {
+        "id": "F2",
+        "subject": "Tom Hanks",
+        "relation": "date of birth",
+        "object": "1956-07-09"
+      },
+      {
+        "id": "F3",
+        "subject": "Game Change",
+        "relation": "producer",
+        "object": "Tom Hanks"
+      },
+      {
+        "id": "F4",
+        "subject": "Toy Story 2",
+        "relation": "voice actor",
+        "object": "Tom Hanks"
+      },
+      {
+        "id": "F5",
+        "subject": "Chris Carter",
+        "relation": "date of birth",
+        "object": "1986-12-18"
+      },
+      {
+        "id": "F6",
+        "subject": "Tom Hanks",
+        "relation": "occupation",
+        "object": "character actor"
+      },
+      {
+        "id": "F7",
+        "subject": "Los Angeles Film Critics Association Award for Best Actor",
+        "relation": "winner",
+        "object": "Tom Hanks"
+      },
+      {
+        "id": "F8",
+        "subject": "Tom Hanks",
+        "relation": "educated at",
+        "object": "California State University, Sacramento"
+      }
+    ],
+    "gold_plan": {
+      "start": "Tom Hanks",
+      "steps": [
+        {
+          "relation": "date of birth",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-val-06853",
+    "question": "In which city was Orlando Bloom born?",
+    "answer": "Canterbury",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "The Lord of the Rings: The Two Towers",
+        "relation": "cast member",
+        "object": "Orlando Bloom"
+      },
+      {
+        "id": "F2",
+        "subject": "Pirates of the Caribbean: Dead Man's Chest",
+        "relation": "cast member",
+        "object": "Orlando Bloom"
+      },
+      {
+        "id": "F3",
+        "subject": "Canterbury",
+        "relation": "pronunciation audio",
+        "object": "En-uk-Canterbury.ogg"
+      },
+      {
+        "id": "F4",
+        "subject": "Orlando Bloom",
+        "relation": "place of birth",
+        "object": "Canterbury"
+      },
+      {
+        "id": "F5",
+        "subject": "Orlando Bloom",
+        "relation": "educated at",
+        "object": "Guildhall School of Music and Drama"
+      },
+      {
+        "id": "F6",
+        "subject": "Canterbury",
+        "relation": "TOID",
+        "object": "4000000074565139"
+      },
+      {
+        "id": "F7",
+        "subject": "Paul Williams",
+        "relation": "place of birth",
+        "object": "Lambeth"
+      },
+      {
+        "id": "F8",
+        "subject": "Canterbury",
+        "relation": "twinned administrative body",
+        "object": "Reims"
+      }
+    ],
+    "gold_plan": {
+      "start": "Orlando Bloom",
+      "steps": [
+        {
+          "relation": "place of birth",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4"
+    ]
+  },
+  {
+    "id": "kqa-val-11403",
+    "question": "Which human is a cast member of the film produced by John Woo?",
+    "answer": "Miyuki Sawashiro",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Appleseed Ex Machina",
+        "relation": "publication date",
+        "object": "2007-01-01"
+      },
+      {
+        "id": "F2",
+        "subject": "Miyuki Sawashiro",
+        "relation": "place of birth",
+        "object": "Nagano Prefecture"
+      },
+      {
+        "id": "F3",
+        "subject": "Miyuki Sawashiro",
+        "relation": "date of birth",
+        "object": "1985-06-02"
+      },
+      {
+        "id": "F4",
+        "subject": "Appleseed Ex Machina",
+        "relation": "producer",
+        "object": "John Woo"
+      },
+      {
+        "id": "F5",
+        "subject": "Bonnie and Clyde",
+        "relation": "cast member",
+        "object": "Warren Beatty"
+      },
+      {
+        "id": "F6",
+        "subject": "A Better Tomorrow",
+        "relation": "screenwriter",
+        "object": "John Woo"
+      },
+      {
+        "id": "F7",
+        "subject": "Forgetting Sarah Marshall",
+        "relation": "producer",
+        "object": "Judd Apatow"
+      },
+      {
+        "id": "F8",
+        "subject": "Appleseed Ex Machina",
+        "relation": "cast member",
+        "object": "Miyuki Sawashiro"
+      }
+    ],
+    "gold_plan": {
+      "start": "John Woo",
+      "steps": [
+        {
+          "relation": "producer",
+          "direction": "backward"
+        },
+        {
+          "relation": "cast member",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4",
+      "F8"
+    ]
+  },
+  {
+    "id": "kqa-val-05646",
+    "question": "What is George W. Bush's child's birth name?",
+    "answer": "Jenna Welch Bush",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "George W. Bush",
+        "relation": "place of birth",
+        "object": "New Haven"
+      },
+      {
+        "id": "F2",
+        "subject": "George W. Bush",
+        "relation": "child",
+        "object": "Jenna Bush Hager"
+      },
+      {
+        "id": "F3",
+        "subject": "Mao Zedong",
+        "relation": "birth name",
+        "object": "毛澤東"
+      },
+      {
+        "id": "F4",
+        "subject": "W.",
+        "relation": "main subject",
+        "object": "George W. Bush"
+      },
+      {
+        "id": "F5",
+        "subject": "George W. Bush",
+        "relation": "educated at",
+        "object": "Yale University"
+      },
+      {
+        "id": "F6",
+        "subject": "Jenna Bush Hager",
+        "relation": "birth name",
+        "object": "Jenna Welch Bush"
+      },
+      {
+        "id": "F7",
+        "subject": "Lloyd Bridges",
+        "relation": "child",
+        "object": "Jeff Bridges"
+      },
+      {
+        "id": "F8",
+        "subject": "Jenna Bush Hager",
+        "relation": "number of children",
+        "object": "2"
+      }
+    ],
+    "gold_plan": {
+      "start": "George W. Bush",
+      "steps": [
+        {
+          "relation": "child",
+          "direction": "forward"
+        },
+        {
+          "relation": "birth name",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2",
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-val-04851",
+    "question": "Tell me the college that is a part of Georgetown University.",
+    "answer": "Edmund A. Walsh School of Foreign Service",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Edmund A. Walsh School of Foreign Service",
+        "relation": "inception",
+        "object": "1919"
+      },
+      {
+        "id": "F2",
+        "subject": "Texas",
+        "relation": "part of",
+        "object": "contiguous United States"
+      },
+      {
+        "id": "F3",
+        "subject": "Georgetown University",
+        "relation": "located in time zone",
+        "object": "Eastern Time Zone"
+      },
+      {
+        "id": "F4",
+        "subject": "Carl Reiner",
+        "relation": "educated at",
+        "object": "Georgetown University"
+      },
+      {
+        "id": "F5",
+        "subject": "Georgetown University",
+        "relation": "registered with",
+        "object": "Internal Revenue Service"
+      },
+      {
+        "id": "F6",
+        "subject": "Edmund A. Walsh School of Foreign Service",
+        "relation": "country",
+        "object": "United States of America"
+      },
+      {
+        "id": "F7",
+        "subject": "Edmund A. Walsh School of Foreign Service",
+        "relation": "part of",
+        "object": "Georgetown University"
+      },
+      {
+        "id": "F8",
+        "subject": "Georgetown University",
+        "relation": "subreddit",
+        "object": "georgetown"
+      }
+    ],
+    "gold_plan": {
+      "start": "Georgetown University",
+      "steps": [
+        {
+          "relation": "part of",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-09967",
+    "question": "Which ethnic group the director of photography of Sleepers belongs to?",
+    "answer": "Germans",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Sleepers",
+        "relation": "title",
+        "object": "Sleepers"
+      },
+      {
+        "id": "F2",
+        "subject": "Sleepers",
+        "relation": "director of photography",
+        "object": "Michael Ballhaus"
+      },
+      {
+        "id": "F3",
+        "subject": "Germans",
+        "relation": "has part",
+        "object": "German Americans"
+      },
+      {
+        "id": "F4",
+        "subject": "Larry David",
+        "relation": "ethnic group",
+        "object": "Ashkenazi Jews"
+      },
+      {
+        "id": "F5",
+        "subject": "Michael Ballhaus",
+        "relation": "ethnic group",
+        "object": "Germans"
+      },
+      {
+        "id": "F6",
+        "subject": "Happy Feet",
+        "relation": "director of photography",
+        "object": "David Hyde Pierce"
+      },
+      {
+        "id": "F7",
+        "subject": "Germans",
+        "relation": "country",
+        "object": "Liechtenstein"
+      },
+      {
+        "id": "F8",
+        "subject": "Goodfellas",
+        "relation": "director of photography",
+        "object": "Michael Ballhaus"
+      }
+    ],
+    "gold_plan": {
+      "start": "Sleepers",
+      "steps": [
+        {
+          "relation": "director of photography",
+          "direction": "forward"
+        },
+        {
+          "relation": "ethnic group",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2",
+      "F5"
+    ]
+  },
+  {
+    "id": "kqa-val-04217",
+    "question": "When did the person that is the partner of Julia Roberts start working?",
+    "answer": "1987",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Céline Dion",
+        "relation": "work period (start)",
+        "object": "1981"
+      },
+      {
+        "id": "F2",
+        "subject": "Julia Roberts",
+        "relation": "partner",
+        "object": "Benjamin Bratt"
+      },
+      {
+        "id": "F3",
+        "subject": "Benjamin Bratt",
+        "relation": "place of birth",
+        "object": "San Francisco"
+      },
+      {
+        "id": "F4",
+        "subject": "Julia Roberts",
+        "relation": "Libris-URI",
+        "object": "jgvx0nx2046mw1d"
+      },
+      {
+        "id": "F5",
+        "subject": "Benjamin Bratt",
+        "relation": "work period (start)",
+        "object": "1987"
+      },
+      {
+        "id": "F6",
+        "subject": "National Board of Review Award for Best Actress",
+        "relation": "winner",
+        "object": "Julia Roberts"
+      },
+      {
+        "id": "F7",
+        "subject": "Julia Roberts",
+        "relation": "given name",
+        "object": "Julia"
+      },
+      {
+        "id": "F8",
+        "subject": "Jack Nicholson",
+        "relation": "partner",
+        "object": "Anjelica Huston"
+      }
+    ],
+    "gold_plan": {
+      "start": "Julia Roberts",
+      "steps": [
+        {
+          "relation": "partner",
+          "direction": "forward"
+        },
+        {
+          "relation": "work period (start)",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2",
+      "F5"
+    ]
+  },
+  {
+    "id": "kqa-val-07441",
+    "question": "What is the official website of the record label of Joe Strummer?",
+    "answer": "http://www.epitaph.com",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "The Offspring",
+        "relation": "record label",
+        "object": "Epitaph Records"
+      },
+      {
+        "id": "F2",
+        "subject": "Epitaph Records",
+        "relation": "official website",
+        "object": "http://www.epitaph.com"
+      },
+      {
+        "id": "F3",
+        "subject": "Joe Strummer",
+        "relation": "place of birth",
+        "object": "Ankara"
+      },
+      {
+        "id": "F4",
+        "subject": "Joe Strummer",
+        "relation": "record label",
+        "object": "Epitaph Records"
+      },
+      {
+        "id": "F5",
+        "subject": "The Clash",
+        "relation": "has part",
+        "object": "Joe Strummer"
+      },
+      {
+        "id": "F6",
+        "subject": "University of Bologna",
+        "relation": "official website",
+        "object": "http://www.unibo.it"
+      },
+      {
+        "id": "F7",
+        "subject": "The King of Comedy",
+        "relation": "cast member",
+        "object": "Joe Strummer"
+      },
+      {
+        "id": "F8",
+        "subject": "Slash",
+        "relation": "record label",
+        "object": "RCA Records"
+      }
+    ],
+    "gold_plan": {
+      "start": "Joe Strummer",
+      "steps": [
+        {
+          "relation": "record label",
+          "direction": "forward"
+        },
+        {
+          "relation": "official website",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4",
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-val-09826",
+    "question": "What is the population of the city that Subhash Ghai was born in?",
+    "answer": "2405665",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Liberia",
+        "relation": "population",
+        "object": "3522294"
+      },
+      {
+        "id": "F2",
+        "subject": "Subhash Ghai",
+        "relation": "occupation",
+        "object": "film director"
+      },
+      {
+        "id": "F3",
+        "subject": "Nagpur",
+        "relation": "elevation above sea level",
+        "object": "310 metre"
+      },
+      {
+        "id": "F4",
+        "subject": "Julie Gardner",
+        "relation": "place of birth",
+        "object": "Neath"
+      },
+      {
+        "id": "F5",
+        "subject": "Nagpur",
+        "relation": "inception",
+        "object": "1702"
+      },
+      {
+        "id": "F6",
+        "subject": "Subhash Ghai",
+        "relation": "ISNI",
+        "object": "0000 0001 1596 2841"
+      },
+      {
+        "id": "F7",
+        "subject": "Subhash Ghai",
+        "relation": "place of birth",
+        "object": "Nagpur"
+      },
+      {
+        "id": "F8",
+        "subject": "Nagpur",
+        "relation": "population",
+        "object": "2405665"
+      }
+    ],
+    "gold_plan": {
+      "start": "Subhash Ghai",
+      "steps": [
+        {
+          "relation": "place of birth",
+          "direction": "forward"
+        },
+        {
+          "relation": "population",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7",
+      "F8"
+    ]
+  },
+  {
+    "id": "kqa-val-07034",
+    "question": "What is the WOEID of San Angelo?",
+    "answer": "2487784",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "San Angelo",
+        "relation": "WOEID",
+        "object": "2487784"
+      },
+      {
+        "id": "F2",
+        "subject": "San Angelo",
+        "relation": "elevation above sea level",
+        "object": "562 metre"
+      },
+      {
+        "id": "F3",
+        "subject": "Zagreb",
+        "relation": "WOEID",
+        "object": "851128"
+      },
+      {
+        "id": "F4",
+        "subject": "San Angelo",
+        "relation": "population",
+        "object": "93200"
+      },
+      {
+        "id": "F5",
+        "subject": "San Angelo",
+        "relation": "native label",
+        "object": "San Angelo"
+      },
+      {
+        "id": "F6",
+        "subject": "San Angelo",
+        "relation": "official website",
+        "object": "http://www.sanangelotexas.org/"
+      },
+      {
+        "id": "F7",
+        "subject": "San Angelo",
+        "relation": "local dialing code",
+        "object": "325"
+      },
+      {
+        "id": "F8",
+        "subject": "San Angelo",
+        "relation": "country",
+        "object": "United States of America"
+      }
+    ],
+    "gold_plan": {
+      "start": "San Angelo",
+      "steps": [
+        {
+          "relation": "WOEID",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-val-09398",
+    "question": "What is the Twitter username of the university that is the parent organization of Birkbeck, University of London?",
+    "answer": "UoLondon",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "London Business School",
+        "relation": "affiliation",
+        "object": "University of London"
+      },
+      {
+        "id": "F2",
+        "subject": "Pink Floyd",
+        "relation": "Twitter username",
+        "object": "PinkFloyd"
+      },
+      {
+        "id": "F3",
+        "subject": "Rare Ltd.",
+        "relation": "parent organization",
+        "object": "Microsoft"
+      },
+      {
+        "id": "F4",
+        "subject": "University of London",
+        "relation": "subsidiary",
+        "object": "Birkbeck, University of London"
+      },
+      {
+        "id": "F5",
+        "subject": "Birkbeck, University of London",
+        "relation": "parent organization",
+        "object": "University of London"
+      },
+      {
+        "id": "F6",
+        "subject": "Birkbeck, University of London",
+        "relation": "inception",
+        "object": "1823"
+      },
+      {
+        "id": "F7",
+        "subject": "University of London",
+        "relation": "subsidiary",
+        "object": "Royal Central School of Speech & Drama"
+      },
+      {
+        "id": "F8",
+        "subject": "University of London",
+        "relation": "Twitter username",
+        "object": "UoLondon"
+      }
+    ],
+    "gold_plan": {
+      "start": "Birkbeck, University of London",
+      "steps": [
+        {
+          "relation": "parent organization",
+          "direction": "forward"
+        },
+        {
+          "relation": "Twitter username",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F5",
+      "F8"
+    ]
+  },
+  {
+    "id": "kqa-val-04805",
+    "question": "Which Twitter handle belongs to the Baltimore Orioles?",
+    "answer": "Orioles",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Hal Smith",
+        "relation": "member of sports team",
+        "object": "Baltimore Orioles"
+      },
+      {
+        "id": "F2",
+        "subject": "Baltimore Orioles",
+        "relation": "Twitter username",
+        "object": "Orioles"
+      },
+      {
+        "id": "F3",
+        "subject": "Baltimore Orioles",
+        "relation": "inception",
+        "object": "1894"
+      },
+      {
+        "id": "F4",
+        "subject": "Baltimore Orioles",
+        "relation": "official website",
+        "object": "http://baltimore.orioles.mlb.com"
+      },
+      {
+        "id": "F5",
+        "subject": "Baltimore Orioles",
+        "relation": "country",
+        "object": "United States of America"
+      },
+      {
+        "id": "F6",
+        "subject": "2005 Major League Baseball draft",
+        "relation": "participant",
+        "object": "Baltimore Orioles"
+      },
+      {
+        "id": "F7",
+        "subject": "The Offspring",
+        "relation": "Twitter username",
+        "object": "offspring"
+      },
+      {
+        "id": "F8",
+        "subject": "Don Johnson",
+        "relation": "member of sports team",
+        "object": "Baltimore Orioles"
+      }
+    ],
+    "gold_plan": {
+      "start": "Baltimore Orioles",
+      "steps": [
+        {
+          "relation": "Twitter username",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-val-10480",
+    "question": "What is the WOEID of Gwynedd?",
+    "answer": "12602221",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Rostock",
+        "relation": "WOEID",
+        "object": "689776"
+      },
+      {
+        "id": "F2",
+        "subject": "Gwynedd",
+        "relation": "WOEID",
+        "object": "12602221"
+      },
+      {
+        "id": "F3",
+        "subject": "Gwynedd",
+        "relation": "motto text",
+        "object": "Cadernid Gwynedd"
+      },
+      {
+        "id": "F4",
+        "subject": "Gwynedd",
+        "relation": "located in the administrative territorial entity",
+        "object": "Wales"
+      },
+      {
+        "id": "F5",
+        "subject": "Gwynedd",
+        "relation": "inception",
+        "object": "1996"
+      },
+      {
+        "id": "F6",
+        "subject": "Gwynedd",
+        "relation": "ISO 3166-2 code",
+        "object": "GB-GWN"
+      },
+      {
+        "id": "F7",
+        "subject": "Gwynedd",
+        "relation": "TOID",
+        "object": "7000000000025483"
+      },
+      {
+        "id": "F8",
+        "subject": "Gwynedd",
+        "relation": "area",
+        "object": "2548 square kilometre"
+      }
+    ],
+    "gold_plan": {
+      "start": "Gwynedd",
+      "steps": [
+        {
+          "relation": "WOEID",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-val-01530",
+    "question": "What position is the position held by Augustine of Hippo?",
+    "answer": "bishop",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Augustine of Hippo",
+        "relation": "date of birth",
+        "object": "354"
+      },
+      {
+        "id": "F2",
+        "subject": "Augustine of Hippo",
+        "relation": "Regensburg Classification",
+        "object": "BO 2700"
+      },
+      {
+        "id": "F3",
+        "subject": "Augustine of Hippo",
+        "relation": "position held",
+        "object": "bishop"
+      },
+      {
+        "id": "F4",
+        "subject": "St. Augustine",
+        "relation": "patron saint",
+        "object": "Augustine of Hippo"
+      },
+      {
+        "id": "F5",
+        "subject": "Margaret Thatcher",
+        "relation": "position held",
+        "object": "Prime Minister of the United Kingdom"
+      },
+      {
+        "id": "F6",
+        "subject": "bishop",
+        "relation": "SBC-2010 occupation code",
+        "object": "810203"
+      },
+      {
+        "id": "F7",
+        "subject": "Augustine of Hippo",
+        "relation": "name in native language",
+        "object": "Aurelius Augustinus"
+      },
+      {
+        "id": "F8",
+        "subject": "Augustine of Hippo",
+        "relation": "Library of Congress Classification",
+        "object": "BR1720.A9"
+      }
+    ],
+    "gold_plan": {
+      "start": "Augustine of Hippo",
+      "steps": [
+        {
+          "relation": "position held",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3"
+    ]
+  },
+  {
+    "id": "kqa-val-10774",
+    "question": "What is the number in the calendar series of the month preceding January?",
+    "answer": "12",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "July",
+        "relation": "series ordinal",
+        "object": "7"
+      },
+      {
+        "id": "F2",
+        "subject": "December",
+        "relation": "series ordinal",
+        "object": "12"
+      },
+      {
+        "id": "F3",
+        "subject": "January",
+        "relation": "follows",
+        "object": "December"
+      },
+      {
+        "id": "F4",
+        "subject": "programmer",
+        "relation": "properties for this type",
+        "object": "January"
+      },
+      {
+        "id": "F5",
+        "subject": "November",
+        "relation": "followed by",
+        "object": "December"
+      },
+      {
+        "id": "F6",
+        "subject": "January",
+        "relation": "Dewey Decimal Classification",
+        "object": "529.2"
+      },
+      {
+        "id": "F7",
+        "subject": "Jackass: The Movie",
+        "relation": "followed by",
+        "object": "Jackass Number Two"
+      },
+      {
+        "id": "F8",
+        "subject": "December",
+        "relation": "followed by",
+        "object": "January"
+      }
+    ],
+    "gold_plan": {
+      "start": "January",
+      "steps": [
+        {
+          "relation": "followed by",
+          "direction": "backward"
+        },
+        {
+          "relation": "series ordinal",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F8",
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-val-02181",
+    "question": "What is the edition number of the 1928 Summer Olympics?",
+    "answer": "9",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "1928 Summer Olympics",
+        "relation": "country",
+        "object": "Netherlands"
+      },
+      {
+        "id": "F2",
+        "subject": "1928 Summer Olympics",
+        "relation": "location",
+        "object": "Amsterdam"
+      },
+      {
+        "id": "F3",
+        "subject": "1928 Summer Olympics",
+        "relation": "point in time",
+        "object": "1928"
+      },
+      {
+        "id": "F4",
+        "subject": "1928 Summer Olympics",
+        "relation": "edition number",
+        "object": "9"
+      },
+      {
+        "id": "F5",
+        "subject": "1982 Cannes Film Festival",
+        "relation": "edition number",
+        "object": "35"
+      },
+      {
+        "id": "F6",
+        "subject": "1928 Summer Olympics",
+        "relation": "follows",
+        "object": "1924 Summer Olympics"
+      },
+      {
+        "id": "F7",
+        "subject": "1932 Summer Olympics",
+        "relation": "follows",
+        "object": "1928 Summer Olympics"
+      },
+      {
+        "id": "F8",
+        "subject": "1924 Summer Olympics",
+        "relation": "followed by",
+        "object": "1928 Summer Olympics"
+      }
+    ],
+    "gold_plan": {
+      "start": "1928 Summer Olympics",
+      "steps": [
+        {
+          "relation": "edition number",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4"
+    ]
+  },
+  {
+    "id": "kqa-val-03683",
+    "question": "What is the ISNI of John Leguizamo's record label?",
+    "answer": "0000 0004 0400 9416",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "John Leguizamo",
+        "relation": "number of children",
+        "object": "2"
+      },
+      {
+        "id": "F2",
+        "subject": "RCA Records",
+        "relation": "ISNI",
+        "object": "0000 0004 0400 9416"
+      },
+      {
+        "id": "F3",
+        "subject": "Leroy Shield",
+        "relation": "record label",
+        "object": "RCA Records"
+      },
+      {
+        "id": "F4",
+        "subject": "Kenny Rogers",
+        "relation": "record label",
+        "object": "RCA Records"
+      },
+      {
+        "id": "F5",
+        "subject": "Ice Age",
+        "relation": "voice actor",
+        "object": "John Leguizamo"
+      },
+      {
+        "id": "F6",
+        "subject": "Vanessa Hudgens",
+        "relation": "record label",
+        "object": "Hollywood Records"
+      },
+      {
+        "id": "F7",
+        "subject": "John Leguizamo",
+        "relation": "record label",
+        "object": "RCA Records"
+      },
+      {
+        "id": "F8",
+        "subject": "Stephen Sondheim",
+        "relation": "ISNI",
+        "object": "0000 0001 2096 8578"
+      }
+    ],
+    "gold_plan": {
+      "start": "John Leguizamo",
+      "steps": [
+        {
+          "relation": "record label",
+          "direction": "forward"
+        },
+        {
+          "relation": "ISNI",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7",
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-val-05641",
+    "question": "What ethnic group is geographically distributed in a geographic region which is the continent where The Hague is located ?",
+    "answer": "Romani people",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "The Hague",
+        "relation": "continent",
+        "object": "Europe"
+      },
+      {
+        "id": "F2",
+        "subject": "Tehran",
+        "relation": "continent",
+        "object": "Asia"
+      },
+      {
+        "id": "F3",
+        "subject": "The Hague",
+        "relation": "official website",
+        "object": "http://www.denhaag.nl/"
+      },
+      {
+        "id": "F4",
+        "subject": "Tracey Ullman",
+        "relation": "ethnic group",
+        "object": "Romani people"
+      },
+      {
+        "id": "F5",
+        "subject": "The Hague",
+        "relation": "shares border with",
+        "object": "Delft"
+      },
+      {
+        "id": "F6",
+        "subject": "Wallachia",
+        "relation": "continent",
+        "object": "Europe"
+      },
+      {
+        "id": "F7",
+        "subject": "Romani people",
+        "relation": "geographic distribution",
+        "object": "Europe"
+      },
+      {
+        "id": "F8",
+        "subject": "Spaniards",
+        "relation": "geographic distribution",
+        "object": "United States of America"
+      }
+    ],
+    "gold_plan": {
+      "start": "The Hague",
+      "steps": [
+        {
+          "relation": "continent",
+          "direction": "forward"
+        },
+        {
+          "relation": "geographic distribution",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1",
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-00310",
+    "question": "What is the ISNI of the person that is famous for world?",
+    "answer": "0000 0000 4361 9306",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Jerry Duplessis",
+        "relation": "ISNI",
+        "object": "0000 0000 4361 9306"
+      },
+      {
+        "id": "F2",
+        "subject": "Earth",
+        "relation": "said to be the same as",
+        "object": "world"
+      },
+      {
+        "id": "F3",
+        "subject": "Tracey Ullman",
+        "relation": "ISNI",
+        "object": "0000 0000 5931 9527"
+      },
+      {
+        "id": "F4",
+        "subject": "Moulin Rouge!",
+        "relation": "film distribute region",
+        "object": "world"
+      },
+      {
+        "id": "F5",
+        "subject": "world",
+        "relation": "famous people",
+        "object": "Jerry Duplessis"
+      },
+      {
+        "id": "F6",
+        "subject": "hard rock",
+        "relation": "famous people",
+        "object": "Gary Moore"
+      },
+      {
+        "id": "F7",
+        "subject": "Jerry Duplessis",
+        "relation": "date of birth",
+        "object": "1975-08-09"
+      },
+      {
+        "id": "F8",
+        "subject": "Jerry Duplessis",
+        "relation": "award received",
+        "object": "Golden Satellite Awards 2004"
+      }
+    ],
+    "gold_plan": {
+      "start": "world",
+      "steps": [
+        {
+          "relation": "famous people",
+          "direction": "forward"
+        },
+        {
+          "relation": "ISNI",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F5",
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-val-09874",
+    "question": "How high above sea level is the city where Raymond Burr was born?",
+    "answer": "60 metre",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Raymond Burr",
+        "relation": "ethnic group",
+        "object": "Scottish American"
+      },
+      {
+        "id": "F2",
+        "subject": "Jerome Flynn",
+        "relation": "place of birth",
+        "object": "Bromley"
+      },
+      {
+        "id": "F3",
+        "subject": "Raymond Burr",
+        "relation": "country of citizenship",
+        "object": "Canada"
+      },
+      {
+        "id": "F4",
+        "subject": "New Mexico",
+        "relation": "cast member",
+        "object": "Raymond Burr"
+      },
+      {
+        "id": "F5",
+        "subject": "Raymond Burr",
+        "relation": "place of birth",
+        "object": "New Westminster"
+      },
+      {
+        "id": "F6",
+        "subject": "New Westminster",
+        "relation": "inception",
+        "object": "1865-01-01"
+      },
+      {
+        "id": "F7",
+        "subject": "San Mateo",
+        "relation": "elevation above sea level",
+        "object": "46 foot"
+      },
+      {
+        "id": "F8",
+        "subject": "New Westminster",
+        "relation": "elevation above sea level",
+        "object": "60 metre"
+      }
+    ],
+    "gold_plan": {
+      "start": "Raymond Burr",
+      "steps": [
+        {
+          "relation": "place of birth",
+          "direction": "forward"
+        },
+        {
+          "relation": "elevation above sea level",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F5",
+      "F8"
+    ]
+  },
+  {
+    "id": "kqa-val-08512",
+    "question": "What movie was produced by Anna Faris ?",
+    "answer": "The House Bunny",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Brokeback Mountain",
+        "relation": "cast member",
+        "object": "Anna Faris"
+      },
+      {
+        "id": "F2",
+        "subject": "Anna Faris",
+        "relation": "height",
+        "object": "1.63 metre"
+      },
+      {
+        "id": "F3",
+        "subject": "Scary Movie 2",
+        "relation": "cast member",
+        "object": "Anna Faris"
+      },
+      {
+        "id": "F4",
+        "subject": "Anna Faris",
+        "relation": "occupation",
+        "object": "film producer"
+      },
+      {
+        "id": "F5",
+        "subject": "Babe",
+        "relation": "producer",
+        "object": "George Miller"
+      },
+      {
+        "id": "F6",
+        "subject": "The House Bunny",
+        "relation": "cast member",
+        "object": "Hugh Hefner"
+      },
+      {
+        "id": "F7",
+        "subject": "The House Bunny",
+        "relation": "producer",
+        "object": "Anna Faris"
+      },
+      {
+        "id": "F8",
+        "subject": "The House Bunny",
+        "relation": "production company",
+        "object": "Happy Madison Productions"
+      }
+    ],
+    "gold_plan": {
+      "start": "Anna Faris",
+      "steps": [
+        {
+          "relation": "producer",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-03347",
+    "question": "What is the CANTIC-ID for the person who is the teacher of Sergei Prokofiev?",
+    "answer": "a10209359",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Igor Stravinsky",
+        "relation": "student of",
+        "object": "Nikolai Rimsky-Korsakov"
+      },
+      {
+        "id": "F2",
+        "subject": "Sergei Prokofiev",
+        "relation": "country of citizenship",
+        "object": "Soviet Union"
+      },
+      {
+        "id": "F3",
+        "subject": "Sergei Prokofiev",
+        "relation": "student of",
+        "object": "Nikolai Rimsky-Korsakov"
+      },
+      {
+        "id": "F4",
+        "subject": "Nikolai Rimsky-Korsakov",
+        "relation": "date of death",
+        "object": "1908-06-21"
+      },
+      {
+        "id": "F5",
+        "subject": "Edward Dmytryk",
+        "relation": "CANTIC-ID",
+        "object": "a10074119"
+      },
+      {
+        "id": "F6",
+        "subject": "chamber music",
+        "relation": "famous people",
+        "object": "Nikolai Rimsky-Korsakov"
+      },
+      {
+        "id": "F7",
+        "subject": "Sergei Prokofiev",
+        "relation": "CANTIC-ID",
+        "object": "a10405938"
+      },
+      {
+        "id": "F8",
+        "subject": "Nikolai Rimsky-Korsakov",
+        "relation": "CANTIC-ID",
+        "object": "a10209359"
+      }
+    ],
+    "gold_plan": {
+      "start": "Sergei Prokofiev",
+      "steps": [
+        {
+          "relation": "student of",
+          "direction": "forward"
+        },
+        {
+          "relation": "CANTIC-ID",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3",
+      "F8"
+    ]
+  },
+  {
+    "id": "kqa-val-06665",
+    "question": "What administrative territorial entity's capital is the United States city that is the birthplace of Kristin Davis?",
+    "answer": "Boulder County",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Joe Walsh",
+        "relation": "place of birth",
+        "object": "Chicago"
+      },
+      {
+        "id": "F2",
+        "subject": "Boulder",
+        "relation": "official website",
+        "object": "http://www.bouldercolorado.gov"
+      },
+      {
+        "id": "F3",
+        "subject": "Santo Domingo",
+        "relation": "capital of",
+        "object": "Dominican Republic"
+      },
+      {
+        "id": "F4",
+        "subject": "Boulder County",
+        "relation": "area",
+        "object": "1946 square kilometre"
+      },
+      {
+        "id": "F5",
+        "subject": "Kristin Davis",
+        "relation": "award received",
+        "object": "8th Screen Actors Guild Awards"
+      },
+      {
+        "id": "F6",
+        "subject": "Boulder County",
+        "relation": "population",
+        "object": "296318"
+      },
+      {
+        "id": "F7",
+        "subject": "Boulder",
+        "relation": "capital of",
+        "object": "Boulder County"
+      },
+      {
+        "id": "F8",
+        "subject": "Kristin Davis",
+        "relation": "place of birth",
+        "object": "Boulder"
+      }
+    ],
+    "gold_plan": {
+      "start": "Kristin Davis",
+      "steps": [
+        {
+          "relation": "place of birth",
+          "direction": "forward"
+        },
+        {
+          "relation": "capital of",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F8",
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-10702",
+    "question": "What is the area for the U.S. city that is the birthplace of Ben Gibbard?",
+    "answer": "83.140067 square kilometre",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Ben Gibbard",
+        "relation": "height",
+        "object": "188 centimetre"
+      },
+      {
+        "id": "F2",
+        "subject": "Bonn",
+        "relation": "area",
+        "object": "141 square kilometre"
+      },
+      {
+        "id": "F3",
+        "subject": "Ben Gibbard",
+        "relation": "place of birth",
+        "object": "Bremerton"
+      },
+      {
+        "id": "F4",
+        "subject": "Ben Gibbard",
+        "relation": "residence",
+        "object": "Seattle"
+      },
+      {
+        "id": "F5",
+        "subject": "Bremerton",
+        "relation": "located in time zone",
+        "object": "Pacific Time Zone"
+      },
+      {
+        "id": "F6",
+        "subject": "Bremerton",
+        "relation": "area",
+        "object": "83.140067 square kilometre"
+      },
+      {
+        "id": "F7",
+        "subject": "Ben Gibbard",
+        "relation": "Twitter username",
+        "object": "Gibbstack"
+      },
+      {
+        "id": "F8",
+        "subject": "Andre Braugher",
+        "relation": "place of birth",
+        "object": "Chicago"
+      }
+    ],
+    "gold_plan": {
+      "start": "Ben Gibbard",
+      "steps": [
+        {
+          "relation": "place of birth",
+          "direction": "forward"
+        },
+        {
+          "relation": "area",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3",
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-val-10597",
+    "question": "What is the Dewey Decimal Classification of the capital of Province of Como?",
+    "answer": "2--45231",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Como",
+        "relation": "Italian cadastre code",
+        "object": "C933"
+      },
+      {
+        "id": "F2",
+        "subject": "Province of Como",
+        "relation": "local dialing code",
+        "object": "0331"
+      },
+      {
+        "id": "F3",
+        "subject": "Como",
+        "relation": "capital of",
+        "object": "Province of Como"
+      },
+      {
+        "id": "F4",
+        "subject": "Saint Petersburg",
+        "relation": "capital of",
+        "object": "Russian Soviet Federative Socialist Republic"
+      },
+      {
+        "id": "F5",
+        "subject": "Como",
+        "relation": "population",
+        "object": "84378"
+      },
+      {
+        "id": "F6",
+        "subject": "Autonomous Republic of Crimea",
+        "relation": "Dewey Decimal Classification",
+        "object": "2--4771"
+      },
+      {
+        "id": "F7",
+        "subject": "Como",
+        "relation": "Dewey Decimal Classification",
+        "object": "2--45231"
+      },
+      {
+        "id": "F8",
+        "subject": "Como",
+        "relation": "located in the administrative territorial entity",
+        "object": "Province of Como"
+      }
+    ],
+    "gold_plan": {
+      "start": "Province of Como",
+      "steps": [
+        {
+          "relation": "capital of",
+          "direction": "backward"
+        },
+        {
+          "relation": "Dewey Decimal Classification",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3",
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-val-07045",
+    "question": "What elevation above sea level is the city that functions as an administrative division of Coconino County?",
+    "answer": "2106 metre",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Flagstaff",
+        "relation": "elevation above sea level",
+        "object": "2106 metre"
+      },
+      {
+        "id": "F2",
+        "subject": "Flagstaff",
+        "relation": "WOEID",
+        "object": "2404049"
+      },
+      {
+        "id": "F3",
+        "subject": "Tennessee",
+        "relation": "contains administrative territorial entity",
+        "object": "Madison County"
+      },
+      {
+        "id": "F4",
+        "subject": "St. Petersburg",
+        "relation": "elevation above sea level",
+        "object": "134 metre"
+      },
+      {
+        "id": "F5",
+        "subject": "Flagstaff",
+        "relation": "population",
+        "object": "1271"
+      },
+      {
+        "id": "F6",
+        "subject": "San Juan County",
+        "relation": "shares border with",
+        "object": "Coconino County"
+      },
+      {
+        "id": "F7",
+        "subject": "Coconino County",
+        "relation": "population",
+        "object": "139097"
+      },
+      {
+        "id": "F8",
+        "subject": "Coconino County",
+        "relation": "contains administrative territorial entity",
+        "object": "Flagstaff"
+      }
+    ],
+    "gold_plan": {
+      "start": "Coconino County",
+      "steps": [
+        {
+          "relation": "contains administrative territorial entity",
+          "direction": "forward"
+        },
+        {
+          "relation": "elevation above sea level",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F8",
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-val-06103",
+    "question": "What is the local dialing code for a city that is the capital of Buenos Aires Province?",
+    "answer": "0221",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Rensselaer County",
+        "relation": "capital",
+        "object": "Troy"
+      },
+      {
+        "id": "F2",
+        "subject": "La Plata",
+        "relation": "population",
+        "object": "799523"
+      },
+      {
+        "id": "F3",
+        "subject": "La Plata",
+        "relation": "twinned administrative body",
+        "object": "Porto Alegre"
+      },
+      {
+        "id": "F4",
+        "subject": "Buenos Aires Province",
+        "relation": "capital",
+        "object": "La Plata"
+      },
+      {
+        "id": "F5",
+        "subject": "Buenos Aires",
+        "relation": "shares border with",
+        "object": "Buenos Aires Province"
+      },
+      {
+        "id": "F6",
+        "subject": "La Plata",
+        "relation": "local dialing code",
+        "object": "0221"
+      },
+      {
+        "id": "F7",
+        "subject": "Buenos Aires Province",
+        "relation": "country",
+        "object": "Argentina"
+      },
+      {
+        "id": "F8",
+        "subject": "Alameda County",
+        "relation": "local dialing code",
+        "object": "510, 925"
+      }
+    ],
+    "gold_plan": {
+      "start": "Buenos Aires Province",
+      "steps": [
+        {
+          "relation": "capital",
+          "direction": "forward"
+        },
+        {
+          "relation": "local dialing code",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4",
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-val-05082",
+    "question": "Which person is the spouse of the person educated at University of Western Australia?",
+    "answer": "Vincent D'Onofrio",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Greta Scacchi",
+        "relation": "spouse",
+        "object": "Vincent D'Onofrio"
+      },
+      {
+        "id": "F2",
+        "subject": "War and Peace",
+        "relation": "cast member",
+        "object": "Greta Scacchi"
+      },
+      {
+        "id": "F3",
+        "subject": "University of Western Australia",
+        "relation": "students count",
+        "object": "25000"
+      },
+      {
+        "id": "F4",
+        "subject": "Vincent D'Onofrio",
+        "relation": "ISNI",
+        "object": "0000 0001 0921 8151"
+      },
+      {
+        "id": "F5",
+        "subject": "Jill Clayburgh",
+        "relation": "educated at",
+        "object": "Sarah Lawrence College"
+      },
+      {
+        "id": "F6",
+        "subject": "University of Western Australia",
+        "relation": "inception",
+        "object": "1911"
+      },
+      {
+        "id": "F7",
+        "subject": "Emilio Estevez",
+        "relation": "spouse",
+        "object": "Paula Abdul"
+      },
+      {
+        "id": "F8",
+        "subject": "Greta Scacchi",
+        "relation": "educated at",
+        "object": "University of Western Australia"
+      }
+    ],
+    "gold_plan": {
+      "start": "University of Western Australia",
+      "steps": [
+        {
+          "relation": "educated at",
+          "direction": "backward"
+        },
+        {
+          "relation": "spouse",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F8",
+      "F1"
+    ]
+  }
+]

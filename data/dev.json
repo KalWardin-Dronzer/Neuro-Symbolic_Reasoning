@@ -1,0 +1,1412 @@
+[
+  {
+    "id": "kqa-train-25694",
+    "question": "Who is the person whose father is Jeetendra?",
+    "answer": "Ekta Kapoor",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Jeetendra",
+        "relation": "country of citizenship",
+        "object": "British Raj"
+      },
+      {
+        "id": "F2",
+        "subject": "Ekta Kapoor",
+        "relation": "date of birth",
+        "object": "1975-06-07"
+      },
+      {
+        "id": "F3",
+        "subject": "Ekta Kapoor",
+        "relation": "country of citizenship",
+        "object": "India"
+      },
+      {
+        "id": "F4",
+        "subject": "Ekta Kapoor",
+        "relation": "occupation",
+        "object": "film producer"
+      },
+      {
+        "id": "F5",
+        "subject": "Jeetendra",
+        "relation": "name in native language",
+        "object": "Jeetendra"
+      },
+      {
+        "id": "F6",
+        "subject": "Ekta Kapoor",
+        "relation": "father",
+        "object": "Jeetendra"
+      },
+      {
+        "id": "F7",
+        "subject": "Robin Thicke",
+        "relation": "father",
+        "object": "Alan Thicke"
+      },
+      {
+        "id": "F8",
+        "subject": "Jeetendra",
+        "relation": "languages spoken, written or signed",
+        "object": "Hindi"
+      }
+    ],
+    "gold_plan": {
+      "start": "Jeetendra",
+      "steps": [
+        {
+          "relation": "father",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-train-68704",
+    "question": "Which art school is the education place of the human that is Mrs. Miniver's production designer?",
+    "answer": "Art Students League of New York",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Mrs. Miniver",
+        "relation": "production designer",
+        "object": "Cedric Gibbons"
+      },
+      {
+        "id": "F2",
+        "subject": "Mrs. Miniver",
+        "relation": "distributor",
+        "object": "Metro-Goldwyn-Mayer"
+      },
+      {
+        "id": "F3",
+        "subject": "Mrs. Miniver",
+        "relation": "nominated for",
+        "object": "Academy Award for Best Supporting Actress"
+      },
+      {
+        "id": "F4",
+        "subject": "Cedric Gibbons",
+        "relation": "ISNI",
+        "object": "0000 0001 1628 7649"
+      },
+      {
+        "id": "F5",
+        "subject": "Cedric Gibbons",
+        "relation": "educated at",
+        "object": "Art Students League of New York"
+      },
+      {
+        "id": "F6",
+        "subject": "The Madness of King George",
+        "relation": "production designer",
+        "object": "Ken Adam"
+      },
+      {
+        "id": "F7",
+        "subject": "Art Students League of New York",
+        "relation": "official website",
+        "object": "http://www.theartstudentsleague.org/"
+      },
+      {
+        "id": "F8",
+        "subject": "Friedrich Schiller",
+        "relation": "educated at",
+        "object": "University of Jena"
+      }
+    ],
+    "gold_plan": {
+      "start": "Mrs. Miniver",
+      "steps": [
+        {
+          "relation": "production designer",
+          "direction": "forward"
+        },
+        {
+          "relation": "educated at",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1",
+      "F5"
+    ]
+  },
+  {
+    "id": "kqa-train-72286",
+    "question": "Which big city is located in Schleswig-Holstein?",
+    "answer": "Kiel",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Kiel",
+        "relation": "elevation above sea level",
+        "object": "5 metre"
+      },
+      {
+        "id": "F2",
+        "subject": "Schleswig-Holstein",
+        "relation": "shares border with",
+        "object": "Mecklenburg-Vorpommern"
+      },
+      {
+        "id": "F3",
+        "subject": "Kiel",
+        "relation": "located in the administrative territorial entity",
+        "object": "Schleswig-Holstein"
+      },
+      {
+        "id": "F4",
+        "subject": "Kiel",
+        "relation": "German district key",
+        "object": "01002"
+      },
+      {
+        "id": "F5",
+        "subject": "Kyrgyzstan",
+        "relation": "located in the administrative territorial entity",
+        "object": "World Trade Organization"
+      },
+      {
+        "id": "F6",
+        "subject": "Kiel",
+        "relation": "country",
+        "object": "German Empire"
+      },
+      {
+        "id": "F7",
+        "subject": "Schleswig-Holstein",
+        "relation": "population",
+        "object": "2806531"
+      },
+      {
+        "id": "F8",
+        "subject": "Hamburg",
+        "relation": "shares border with",
+        "object": "Schleswig-Holstein"
+      }
+    ],
+    "gold_plan": {
+      "start": "Schleswig-Holstein",
+      "steps": [
+        {
+          "relation": "located in the administrative territorial entity",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F3"
+    ]
+  },
+  {
+    "id": "kqa-train-66804",
+    "question": "Which person is a voice actor on Persepolis?",
+    "answer": "Catherine Deneuve",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Persepolis",
+        "relation": "film release region",
+        "object": "Austria"
+      },
+      {
+        "id": "F2",
+        "subject": "Persepolis",
+        "relation": "film release region",
+        "object": "Japan"
+      },
+      {
+        "id": "F3",
+        "subject": "8 Women",
+        "relation": "cast member",
+        "object": "Catherine Deneuve"
+      },
+      {
+        "id": "F4",
+        "subject": "Persepolis",
+        "relation": "producer",
+        "object": "Kathleen Kennedy"
+      },
+      {
+        "id": "F5",
+        "subject": "Marcello Mastroianni",
+        "relation": "partner",
+        "object": "Catherine Deneuve"
+      },
+      {
+        "id": "F6",
+        "subject": "Persepolis",
+        "relation": "voice actor",
+        "object": "Catherine Deneuve"
+      },
+      {
+        "id": "F7",
+        "subject": "Robot Chicken",
+        "relation": "voice actor",
+        "object": "Stan Lee"
+      },
+      {
+        "id": "F8",
+        "subject": "Persepolis",
+        "relation": "official website",
+        "object": "http://www.sonypictures.com/movies/persepolis/"
+      }
+    ],
+    "gold_plan": {
+      "start": "Persepolis",
+      "steps": [
+        {
+          "relation": "voice actor",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-train-84893",
+    "question": "When did Pamela Anderson's career begin?",
+    "answer": "1989",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Pamela Anderson",
+        "relation": "work period (start)",
+        "object": "1989"
+      },
+      {
+        "id": "F2",
+        "subject": "Pamela Anderson",
+        "relation": "family name",
+        "object": "Anderson"
+      },
+      {
+        "id": "F3",
+        "subject": "Pamela Anderson",
+        "relation": "birth name",
+        "object": "Pamela Denise Anderson"
+      },
+      {
+        "id": "F4",
+        "subject": "Pamela Anderson",
+        "relation": "country of citizenship",
+        "object": "United States of America"
+      },
+      {
+        "id": "F5",
+        "subject": "Pamela Anderson",
+        "relation": "country of citizenship",
+        "object": "Canada"
+      },
+      {
+        "id": "F6",
+        "subject": "Pamela Anderson",
+        "relation": "occupation",
+        "object": "Playboy Playmate"
+      },
+      {
+        "id": "F7",
+        "subject": "Pamela Anderson",
+        "relation": "eye color",
+        "object": "blue"
+      },
+      {
+        "id": "F8",
+        "subject": "Serj Tankian",
+        "relation": "work period (start)",
+        "object": "1992"
+      }
+    ],
+    "gold_plan": {
+      "start": "Pamela Anderson",
+      "steps": [
+        {
+          "relation": "work period (start)",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-train-44354",
+    "question": "Which United States city is the headquarter location of the organization that owns Avalon Hill?",
+    "answer": "Pawtucket",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Hasbro, Inc.",
+        "relation": "headquarters location",
+        "object": "Pawtucket"
+      },
+      {
+        "id": "F2",
+        "subject": "Pawtucket",
+        "relation": "official website",
+        "object": "http://www.pawtucketri.com"
+      },
+      {
+        "id": "F3",
+        "subject": "Albany",
+        "relation": "owned by",
+        "object": "Peterhouse"
+      },
+      {
+        "id": "F4",
+        "subject": "Avalon Hill",
+        "relation": "owned by",
+        "object": "Hasbro, Inc."
+      },
+      {
+        "id": "F5",
+        "subject": "Hasbro, Inc.",
+        "relation": "Twitter username",
+        "object": "HasbroNews"
+      },
+      {
+        "id": "F6",
+        "subject": "Indian Army",
+        "relation": "headquarters location",
+        "object": "New Delhi"
+      },
+      {
+        "id": "F7",
+        "subject": "The Transformers",
+        "relation": "creator",
+        "object": "Hasbro, Inc."
+      },
+      {
+        "id": "F8",
+        "subject": "Avalon Hill",
+        "relation": "inception",
+        "object": "1958-01-01"
+      }
+    ],
+    "gold_plan": {
+      "start": "Avalon Hill",
+      "steps": [
+        {
+          "relation": "owned by",
+          "direction": "forward"
+        },
+        {
+          "relation": "headquarters location",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4",
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-train-65576",
+    "question": "What is ISN of a person that is a member of King Crimson?",
+    "answer": "0000 0001 1496 0625",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Tony Levin",
+        "relation": "member of",
+        "object": "King Crimson"
+      },
+      {
+        "id": "F2",
+        "subject": "Tony Levin",
+        "relation": "ISNI",
+        "object": "0000 0001 1496 0625"
+      },
+      {
+        "id": "F3",
+        "subject": "Tony Levin",
+        "relation": "birth name",
+        "object": "Anthony Frederick Levin"
+      },
+      {
+        "id": "F4",
+        "subject": "King Crimson",
+        "relation": "CANTIC-ID",
+        "object": "a10249126"
+      },
+      {
+        "id": "F5",
+        "subject": "experimental rock",
+        "relation": "famous people",
+        "object": "Tony Levin"
+      },
+      {
+        "id": "F6",
+        "subject": "Fiji",
+        "relation": "member of",
+        "object": "World Trade Organization"
+      },
+      {
+        "id": "F7",
+        "subject": "Minnie Driver",
+        "relation": "ISNI",
+        "object": "0000 0001 1030 3492"
+      },
+      {
+        "id": "F8",
+        "subject": "Tony Levin",
+        "relation": "given name",
+        "object": "Frederick"
+      }
+    ],
+    "gold_plan": {
+      "start": "King Crimson",
+      "steps": [
+        {
+          "relation": "member of",
+          "direction": "backward"
+        },
+        {
+          "relation": "ISNI",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1",
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-train-76029",
+    "question": "What is the Twitter username of the member of Weezer?",
+    "answer": "riverscuomo",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Rivers Cuomo",
+        "relation": "educated at",
+        "object": "Berklee College of Music"
+      },
+      {
+        "id": "F2",
+        "subject": "Bergamo",
+        "relation": "Twitter username",
+        "object": "comunedibergamo"
+      },
+      {
+        "id": "F3",
+        "subject": "Niels Bohr",
+        "relation": "member of",
+        "object": "American Philosophical Society"
+      },
+      {
+        "id": "F4",
+        "subject": "Weezer",
+        "relation": "influenced by",
+        "object": "Sonic Youth"
+      },
+      {
+        "id": "F5",
+        "subject": "Weezer",
+        "relation": "ISNI",
+        "object": "0000 0001 0941 4267"
+      },
+      {
+        "id": "F6",
+        "subject": "Rivers Cuomo",
+        "relation": "Instagram username",
+        "object": "rivers_cuomo"
+      },
+      {
+        "id": "F7",
+        "subject": "Rivers Cuomo",
+        "relation": "member of",
+        "object": "Weezer"
+      },
+      {
+        "id": "F8",
+        "subject": "Rivers Cuomo",
+        "relation": "Twitter username",
+        "object": "riverscuomo"
+      }
+    ],
+    "gold_plan": {
+      "start": "Weezer",
+      "steps": [
+        {
+          "relation": "member of",
+          "direction": "backward"
+        },
+        {
+          "relation": "Twitter username",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7",
+      "F8"
+    ]
+  },
+  {
+    "id": "kqa-train-90092",
+    "question": "what is the nickname for University of Oslo?",
+    "answer": "'''UiO'''",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "University of Oslo",
+        "relation": "ISNI",
+        "object": "0000 0004 1936 8921"
+      },
+      {
+        "id": "F2",
+        "subject": "University of Oslo",
+        "relation": "IPv6 routing prefix",
+        "object": "2001:700:100::/40"
+      },
+      {
+        "id": "F3",
+        "subject": "University of Oslo",
+        "relation": "native label",
+        "object": "Universitetet i Oslo"
+      },
+      {
+        "id": "F4",
+        "subject": "North Macedonia",
+        "relation": "short name",
+        "object": "🇲🇰"
+      },
+      {
+        "id": "F5",
+        "subject": "University of Oslo",
+        "relation": "short name",
+        "object": "'''UiO'''"
+      },
+      {
+        "id": "F6",
+        "subject": "University of Oslo",
+        "relation": "students count",
+        "object": "32000"
+      },
+      {
+        "id": "F7",
+        "subject": "University of Oslo",
+        "relation": "located in the administrative territorial entity",
+        "object": "Oslo"
+      },
+      {
+        "id": "F8",
+        "subject": "University of Oslo",
+        "relation": "inception",
+        "object": "1811"
+      }
+    ],
+    "gold_plan": {
+      "start": "University of Oslo",
+      "steps": [
+        {
+          "relation": "short name",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F5"
+    ]
+  },
+  {
+    "id": "kqa-train-69489",
+    "question": "What is the Dewey Decimal Classification of a Christian holy day that is the origin of December ?",
+    "answer": "394.2663",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Christmas",
+        "relation": "Dewey Decimal Classification",
+        "object": "394.2663"
+      },
+      {
+        "id": "F2",
+        "subject": "December",
+        "relation": "named after",
+        "object": "Christmas"
+      },
+      {
+        "id": "F3",
+        "subject": "Austin",
+        "relation": "Dewey Decimal Classification",
+        "object": "2--76431"
+      },
+      {
+        "id": "F4",
+        "subject": "Nokia",
+        "relation": "named after",
+        "object": "Nokia"
+      },
+      {
+        "id": "F5",
+        "subject": "Georgia",
+        "relation": "public holiday",
+        "object": "Christmas"
+      },
+      {
+        "id": "F6",
+        "subject": "South Africa",
+        "relation": "public holiday",
+        "object": "Christmas"
+      },
+      {
+        "id": "F7",
+        "subject": "Merry Christmas, Mr. Lawrence",
+        "relation": "main subject",
+        "object": "Christmas"
+      },
+      {
+        "id": "F8",
+        "subject": "December",
+        "relation": "name",
+        "object": "декабря"
+      }
+    ],
+    "gold_plan": {
+      "start": "December",
+      "steps": [
+        {
+          "relation": "named after",
+          "direction": "forward"
+        },
+        {
+          "relation": "Dewey Decimal Classification",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F2",
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-train-77370",
+    "question": "What former French region has the captital Montpellier?",
+    "answer": "Languedoc-Roussillon",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Languedoc-Roussillon",
+        "relation": "capital",
+        "object": "Montpellier"
+      },
+      {
+        "id": "F2",
+        "subject": "Montpellier Hérault Sport Club",
+        "relation": "headquarters location",
+        "object": "Montpellier"
+      },
+      {
+        "id": "F3",
+        "subject": "Montpellier",
+        "relation": "INSEE municipality code",
+        "object": "34172"
+      },
+      {
+        "id": "F4",
+        "subject": "Sherbrooke",
+        "relation": "twinned administrative body",
+        "object": "Montpellier"
+      },
+      {
+        "id": "F5",
+        "subject": "Languedoc-Roussillon",
+        "relation": "INSEE region code",
+        "object": "91"
+      },
+      {
+        "id": "F6",
+        "subject": "Montpellier",
+        "relation": "area",
+        "object": "56.88 square kilometre"
+      },
+      {
+        "id": "F7",
+        "subject": "Rockingham County",
+        "relation": "capital",
+        "object": "Exeter"
+      },
+      {
+        "id": "F8",
+        "subject": "Montpellier",
+        "relation": "twinned administrative body",
+        "object": "Rio de Janeiro"
+      }
+    ],
+    "gold_plan": {
+      "start": "Montpellier",
+      "steps": [
+        {
+          "relation": "capital",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1"
+    ]
+  },
+  {
+    "id": "kqa-train-14007",
+    "question": "When was Ruby Dee born?",
+    "answer": "1922-10-27",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Norman Foster",
+        "relation": "date of birth",
+        "object": "1935-06-01"
+      },
+      {
+        "id": "F2",
+        "subject": "Ruby Dee",
+        "relation": "spouse",
+        "object": "Ossie Davis"
+      },
+      {
+        "id": "F3",
+        "subject": "St. Louis Blues",
+        "relation": "cast member",
+        "object": "Ruby Dee"
+      },
+      {
+        "id": "F4",
+        "subject": "Do the Right Thing",
+        "relation": "cast member",
+        "object": "Ruby Dee"
+      },
+      {
+        "id": "F5",
+        "subject": "Ruby Dee",
+        "relation": "nominated for",
+        "object": "Academy Award for Best Supporting Actress"
+      },
+      {
+        "id": "F6",
+        "subject": "American Gangster",
+        "relation": "cast member",
+        "object": "Ruby Dee"
+      },
+      {
+        "id": "F7",
+        "subject": "Ruby Dee",
+        "relation": "date of birth",
+        "object": "1922-10-27"
+      },
+      {
+        "id": "F8",
+        "subject": "Ruby Dee",
+        "relation": "place of death",
+        "object": "New Rochelle"
+      }
+    ],
+    "gold_plan": {
+      "start": "Ruby Dee",
+      "steps": [
+        {
+          "relation": "date of birth",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-train-11271",
+    "question": "When was Battle Royale published?",
+    "answer": "2000-01-01",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Battle Royale",
+        "relation": "film release region",
+        "object": "Argentina"
+      },
+      {
+        "id": "F2",
+        "subject": "Battle Royale",
+        "relation": "official website",
+        "object": "https://web.archive.org/web/20170425124833/http://www.br3d.jp/"
+      },
+      {
+        "id": "F3",
+        "subject": "Battle Royale",
+        "relation": "film release region",
+        "object": "Germany"
+      },
+      {
+        "id": "F4",
+        "subject": "Battle Royale",
+        "relation": "film release region",
+        "object": "Finland"
+      },
+      {
+        "id": "F5",
+        "subject": "In & Out",
+        "relation": "publication date",
+        "object": "1997-01-01"
+      },
+      {
+        "id": "F6",
+        "subject": "Battle Royale",
+        "relation": "publication date",
+        "object": "2000-01-01"
+      },
+      {
+        "id": "F7",
+        "subject": "Battle Royale",
+        "relation": "film release region",
+        "object": "United States of America"
+      },
+      {
+        "id": "F8",
+        "subject": "Battle Royale",
+        "relation": "film release region",
+        "object": "Chile"
+      }
+    ],
+    "gold_plan": {
+      "start": "Battle Royale",
+      "steps": [
+        {
+          "relation": "publication date",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F6"
+    ]
+  },
+  {
+    "id": "kqa-train-00527",
+    "question": "Tell me the person who died in the city with millions of inhabitants that is where Sharmila Tagore died.",
+    "answer": "N. T. Rama Rao",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Sharmila Tagore",
+        "relation": "place of birth",
+        "object": "Hyderabad"
+      },
+      {
+        "id": "F2",
+        "subject": "N. T. Rama Rao",
+        "relation": "occupation",
+        "object": "film producer"
+      },
+      {
+        "id": "F3",
+        "subject": "Hyderabad",
+        "relation": "male population",
+        "object": "1901271"
+      },
+      {
+        "id": "F4",
+        "subject": "Hyderabad",
+        "relation": "local dialing code",
+        "object": "040"
+      },
+      {
+        "id": "F5",
+        "subject": "America Ferrera",
+        "relation": "place of birth",
+        "object": "Los Angeles"
+      },
+      {
+        "id": "F6",
+        "subject": "Sharmila Tagore",
+        "relation": "country of citizenship",
+        "object": "India"
+      },
+      {
+        "id": "F7",
+        "subject": "Lena Horne",
+        "relation": "place of death",
+        "object": "New York City"
+      },
+      {
+        "id": "F8",
+        "subject": "N. T. Rama Rao",
+        "relation": "place of death",
+        "object": "Hyderabad"
+      }
+    ],
+    "gold_plan": {
+      "start": "Sharmila Tagore",
+      "steps": [
+        {
+          "relation": "place of birth",
+          "direction": "forward"
+        },
+        {
+          "relation": "place of death",
+          "direction": "backward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1",
+      "F8"
+    ]
+  },
+  {
+    "id": "kqa-train-44286",
+    "question": "What 'agent' comrpises the parent organization of Saint Mary's College of California  ?",
+    "answer": "United States Conference of Catholic Bishops",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "United States Conference of Catholic Bishops",
+        "relation": "ISNI",
+        "object": "0000 0001 2110 4368"
+      },
+      {
+        "id": "F2",
+        "subject": "United States Conference of Catholic Bishops",
+        "relation": "ISBN publisher prefix",
+        "object": "978-1-60135"
+      },
+      {
+        "id": "F3",
+        "subject": "Saint Mary's College of California",
+        "relation": "DOI prefix",
+        "object": "10.18263"
+      },
+      {
+        "id": "F4",
+        "subject": "Atco Records",
+        "relation": "parent organization",
+        "object": "Warner Music Group"
+      },
+      {
+        "id": "F5",
+        "subject": "Saint Mary's College of California",
+        "relation": "religion",
+        "object": "Catholic Church"
+      },
+      {
+        "id": "F6",
+        "subject": "Saint Mary's College of California",
+        "relation": "located at street address",
+        "object": "1928 Saint Marys Road, Moraga, CA, 94575"
+      },
+      {
+        "id": "F7",
+        "subject": "Saint Mary's College of California",
+        "relation": "parent organization",
+        "object": "United States Conference of Catholic Bishops"
+      },
+      {
+        "id": "F8",
+        "subject": "Saint Mary's College of California",
+        "relation": "inception",
+        "object": "1863"
+      }
+    ],
+    "gold_plan": {
+      "start": "Saint Mary's College of California",
+      "steps": [
+        {
+          "relation": "parent organization",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-train-30849",
+    "question": "On Twitter, what is the username of the association football club headquartered in Tallinn?",
+    "answer": "levadiafc",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "FC Levadia Tallinn",
+        "relation": "official color",
+        "object": "green"
+      },
+      {
+        "id": "F2",
+        "subject": "FC Levadia Tallinn",
+        "relation": "Twitter username",
+        "object": "levadiafc"
+      },
+      {
+        "id": "F3",
+        "subject": "Hayley Williams",
+        "relation": "Twitter username",
+        "object": "yelyahwilliams"
+      },
+      {
+        "id": "F4",
+        "subject": "Tallinn",
+        "relation": "population",
+        "object": "413782"
+      },
+      {
+        "id": "F5",
+        "subject": "Avalon Hill",
+        "relation": "headquarters location",
+        "object": "Baltimore"
+      },
+      {
+        "id": "F6",
+        "subject": "Moscow",
+        "relation": "twinned administrative body",
+        "object": "Tallinn"
+      },
+      {
+        "id": "F7",
+        "subject": "Tallinn",
+        "relation": "continent",
+        "object": "Europe"
+      },
+      {
+        "id": "F8",
+        "subject": "FC Levadia Tallinn",
+        "relation": "headquarters location",
+        "object": "Tallinn"
+      }
+    ],
+    "gold_plan": {
+      "start": "Tallinn",
+      "steps": [
+        {
+          "relation": "headquarters location",
+          "direction": "backward"
+        },
+        {
+          "relation": "Twitter username",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F8",
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-train-51363",
+    "question": "How many members are in a political party whose ideology is anti-communism?",
+    "answer": "1090000",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Kuomintang",
+        "relation": "ISNI",
+        "object": "0000 0001 2190 2546"
+      },
+      {
+        "id": "F2",
+        "subject": "Kuomintang",
+        "relation": "inception",
+        "object": "1919-10-10"
+      },
+      {
+        "id": "F3",
+        "subject": "anti-communism",
+        "relation": "opposite of",
+        "object": "communism"
+      },
+      {
+        "id": "F4",
+        "subject": "Chiang Kai-shek",
+        "relation": "member of political party",
+        "object": "Kuomintang"
+      },
+      {
+        "id": "F5",
+        "subject": "Canadian Alliance",
+        "relation": "political ideology",
+        "object": "conservatism"
+      },
+      {
+        "id": "F6",
+        "subject": "Canadian Army",
+        "relation": "member count",
+        "object": "44200"
+      },
+      {
+        "id": "F7",
+        "subject": "Kuomintang",
+        "relation": "member count",
+        "object": "1090000"
+      },
+      {
+        "id": "F8",
+        "subject": "Kuomintang",
+        "relation": "political ideology",
+        "object": "anti-communism"
+      }
+    ],
+    "gold_plan": {
+      "start": "anti-communism",
+      "steps": [
+        {
+          "relation": "political ideology",
+          "direction": "backward"
+        },
+        {
+          "relation": "member count",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F8",
+      "F7"
+    ]
+  },
+  {
+    "id": "kqa-train-53969",
+    "question": "What language is used by the ethnic group of Jesse Eisenberg?",
+    "answer": "Polish",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Jesse Eisenberg",
+        "relation": "ethnic group",
+        "object": "Poles"
+      },
+      {
+        "id": "F2",
+        "subject": "Poles",
+        "relation": "languages spoken, written or signed",
+        "object": "Polish"
+      },
+      {
+        "id": "F3",
+        "subject": "Polish",
+        "relation": "country",
+        "object": "Slovakia"
+      },
+      {
+        "id": "F4",
+        "subject": "Hans Christian Andersen",
+        "relation": "languages spoken, written or signed",
+        "object": "Danish"
+      },
+      {
+        "id": "F5",
+        "subject": "Bo Derek",
+        "relation": "ethnic group",
+        "object": "Dutch American"
+      },
+      {
+        "id": "F6",
+        "subject": "Poles",
+        "relation": "demonym",
+        "object": "poloneză"
+      },
+      {
+        "id": "F7",
+        "subject": "Jesse Eisenberg",
+        "relation": "date of birth",
+        "object": "1983-10-05"
+      },
+      {
+        "id": "F8",
+        "subject": "Polish",
+        "relation": "Wikimedia language code",
+        "object": "pl"
+      }
+    ],
+    "gold_plan": {
+      "start": "Jesse Eisenberg",
+      "steps": [
+        {
+          "relation": "ethnic group",
+          "direction": "forward"
+        },
+        {
+          "relation": "languages spoken, written or signed",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F1",
+      "F2"
+    ]
+  },
+  {
+    "id": "kqa-train-07456",
+    "question": "What is the ISNI for The Smashing Pumpkins?",
+    "answer": "0000 0001 2314 9041",
+    "hops": 1,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "The Smashing Pumpkins",
+        "relation": "record label",
+        "object": "Virgin Records"
+      },
+      {
+        "id": "F2",
+        "subject": "The Smashing Pumpkins",
+        "relation": "award received",
+        "object": "1997 Grammy Awards"
+      },
+      {
+        "id": "F3",
+        "subject": "MTV Video Music Award for Best Art Direction",
+        "relation": "winner",
+        "object": "The Smashing Pumpkins"
+      },
+      {
+        "id": "F4",
+        "subject": "The Smashing Pumpkins",
+        "relation": "ISNI",
+        "object": "0000 0001 2314 9041"
+      },
+      {
+        "id": "F5",
+        "subject": "The Smashing Pumpkins",
+        "relation": "location of formation",
+        "object": "Chicago"
+      },
+      {
+        "id": "F6",
+        "subject": "The Smashing Pumpkins",
+        "relation": "inception",
+        "object": "1988"
+      },
+      {
+        "id": "F7",
+        "subject": "Lyon Sprague de Camp",
+        "relation": "ISNI",
+        "object": "0000 0003 6863 9639"
+      },
+      {
+        "id": "F8",
+        "subject": "hard rock",
+        "relation": "famous people",
+        "object": "The Smashing Pumpkins"
+      }
+    ],
+    "gold_plan": {
+      "start": "The Smashing Pumpkins",
+      "steps": [
+        {
+          "relation": "ISNI",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F4"
+    ]
+  },
+  {
+    "id": "kqa-train-50360",
+    "question": "Tell me the town that shares a border with the town that is where Steven Wilson was born?",
+    "answer": "Luton",
+    "hops": 2,
+    "facts": [
+      {
+        "id": "F1",
+        "subject": "Luton",
+        "relation": "TOID",
+        "object": "4000000074572547"
+      },
+      {
+        "id": "F2",
+        "subject": "Hemel Hempstead",
+        "relation": "shares border with",
+        "object": "Luton"
+      },
+      {
+        "id": "F3",
+        "subject": "Hemel Hempstead",
+        "relation": "postal code",
+        "object": "HP3"
+      },
+      {
+        "id": "F4",
+        "subject": "Elizabeth Perkins",
+        "relation": "place of birth",
+        "object": "Queens"
+      },
+      {
+        "id": "F5",
+        "subject": "Steven Wilson",
+        "relation": "place of birth",
+        "object": "Hemel Hempstead"
+      },
+      {
+        "id": "F6",
+        "subject": "Steven Wilson",
+        "relation": "genre",
+        "object": "progressive metal"
+      },
+      {
+        "id": "F7",
+        "subject": "Albemarle County",
+        "relation": "shares border with",
+        "object": "Augusta County"
+      },
+      {
+        "id": "F8",
+        "subject": "post-rock",
+        "relation": "famous people",
+        "object": "Steven Wilson"
+      }
+    ],
+    "gold_plan": {
+      "start": "Steven Wilson",
+      "steps": [
+        {
+          "relation": "place of birth",
+          "direction": "forward"
+        },
+        {
+          "relation": "shares border with",
+          "direction": "forward"
+        }
+      ]
+    },
+    "support_ids": [
+      "F5",
+      "F2"
+    ]
+  }
+]

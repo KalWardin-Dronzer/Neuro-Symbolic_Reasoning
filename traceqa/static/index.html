@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f7f6f1">
+  <title>Evidence inspector · TraceQA</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="wordmark" href="#inspector" aria-label="TraceQA home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Trace<span>QA</span>
+      </a>
+      <nav aria-label="Project views">
+        <a href="#inspector" id="inspector-link" aria-current="page">Inspector</a>
+        <a href="#results" id="results-link">Results</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+    <section id="inspector-view" aria-labelledby="inspector-heading">
+      <div class="page-heading">
+        <div>
+          <h1 id="inspector-heading">Evidence inspector<span>.</span></h1>
+          <p>Compare a direct answer with a graph execution on the same facts.</p>
+        </div>
+        <div class="run-label" id="model-label" hidden>
+          <span class="field-label">Recorded model</span>
+          <span id="model-name"></span>
+        </div>
+      </div>
+      <div id="case-loading" role="status" class="notice">Loading recorded questions…</div>
+      <div class="notice error" id="case-error" role="alert" hidden>
+        <span></span><button type="button" id="retry-cases">Try again</button>
+      </div>
+      <div id="workspace" hidden>
+        <section class="question-panel" aria-labelledby="question">
+          <div class="question-top">
+            <div class="case-meta"><span id="case-count"></span><span class="hop-count" id="hop-count"></span></div>
+            <div class="browse-control">
+              <label for="case-select">Browse questions <span aria-hidden="true">⌄</span></label>
+              <select id="case-select" aria-label="Browse recorded questions"></select>
+            </div>
+          </div>
+          <h2 id="question"></h2>
+          <fieldset class="evidence-switch">
+            <legend>Evidence supplied</legend>
+            <div class="switch-group">
+              <label><input type="radio" name="condition" value="full" checked><span>All facts</span></label>
+              <label><input type="radio" name="condition" value="withheld"><span>Hide one fact</span></label>
+            </div>
+          </fieldset>
+        </section>
+        <p id="run-status" class="sr-only" role="status" aria-live="polite"></p>
+        <div class="notice error" id="run-error" role="alert" hidden>
+          <span></span><button type="button" id="retry-run">Retry comparison</button>
+        </div>
+        <div id="comparison" aria-busy="true" hidden>
+          <section aria-labelledby="answers-heading">
+            <div class="section-heading">
+              <h2 id="answers-heading">Model answers</h2>
+              <span class="meta-note" id="shared-count"></span>
+            </div>
+            <div class="answer-grid">
+              <article class="answer-card direct" id="direct-answer"></article>
+              <article class="answer-card hybrid" id="hybrid-answer"></article>
+            </div>
+            <details class="reference" id="reference">
+              <summary>Reference answer with all facts</summary><span id="expected"></span>
+            </details>
+          </section>
+          <section class="trace-section" aria-labelledby="trace-heading">
+            <div class="section-heading"><h2 id="trace-heading">Execution trace</h2><span class="meta-note">Neuro-symbolic system</span></div>
+            <div class="trace-panel" id="trace"></div>
+          </section>
+          <section class="facts-section" aria-labelledby="facts-heading">
+            <div class="section-heading"><h2 id="facts-heading">Evidence ledger</h2><span class="meta-note" id="evidence-count"></span></div>
+            <div id="fact-list"></div>
+            <details class="hidden-fact" id="hidden-fact" hidden><summary>Inspect withheld fact</summary><p></p></details>
+            <details class="provenance"><summary>Run provenance</summary><dl id="provenance"></dl></details>
+          </section>
+        </div>
+      </div>
+    </section>
+    <section id="results-view" aria-labelledby="results-heading" hidden>
+      <div class="page-heading"><div><h1 id="results-heading">Benchmark results<span>.</span></h1><p>Compare exact-match accuracy and abstention on the same held-out questions.</p></div></div>
+      <div id="metrics-loading" role="status" class="notice">Loading benchmark results…</div>
+      <div class="notice error" id="metrics-error" role="alert" hidden>
+        <span></span><button type="button" id="retry-metrics">Try again</button>
+      </div>
+      <div id="metric-content" hidden>
+        <div class="metric-context"><div><span class="field-label">Dataset</span><span id="metric-dataset"></span></div><div><span class="field-label">Model</span><span id="metric-model"></span></div></div>
+        <section aria-labelledby="accuracy-heading">
+          <div class="section-heading"><h2 id="accuracy-heading">Accuracy by question depth</h2></div>
+          <div class="table-wrap"><table class="metrics-table"><thead><tr><th scope="col">Question depth</th><th scope="col">Direct answer</th><th scope="col">Neuro-symbolic</th></tr></thead><tbody id="metric-rows"></tbody></table></div>
+          <p class="results-note">All candidate facts were available. Each fraction counts exact matches out of all questions in that group, including abstentions.</p>
+        </section>
+        <section aria-labelledby="abstention-heading" id="abstention-section" hidden>
+          <div class="section-heading"><h2 id="abstention-heading">Abstention with a missing fact</h2></div>
+          <div class="table-wrap"><table class="metrics-table"><thead><tr><th scope="col">Question depth</th><th scope="col">Direct answer</th><th scope="col">Neuro-symbolic</th></tr></thead><tbody id="abstention-rows"></tbody></table></div>
+          <p class="results-note">The final supporting fact was withheld. Each fraction counts explicit abstentions out of all questions in that group. Invalid and ambiguous plans are separate outcomes.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="shell credit">Data adapted from KQA Pro · <a href="https://aclanthology.org/2022.acl-long.422/">Cao et al. (2022)</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></footer>
+</body>
+</html>

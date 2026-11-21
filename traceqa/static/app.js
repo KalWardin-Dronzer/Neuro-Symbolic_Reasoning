@@ -1,0 +1,325 @@
+"use strict";
+
+const byId = (id) => document.getElementById(id);
+const state = { cases: [], pending: null, metricsLoaded: false, metricsPending: false };
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+async function request(url, options) {
+  const bundle = window.TRACEQA_BUNDLE;
+  if (bundle) {
+    if (url === "/api/cases") return bundle.catalog;
+    if (url === "/api/metrics") return bundle.metrics;
+    if (url === "/api/run") {
+      const { case_id, condition } = JSON.parse(options.body);
+      const run = bundle.runs[`${case_id}:${condition}`];
+      if (!run) throw new Error("Missing bundled comparison");
+      return run;
+    }
+  }
+  const response = await fetch(url, options);
+  if (!response.ok) throw new Error(`Request failed (${response.status}).`);
+  return response.json();
+}
+
+function showError(id, message) {
+  const notice = byId(id);
+  notice.querySelector("span").textContent = message;
+  notice.hidden = false;
+}
+
+function changeView() {
+  const results = location.hash === "#results";
+  byId("inspector-view").hidden = results;
+  byId("results-view").hidden = !results;
+  const active = byId(results ? "results-link" : "inspector-link");
+  const inactive = byId(results ? "inspector-link" : "results-link");
+  active.setAttribute("aria-current", "page");
+  inactive.removeAttribute("aria-current");
+  document.title = `${results ? "Benchmark results" : "Evidence inspector"} · TraceQA`;
+  if (results && !state.metricsLoaded) loadMetrics();
+}
+
+async function loadCases() {
+  byId("case-error").hidden = true;
+  byId("case-loading").hidden = false;
+  try {
+    const { cases, model } = await request("/api/cases");
+    if (!Array.isArray(cases) || !cases.length) throw new Error("Missing recorded cases");
+    state.cases = cases;
+    const select = byId("case-select");
+    select.replaceChildren(...cases.map((item, index) => {
+      const option = element("option", `${index + 1}. ${item.question}`);
+      option.value = item.id;
+      return option;
+    }));
+    const params = new URLSearchParams(location.search);
+    const requestedCase = params.get("case");
+    if (cases.some(item => item.id === requestedCase)) select.value = requestedCase;
+    byId("model-name").textContent = model;
+    byId("model-label").hidden = !model;
+    byId("workspace").hidden = false;
+    selectCase(params.get("condition") === "withheld" ? "withheld" : "full");
+  } catch {
+    showError("case-error", "The recorded questions could not be loaded.");
+  } finally {
+    byId("case-loading").hidden = true;
+  }
+}
+
+function selectCase(condition = "full") {
+  const index = byId("case-select").selectedIndex;
+  const item = state.cases[index];
+  if (!item) return;
+  byId("question").textContent = item.question;
+  byId("case-count").textContent = `Question ${index + 1} of ${state.cases.length}`;
+  byId("hop-count").textContent = `${item.hops}-hop`;
+  document.querySelector(`input[value="${condition}"]`).checked = true;
+  runComparison();
+}
+
+async function runComparison() {
+  const caseId = byId("case-select").value;
+  const condition = document.querySelector('input[name="condition"]:checked').value;
+  const url = new URL(location.href);
+  url.searchParams.set("case", caseId);
+  url.searchParams.set("condition", condition);
+  // Browsers restrict query-string changes for local file URLs.
+  if (url.protocol !== "file:") history.replaceState(null, "", url);
+  state.pending?.abort();
+  const controller = new AbortController();
+  state.pending = controller;
+  byId("comparison").setAttribute("aria-busy", "true");
+  byId("comparison").hidden = true;
+  byId("run-error").hidden = true;
+  const status = byId("run-status");
+  status.className = "notice";
+  status.textContent = "Loading recorded comparison…";
+  try {
+    const run = await request("/api/run", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ case_id: caseId, condition }),
+      signal: controller.signal
+    });
+    if (state.pending !== controller) return;
+    renderComparison(run);
+    byId("comparison").hidden = false;
+    status.className = "sr-only";
+    status.textContent = `Comparison loaded with ${condition === "full" ? "all facts" : "one fact withheld"}.`;
+  } catch (error) {
+    if (state.pending !== controller || error.name === "AbortError") return;
+    status.textContent = "";
+    status.className = "sr-only";
+    showError("run-error", "This recorded comparison could not be loaded.");
+  } finally {
+    if (state.pending === controller) byId("comparison").setAttribute("aria-busy", "false");
+  }
+}
+
+const statusLabels = {
+  answered: "Answered", abstained: "Abstained", invalid_plan: "Invalid plan", ambiguous: "Ambiguous"
+};
+
+function renderAnswer(target, result, title, method) {
+  const top = element("div", undefined, "answer-card-top");
+  const status = statusLabels[result.status] || result.status || "Unavailable";
+  top.append(element("h3", title), element("span", status, "status" + (result.status === "answered" ? "" : " unanswered")));
+  const answer = element("p", result.answer ?? "No answer returned", "answer-value");
+  const meta = element("div", undefined, "answer-meta");
+  const latency = Number.isFinite(result.latency_ms) ? `${(result.latency_ms / 1000).toFixed(2)} s` : "—";
+  const time = element("span", latency);
+  time.title = "Recorded latency";
+  time.setAttribute("aria-label", `Recorded latency ${latency}`);
+  meta.append(element("span", method), time);
+  byId(target).replaceChildren(top, answer, meta);
+}
+
+function factCount(n) { return `${n} ${n === 1 ? "fact" : "facts"}`; }
+
+function renderComparison(run) {
+  renderAnswer("direct-answer", run.direct, "Direct answer", "Language model");
+  renderAnswer("hybrid-answer", run.hybrid, "Neuro-symbolic", "Language model + graph");
+  byId("expected").textContent = run.expected;
+  byId("reference").open = false;
+  byId("shared-count").textContent = `${factCount(run.facts.length)} shared by both systems`;
+  byId("evidence-count").textContent = `${factCount(run.facts.length)} supplied`;
+  const rowIds = renderFacts(run.facts, run.hybrid.trace || []);
+  renderTrace(run.hybrid, rowIds);
+  const hidden = byId("hidden-fact");
+  hidden.hidden = !run.hidden_fact;
+  hidden.open = false;
+  if (run.hidden_fact) {
+    const { id, subject, relation, object } = run.hidden_fact;
+    hidden.querySelector("p").textContent = `${id} · ${subject} → ${relation} → ${object}`;
+  }
+  const provenance = byId("provenance");
+  provenance.replaceChildren();
+  for (const [key, value] of [
+    ["Case", run.case.id],
+    ["Model", run.provenance.model],
+    ["Run mode", run.provenance.mode],
+    ["Model digest", run.provenance.model_digest],
+    ["Evidence SHA-256", run.provenance.evidence_sha256]
+  ]) {
+    if (value != null) provenance.append(element("dt", key), element("dd", value));
+  }
+}
+
+function renderFacts(facts, trace) {
+  const used = new Set(trace.map(step => step.fact_id).filter(id => id != null));
+  const rowIds = new Map();
+  const list = byId("fact-list");
+  if (facts.length === 0) {
+    list.replaceChildren(element("p", "No facts were supplied in this condition.", "notice"));
+    return rowIds;
+  }
+  const table = element("table", undefined, "fact-table");
+  table.setAttribute("aria-label", "Facts supplied to both systems");
+  const head = table.createTHead().insertRow();
+  for (const label of ["Fact", "Subject", "Relation", "Object"]) {
+    const cell = element("th", label);
+    cell.scope = "col";
+    head.append(cell);
+  }
+  const body = table.createTBody();
+  facts.forEach((fact, index) => {
+    const row = body.insertRow();
+    row.id = `evidence-row-${index}`;
+    row.tabIndex = -1;
+    rowIds.set(fact.id, row.id);
+    const cell = row.insertCell();
+    cell.className = "fact-key";
+    cell.textContent = fact.id;
+    if (used.has(fact.id)) {
+      row.className = "used";
+      cell.append(element("span", "In trace", "used-label"));
+    }
+    [fact.subject, fact.relation, fact.object].forEach(value => { row.insertCell().textContent = value; });
+  });
+  const wrapper = element("div", undefined, "table-wrap");
+  wrapper.append(table);
+  list.replaceChildren(wrapper);
+  return rowIds;
+}
+
+function renderTrace(hybrid, rowIds) {
+  const panel = byId("trace");
+  panel.replaceChildren();
+  const steps = hybrid.trace || [];
+  const start = hybrid.plan?.start ?? steps[0]?.from;
+  if (start) {
+    const origin = element("div", undefined, "trace-start");
+    origin.append(element("span", "Starting entity", "trace-start-label"), element("span", start));
+    panel.append(origin);
+  }
+  if (steps.length) {
+    const path = element("ol", undefined, "trace-path");
+    for (const [i, step] of steps.entries()) {
+      const item = element("li");
+      const meta = element("div", undefined, "trace-meta");
+      meta.append(element("span", `Hop ${i + 1}`), element("span", step.relation, "trace-relation"), element("span", step.direction));
+      if (step.fact_id != null && rowIds.has(step.fact_id)) {
+        const target = rowIds.get(step.fact_id);
+        const link = element("a", step.fact_id, "trace-id");
+        link.href = `#${target}`;
+        link.setAttribute("aria-label", `Inspect evidence ${step.fact_id}`);
+        link.addEventListener("click", event => {
+          event.preventDefault();
+          byId(target).focus();
+        });
+        meta.append(link);
+      }
+      const missing = step.to == null;
+      const noTarget = hybrid.status === "ambiguous" ? "Multiple matching entities" : "No matching evidence";
+      item.append(meta, element("div", missing ? noTarget : step.to, "trace-to" + (missing ? " missing" : "")));
+      path.append(item);
+    }
+    panel.append(path);
+  } else if (hybrid.status === "ambiguous" && hybrid.candidates?.length) {
+    panel.append(element("p", `Multiple reachable entities · ${hybrid.candidates.join(", ")}`, "plan-note"));
+  } else {
+    const message = hybrid.status === "invalid_plan" ? "The model did not produce an executable plan." : "No graph traversal was recorded for this answer.";
+    panel.append(element("p", message, "trace-empty"));
+  }
+  const remaining = (hybrid.plan?.steps || []).slice(steps.length);
+  if (remaining.length) {
+    const labels = remaining.map(step => `${step.relation} (${step.direction})`);
+    const label = hybrid.status === "ambiguous" ? "Planned steps" : "Unexecuted steps";
+    panel.append(element("p", `${label} · ${labels.join(" → ")}`, "plan-note"));
+  }
+}
+
+async function loadMetrics() {
+  if (state.metricsPending) return;
+  state.metricsPending = true;
+  byId("metrics-error").hidden = true;
+  byId("metrics-loading").hidden = false;
+  try {
+    const { splits, model, dataset } = await request("/api/metrics");
+    if (!Array.isArray(splits) || !splits.length) throw new Error("Missing evaluation results");
+    byId("metric-model").textContent = model;
+    byId("metric-dataset").textContent = dataset;
+    renderMetricTable("metric-rows", splits, "direct_correct", "hybrid_correct");
+    const haveWithheld = splits.every(split => Number.isInteger(split.direct_abstained) && Number.isInteger(split.hybrid_abstained));
+    byId("abstention-section").hidden = !haveWithheld;
+    if (haveWithheld) renderMetricTable("abstention-rows", splits, "direct_abstained", "hybrid_abstained");
+    byId("metric-content").hidden = false;
+    state.metricsLoaded = true;
+  } catch {
+    showError("metrics-error", "The measured benchmark results could not be loaded.");
+  } finally {
+    byId("metrics-loading").hidden = true;
+    state.metricsPending = false;
+  }
+}
+
+function renderMetricTable(tableId, splits, directKey, hybridKey) {
+  const body = byId(tableId);
+  body.replaceChildren();
+  const total = { n: 0, [directKey]: 0, [hybridKey]: 0 };
+  for (const split of splits) {
+    renderMetricRow(body, `${split.hops}-hop`, split, directKey, hybridKey);
+    for (const key of Object.keys(total)) total[key] += split[key];
+  }
+  renderMetricRow(body, "All questions", total, directKey, hybridKey, true);
+}
+
+function renderMetricRow(body, label, scores, directKey, hybridKey, total = false) {
+  const row = body.insertRow();
+  if (total) row.className = "total";
+  const heading = element("th", label);
+  heading.scope = "row";
+  row.append(heading);
+  for (const key of [directKey, hybridKey]) {
+    const cell = row.insertCell();
+    cell.className = "metric-score";
+    const percent = scores.n ? (scores[key] * 100 / scores.n) : null;
+    const percentage = percent == null ? "—" : `${Number(percent.toFixed(1))}%`;
+    const count = element("span", `${scores[key]} / ${scores.n}`, "metric-count");
+    const bar = element("span", undefined, "metric-bar" + (key === hybridKey ? " hybrid-bar" : ""));
+    bar.setAttribute("aria-hidden", "true");
+    const fill = element("i");
+    fill.style.width = `${percent ?? 0}%`;
+    bar.append(fill);
+    cell.append(element("strong", percentage), count, bar);
+  }
+}
+
+byId("case-select").addEventListener("change", () => selectCase());
+document.querySelectorAll('input[name="condition"]').forEach(input => input.addEventListener("change", runComparison));
+byId("retry-cases").addEventListener("click", loadCases);
+byId("retry-run").addEventListener("click", runComparison);
+byId("retry-metrics").addEventListener("click", loadMetrics);
+window.addEventListener("hashchange", changeView);
+document.querySelector(".skip").addEventListener("click", event => {
+  event.preventDefault();
+  byId("main").focus();
+});
+changeView();
+loadCases();
