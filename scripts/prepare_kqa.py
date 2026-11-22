@@ -25,6 +25,10 @@ HASHES = {
 }
 PACK_SIZE = 8
 SEED = "traceqa-kqa-v1"
+PRIOR_PACKS = {
+    "dev": "c30b7590e4e4daa01687ab792c79cb3837d67e7e410b77b31a7078501e025e81",
+    "eval": "240d169a0fad2b338e1ed485672c0240e8ab4cb8e682190c1097a97f13a58470",
+}
 
 
 class Edge(NamedTuple):
@@ -233,21 +237,40 @@ def evidence(snapshot: Snapshot, plan: dict, chain: list[Edge], case_id: str) ->
     return facts, [ids[e] for e in chain]
 
 
+def normalize(text: str) -> str:
+    return " ".join(text.casefold().split())
+
+
+def query_key(plan: dict) -> tuple:
+    return (normalize(plan["start"]), tuple((normalize(s["relation"]), s["direction"])
+                                           for s in plan["steps"]))
+
+
 def build_split(snapshot: Snapshot, source: list[dict], split: str, per_hop: int,
-                excluded: set[str]) -> list[dict]:
+                excluded: set[str], *, held_out_from: list[dict] | None = None) -> list[dict]:
     buckets = defaultdict(list)
     seen = set(excluded)
+    prior = held_out_from or []
+    seen.update(normalize(c["question"]) for c in prior)
+    excluded_ids = {c["id"] for c in prior}
+    seen_queries = {query_key(c["gold_plan"]) for c in prior}
+    seed = f"{SEED}/fresh" if held_out_from is not None else SEED
     indices = list(range(len(source)))
-    random.Random(f"{SEED}/{split}").shuffle(indices)
+    random.Random(f"{seed}/{split}").shuffle(indices)
     for index in indices:
         row = source[index]
-        question = " ".join(row["question"].casefold().split())
-        if question in seen:
+        question = normalize(row["question"])
+        if question in seen or f"kqa-{split}-{index:05}" in excluded_ids:
             continue
         result = snapshot.path(row)
         if result is None:
             continue
         plan, chain = result
+        if held_out_from is not None:
+            key = query_key(plan)
+            if key in seen_queries:
+                continue
+            seen_queries.add(key)
         seen.add(question)
         kind = "attribute" if row["program"][-1]["function"] == "QueryAttr" else "entity"
         buckets[len(chain), kind].append((index, plan, chain))
@@ -261,7 +284,7 @@ def build_split(snapshot: Snapshot, source: list[dict], split: str, per_hop: int
         if len(group) != per_hop:
             raise ValueError(f"Only {len(group)} eligible {hops}-hop records in {split}")
         selected.extend(group)
-    random.Random(f"{SEED}/order/{split}").shuffle(selected)
+    random.Random(f"{seed}/order/{split}").shuffle(selected)
     cases = []
     for index, plan, chain in selected:
         row = source[index]
@@ -273,22 +296,36 @@ def build_split(snapshot: Snapshot, source: list[dict], split: str, per_hop: int
     return cases
 
 
+def read_prior_packs() -> list[dict]:
+    prior = []
+    for filename, expected in PRIOR_PACKS.items():
+        text = (ROOT / "data" / f"{filename}.json").read_text(encoding="utf-8")
+        if hashlib.sha256(text.encode("utf-8")).hexdigest() != expected:
+            raise ValueError(f"The prior {filename} pack differs from the published fingerprint")
+        prior.extend(json.loads(text))
+    return prior
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source-dir", type=Path, default=ROOT / ".cache/kqa-pro")
     parser.add_argument("--download", action="store_true", help="Fetch missing files from a pinned mirror")
     parser.add_argument("--out-dir", type=Path, default=ROOT / "data")
+    parser.add_argument("--fresh", action="store_true",
+                        help="Write only fresh.json, excluding the published dev and eval samples")
     args = parser.parse_args()
     source_files(args.source_dir, args.download)
     with (args.source_dir / "kb.json").open(encoding="utf-8") as stream:
         snapshot = Snapshot(json.load(stream))
     excluded = set()
-    for filename, split, per_hop in (("dev", "train", 10), ("eval", "val", 50)):
+    previous = read_prior_packs() if args.fresh else None
+    splits = (("fresh", "val", 50),) if args.fresh else (("dev", "train", 10), ("eval", "val", 50))
+    for filename, split, per_hop in splits:
         with (args.source_dir / f"{split}.json").open(encoding="utf-8") as stream:
             rows = json.load(stream)
-        cases = build_split(snapshot, rows, split, per_hop, excluded)
+        cases = build_split(snapshot, rows, split, per_hop, excluded, held_out_from=previous)
         del rows
-        excluded.update(" ".join(r["question"].casefold().split()) for r in cases)
+        excluded.update(normalize(r["question"]) for r in cases)
         args.out_dir.mkdir(parents=True, exist_ok=True)
         path = args.out_dir / f"{filename}.json"
         path.write_text(json.dumps(cases, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
