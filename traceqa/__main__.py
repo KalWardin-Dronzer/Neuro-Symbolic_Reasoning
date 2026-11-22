@@ -4,8 +4,8 @@ from pathlib import Path
 
 from . import model as inference
 from .experiment import (
-    CONDITIONS, DEFAULT_CASES, DEFAULT_RESULTS, ROOT, checked_rows, evidence,
-    load_recording, metrics, read_json, run_suite, write_json,
+    ALL_METHODS, CONDITIONS, DEFAULT_CASES, DEFAULT_RESULTS, ROOT, checked_rows, evidence,
+    load_recording, metrics, predict_system, read_json, run_suite, write_json,
 )
 from .export import export_html
 from .server import Demo, serve
@@ -28,7 +28,9 @@ def main(argv=None):
         p.add_argument("--results", type=Path, default=DEFAULT_RESULTS)
 
     evaluate = sub.add_parser("evaluate", help="Run the paired live experiment with Ollama")
-    evaluate.add_argument("--split", choices=("dev", "eval"), default="eval")
+    evaluate.add_argument("--split", choices=("dev", "eval", "fresh"), default="fresh")
+    evaluate.add_argument("--systems", choices=("all", "original"), default="all",
+                          help="Compare all three systems or reproduce the original two-system benchmark")
     evaluate.add_argument("--limit", type=int, help="Use only the first N cases for a smoke run")
     evaluate.add_argument("--output", type=Path, required=True)
     evaluate.add_argument("--cache", type=Path, default=ROOT / ".cache" / "predictions")
@@ -56,8 +58,8 @@ def main(argv=None):
             if case is None:
                 parser.error(f"case {args.case_id!r} is absent from the chosen pack")
             visible, _ = evidence(case, args.condition)
-            result = {method: inference.predict(args.question, visible, method, model=args.model, base_url=args.base_url)
-                      for method in ("direct", "hybrid")}
+            result = {method: predict_system(args.question, visible, method, model=args.model, base_url=args.base_url)
+                      for method in ALL_METHODS}
             print(json.dumps(result, indent=2))
         else:
             cases = read_json(ROOT / "data" / (args.split + ".json"))
@@ -67,7 +69,8 @@ def main(argv=None):
                 cases = cases[:args.limit]
             conditions = CONDITIONS if args.condition == "both" else (args.condition,)
             report = run_suite(cases, model=args.model, base_url=args.base_url, conditions=conditions,
-                               split=args.split, cache_dir=args.cache, progress=lambda s: print(s, flush=True))
+                               split=args.split, cache_dir=args.cache, progress=lambda s: print(s, flush=True),
+                               compare_planners=args.systems == "all")
             report["case_limit"] = args.limit
             checked_rows(cases, report)
             write_json(args.output, report, pretty=True)

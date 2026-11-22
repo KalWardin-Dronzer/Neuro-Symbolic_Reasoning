@@ -43,6 +43,7 @@ class Demo:
         return {
             "case": self.public_case(case), "facts": visible, "hidden_fact": hidden,
             "direct": row["direct"], "hybrid": row["hybrid"], "expected": case["answer"],
+            **({"planner_v1": row["planner_v1"]} if "planner_v1" in row else {}),
             "provenance": {"mode": "recorded", "model": self.report["model"],
                            "evidence_sha256": row["evidence_sha256"],
                            "model_digest": self.report["model_digest"]},

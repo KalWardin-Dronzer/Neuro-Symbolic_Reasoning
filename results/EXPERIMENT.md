@@ -32,7 +32,7 @@ The direct model returned the original label on 12 of the incomplete packs. The 
 
 ## Two cases to inspect
 
-**A useful proof.** In `kqa-val-09398`, the direct answer to the Birkbeck username question is `PinkFloyd`. The hybrid uses F5 to reach the University of London and F8 to retrieve `UoLondon`. Hiding F8 leaves the first hop intact and the second without a match. This example opens the demo because it makes the effect of the intervention visible.
+**A useful proof.** In `kqa-val-09398`, the direct answer to the Birkbeck username question is `PinkFloyd`. The hybrid uses F5 to reach the University of London and F8 to retrieve `UoLondon`. Hiding F8 leaves the first hop intact and the second without a match. To inspect this historical run, use `python -m traceqa serve --cases data/eval.json --results results/benchmark.json`.
 
 **A costly direction error.** In `kqa-val-05487`, both systems identify the University of Delhi as a place where Amitabh Bachchan studied. The question asks which college is affiliated with that university. The direct model stops at the university. The planner finds the right second relation, `affiliation`, but requests it in the forward direction. The executor abstains. Following the edge backward reaches St. Stephen's College.
 

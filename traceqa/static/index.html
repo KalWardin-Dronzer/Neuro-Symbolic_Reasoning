@@ -27,7 +27,7 @@
       <div class="page-heading">
         <div>
           <h1 id="inspector-heading">Evidence inspector<span>.</span></h1>
-          <p>Compare a direct answer with a graph execution on the same facts.</p>
+          <p>Compare model answers on the same facts, then inspect the graph paths behind them.</p>
         </div>
         <div class="run-label" id="model-label" hidden>
           <span class="field-label">Recorded model</span>
@@ -66,8 +66,9 @@
               <h2 id="answers-heading">Model answers</h2>
               <span class="meta-note" id="shared-count"></span>
             </div>
-            <div class="answer-grid">
+            <div class="answer-grid" id="answer-grid">
               <article class="answer-card direct" id="direct-answer"></article>
+              <article class="answer-card original" id="original-answer" hidden></article>
               <article class="answer-card hybrid" id="hybrid-answer"></article>
             </div>
             <details class="reference" id="reference">
@@ -75,7 +76,17 @@
             </details>
           </section>
           <section class="trace-section" aria-labelledby="trace-heading">
-            <div class="section-heading"><h2 id="trace-heading">Execution trace</h2><span class="meta-note">Neuro-symbolic system</span></div>
+            <div class="section-heading">
+              <h2 id="trace-heading">Execution trace</h2>
+              <span class="meta-note" id="single-trace-label">Neuro-symbolic system</span>
+              <div class="trace-picker" id="trace-picker" hidden>
+                <label for="trace-method">Inspect planner</label>
+                <select id="trace-method" aria-controls="trace fact-list">
+                  <option value="planner_v1">Original planner</option>
+                  <option value="hybrid" selected>Revised planner</option>
+                </select>
+              </div>
+            </div>
             <div class="trace-panel" id="trace"></div>
           </section>
           <section class="facts-section" aria-labelledby="facts-heading">
@@ -94,7 +105,7 @@
         <span></span><button type="button" id="retry-metrics">Try again</button>
       </div>
       <div id="metric-content" hidden>
-        <div class="metric-context"><div><span class="field-label">Dataset</span><span id="metric-dataset"></span></div><div><span class="field-label">Model</span><span id="metric-model"></span></div></div>
+        <div class="metric-context"><div><span class="field-label">Evaluation dataset</span><span id="metric-dataset"></span></div><div><span class="field-label">Model</span><span id="metric-model"></span></div></div>
         <section aria-labelledby="accuracy-heading">
           <div class="section-heading"><h2 id="accuracy-heading">Accuracy by question depth</h2></div>
           <div class="table-wrap"><table class="metrics-table"><thead><tr><th scope="col">Question depth</th><th scope="col">Direct answer</th><th scope="col">Neuro-symbolic</th></tr></thead><tbody id="metric-rows"></tbody></table></div>

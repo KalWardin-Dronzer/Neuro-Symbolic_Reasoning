@@ -101,3 +101,31 @@ class ExperimentTests(unittest.TestCase):
             ex.write_json(root / "run.json", report)
             group, loaded = ex.load_recording(root / "cases.json", root / "run.json")
             self.assertEqual(len(ex.checked_rows(group, loaded)), 2)
+
+    def test_three_system_run_reuses_frozen_comparators_and_isolates_v2(self):
+        case = sample()
+        model_info = {"model": "fixture", "model_digest": "abc", "ollama_version": "1"}
+        no_answer = {"status": "abstained", "answer": None, "plan": None, "trace": []}
+        answer = {**no_answer, "status": "answered", "answer": "Ada"}
+        with tempfile.TemporaryDirectory() as tmp, patch.object(ex, "model_identity", return_value=model_info), \
+                patch.object(ex.inference, "predict", return_value=no_answer) as old, \
+                patch.object(ex.planner_v2, "predict", return_value=answer) as new:
+            args = dict(model="fixture", base_url="unused", conditions=ex.CONDITIONS, split="dev",
+                        cache_dir=tmp, progress=lambda _: None)
+            historical = ex.run_suite([case], **args)
+            report = ex.run_suite([case], **args, compare_planners=True)
+            self.assertEqual((old.call_count, new.call_count), (4, 2))
+            for i, condition in enumerate(ex.CONDITIONS):
+                visible, _ = ex.evidence(case, condition)
+                self.assertEqual(new.call_args_list[i].args, (case["question"], visible))
+                self.assertEqual(report["rows"][i]["planner_v1"], historical["rows"][i]["hybrid"])
+            scores = ex.metrics([case], report, ex.checked_rows([case], report))
+            self.assertEqual(scores["splits"][0]["planner_v1_correct"], 0)
+            self.assertEqual(scores["splits"][0]["hybrid_correct"], 1)
+            self.assertEqual(scores["withheld_label_matches"]["hybrid"], 1)
+            comparison = scores["paired_full_vs_improved"]["direct"]
+            self.assertEqual(comparison, {"improved_only": 1, "comparator_only": 0, "exact_mcnemar_p": 1.0})
+            self.assertEqual(Demo([case], report).run("tiny", "full")["planner_v1"], no_answer)
+            del report["rows"][0]["planner_v1"]
+            with self.assertRaisesRegex(ValueError, "Missing system prediction"):
+                ex.checked_rows([case], report)

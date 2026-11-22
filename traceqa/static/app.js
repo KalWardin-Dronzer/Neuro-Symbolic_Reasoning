@@ -1,7 +1,7 @@
 "use strict";
 
 const byId = (id) => document.getElementById(id);
-const state = { cases: [], pending: null, metricsLoaded: false, metricsPending: false };
+const state = { cases: [], run: null, pending: null, metricsLoaded: false, metricsPending: false };
 
 function element(tag, text, className) {
   const node = document.createElement(tag);
@@ -143,14 +143,20 @@ function renderAnswer(target, result, title, method) {
 function factCount(n) { return `${n} ${n === 1 ? "fact" : "facts"}`; }
 
 function renderComparison(run) {
+  state.run = run;
+  const threeMethods = Boolean(run.planner_v1);
   renderAnswer("direct-answer", run.direct, "Direct answer", "Language model");
-  renderAnswer("hybrid-answer", run.hybrid, "Neuro-symbolic", "Language model + graph");
+  byId("original-answer").hidden = !threeMethods;
+  byId("answer-grid").classList.toggle("three-methods", threeMethods);
+  if (threeMethods) renderAnswer("original-answer", run.planner_v1, "Original planner", "Language model + graph");
+  renderAnswer("hybrid-answer", run.hybrid, threeMethods ? "Revised planner" : "Neuro-symbolic", "Language model + graph");
   byId("expected").textContent = run.expected;
   byId("reference").open = false;
-  byId("shared-count").textContent = `${factCount(run.facts.length)} shared by both systems`;
+  byId("shared-count").textContent = `${factCount(run.facts.length)} shared by ${threeMethods ? "all three" : "both"} systems`;
   byId("evidence-count").textContent = `${factCount(run.facts.length)} supplied`;
-  const rowIds = renderFacts(run.facts, run.hybrid.trace || []);
-  renderTrace(run.hybrid, rowIds);
+  byId("single-trace-label").hidden = threeMethods;
+  byId("trace-picker").hidden = !threeMethods;
+  renderSelectedTrace();
   const hidden = byId("hidden-fact");
   hidden.hidden = !run.hidden_fact;
   hidden.open = false;
@@ -164,11 +170,22 @@ function renderComparison(run) {
     ["Case", run.case.id],
     ["Model", run.provenance.model],
     ["Run mode", run.provenance.mode],
+    ["Direct prompt", run.direct.prompt_version],
+    ["Original planner version", run.planner_v1?.prompt_version],
+    [threeMethods ? "Revised planner version" : "Planner version", run.hybrid.prompt_version],
     ["Model digest", run.provenance.model_digest],
     ["Evidence SHA-256", run.provenance.evidence_sha256]
   ]) {
     if (value != null) provenance.append(element("dt", key), element("dd", value));
   }
+}
+
+function renderSelectedTrace() {
+  const run = state.run;
+  if (!run) return;
+  const planner = run[byId("trace-method").value] || run.hybrid;
+  const rowIds = renderFacts(run.facts, planner.trace || []);
+  renderTrace(planner, rowIds);
 }
 
 function renderFacts(facts, trace) {
@@ -180,7 +197,7 @@ function renderFacts(facts, trace) {
     return rowIds;
   }
   const table = element("table", undefined, "fact-table");
-  table.setAttribute("aria-label", "Facts supplied to both systems");
+  table.setAttribute("aria-label", "Shared evidence with citations from the selected planner");
   const head = table.createTHead().insertRow();
   for (const label of ["Fact", "Subject", "Relation", "Object"]) {
     const cell = element("th", label);
@@ -244,7 +261,11 @@ function renderTrace(hybrid, rowIds) {
   } else if (hybrid.status === "ambiguous" && hybrid.candidates?.length) {
     panel.append(element("p", `Multiple reachable entities · ${hybrid.candidates.join(", ")}`, "plan-note"));
   } else {
-    const message = hybrid.status === "invalid_plan" ? "The model did not produce an executable plan." : "No graph traversal was recorded for this answer.";
+    let message = "No graph traversal was recorded for this answer.";
+    if (hybrid.status === "invalid_plan") message = "The model did not produce an executable plan.";
+    if (hybrid.status === "abstained" && !hybrid.plan) {
+      message = hybrid.reason || "The planner abstained before executing a path.";
+    }
     panel.append(element("p", message, "trace-empty"));
   }
   const remaining = (hybrid.plan?.steps || []).slice(steps.length);
@@ -265,10 +286,13 @@ async function loadMetrics() {
     if (!Array.isArray(splits) || !splits.length) throw new Error("Missing evaluation results");
     byId("metric-model").textContent = model;
     byId("metric-dataset").textContent = dataset;
-    renderMetricTable("metric-rows", splits, "direct_correct", "hybrid_correct");
-    const haveWithheld = splits.every(split => Number.isInteger(split.direct_abstained) && Number.isInteger(split.hybrid_abstained));
+    const methods = Object.hasOwn(splits[0], "planner_v1_correct")
+      ? [["direct", "Direct answer"], ["planner_v1", "Original planner"], ["hybrid", "Revised planner"]]
+      : [["direct", "Direct answer"], ["hybrid", "Neuro-symbolic"]];
+    renderMetricTable("metric-rows", splits, methods, "correct");
+    const haveWithheld = splits.every(split => methods.every(([method]) => Number.isInteger(split[`${method}_abstained`])));
     byId("abstention-section").hidden = !haveWithheld;
-    if (haveWithheld) renderMetricTable("abstention-rows", splits, "direct_abstained", "hybrid_abstained");
+    if (haveWithheld) renderMetricTable("abstention-rows", splits, methods, "abstained");
     byId("metric-content").hidden = false;
     state.metricsLoaded = true;
   } catch {
@@ -279,30 +303,39 @@ async function loadMetrics() {
   }
 }
 
-function renderMetricTable(tableId, splits, directKey, hybridKey) {
+function renderMetricTable(tableId, splits, methods, metric) {
   const body = byId(tableId);
   body.replaceChildren();
-  const total = { n: 0, [directKey]: 0, [hybridKey]: 0 };
+  const columns = ["Question depth", ...methods.map(([, title]) => title)];
+  body.closest("table").tHead.rows[0].replaceChildren(...columns.map(title => {
+    const header = element("th", title);
+    header.scope = "col";
+    return header;
+  }));
+  const keys = methods.map(([name]) => `${name}_${metric}`);
+  const total = { n: 0, ...Object.fromEntries(keys.map(key => [key, 0])) };
   for (const split of splits) {
-    renderMetricRow(body, `${split.hops}-hop`, split, directKey, hybridKey);
+    renderMetricRow(body, `${split.hops}-hop`, split, keys);
     for (const key of Object.keys(total)) total[key] += split[key];
   }
-  renderMetricRow(body, "All questions", total, directKey, hybridKey, true);
+  renderMetricRow(body, "All questions", total, keys, true);
 }
 
-function renderMetricRow(body, label, scores, directKey, hybridKey, total = false) {
+function renderMetricRow(body, label, scores, keys, total = false) {
   const row = body.insertRow();
   if (total) row.className = "total";
   const heading = element("th", label);
   heading.scope = "row";
   row.append(heading);
-  for (const key of [directKey, hybridKey]) {
+  for (const key of keys) {
     const cell = row.insertCell();
     cell.className = "metric-score";
     const percent = scores.n ? (scores[key] * 100 / scores.n) : null;
     const percentage = percent == null ? "—" : `${Number(percent.toFixed(1))}%`;
     const count = element("span", `${scores[key]} / ${scores.n}`, "metric-count");
-    const bar = element("span", undefined, "metric-bar" + (key === hybridKey ? " hybrid-bar" : ""));
+    const bar = element("span", undefined, "metric-bar");
+    if (key.startsWith("hybrid_")) bar.classList.add("hybrid-bar");
+    if (key.startsWith("planner_v1_")) bar.classList.add("original-bar");
     bar.setAttribute("aria-hidden", "true");
     const fill = element("i");
     fill.style.width = `${percent ?? 0}%`;
@@ -312,6 +345,7 @@ function renderMetricRow(body, label, scores, directKey, hybridKey, total = fals
 }
 
 byId("case-select").addEventListener("change", () => selectCase());
+byId("trace-method").addEventListener("change", renderSelectedTrace);
 document.querySelectorAll('input[name="condition"]').forEach(input => input.addEventListener("change", runComparison));
 byId("retry-cases").addEventListener("click", loadCases);
 byId("retry-run").addEventListener("click", runComparison);

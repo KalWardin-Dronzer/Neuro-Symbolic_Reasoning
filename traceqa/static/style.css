@@ -81,7 +81,10 @@ h1 > span { color: var(--blue); }
 .section-heading h2 { font-size: clamp(1.72rem, 2.5vw, 2.15rem); line-height: 1.13; letter-spacing: -.04em; }
 .meta-note { text-align: right; }
 .answer-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.answer-grid.three-methods { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.three-methods .answer-card-top { flex-wrap: wrap; gap: .4rem .7rem; }
 .answer-card { background: var(--surface); border: 1px solid var(--line); border-top: 3px solid #8591a1; border-radius: .4rem; padding: 1.2rem 1.45rem .85rem; display: flex; flex-direction: column; min-width: 0; }
+.answer-card.original { border-top-color: #927044; }
 .answer-card.hybrid { border-top-color: var(--blue); }
 .answer-card h3 { font-size: .98rem; letter-spacing: -.01em; font-weight: 650; }
 .status { display: inline-flex; gap: .4rem; align-items: center; background: #ecefed; padding: .15rem .45rem; border-radius: .19rem; line-height: 1.45; color: #344638; }
@@ -96,6 +99,8 @@ summary:hover { color: var(--blue); }
 .reference, .hidden-fact, .provenance { margin-top: .8rem; }
 .reference[open] > span, .hidden-fact p { display: block; padding: .45rem 0 0 1rem; overflow-wrap: anywhere; }
 .trace-panel { background: #edf1f5; border: 1px solid #d0d8e1; border-radius: .45rem; padding: 1.1rem 1.45rem; }
+.trace-picker { display: flex; align-items: center; gap: .5rem; color: var(--muted); font-size: .85rem; }
+.trace-picker select { padding: .3rem .45rem; color: var(--ink); border: 1px solid #a9b0b8; border-radius: .25rem; background: var(--surface); }
 .trace-start { display: grid; gap: .18rem; overflow-wrap: anywhere; font-weight: 650; }
 .trace-start-label { font-weight: 400; }
 .trace-path { list-style: none; padding: 0; margin: .45rem 0 0 .3rem; }
@@ -137,6 +142,7 @@ thead th { font-weight: 500; }
 .metric-bar { width: min(10rem, 100%); display: block; height: 4px; margin-top: .4rem; background: #d9ddd9; }
 .metric-bar i { display: block; height: 100%; background: #698094; }
 .metric-bar.hybrid-bar i { background: var(--blue); }
+.metric-bar.original-bar i { background: #927044; }
 .results-note { color: var(--muted); font-size: .88rem; margin-top: .85rem; }
 .notice { background: var(--surface); border: 1px solid var(--line); padding: .9rem 1rem; margin: 1rem 0; }
 .notice.error { border-color: #d6ab8c; background: #faf0e6; }
@@ -144,6 +150,7 @@ thead th { font-weight: 500; }
 .credit { border-top: 1px solid var(--line); padding: 1rem 0 1.5rem; font-size: .78rem; color: var(--muted); }
 .credit a { color: inherit; text-underline-offset: .15em; }
 @media (max-width: 720px) {
+  .answer-grid.three-methods { grid-template-columns: 1fr; gap: .7rem; }
   .shell { width: calc(100% - 2.5rem); }
   .masthead-inner { min-height: 3.8rem; }
   .page-heading { align-items: start; gap: .9rem; flex-direction: column; margin-top: 2rem; }
