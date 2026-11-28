@@ -34,7 +34,9 @@ This is a system-level comparison. The direct and original methods show triples 
 
 ## A repaired path and a remaining failure
 
-The opening case, `kqa-val-02493`, asks when the person identified in the snapshot as Hayden Christensen’s spouse began working. Direct answering produced **1964**. The original planner named both relations but tried `spouse` in the forward direction and stopped. The revised planner followed F7 backward to **Rachel Bilson**, then F4 forward to **1998**, the reference answer. With F4 hidden, it abstained. This is the first two-hop case in the frozen order.
+The current demo opens on `kqa-val-08891`, a question about the elevation of Fiji’s capital. The revised planner followed F1 backward from Fiji to Suva and F5 forward to the recorded elevation of **0 metre**. Direct Gemma also returned **0 metre**. The original planner searched for a forward edge named `capital` and abstained. When F5 was hidden, the revised planner abstained and direct Gemma returned **5 metre**, the value associated with Cebu City in F7. [All facts](https://kalwardin-dronzer.github.io/traceqa-demo/?case=kqa-val-08891&condition=full) · [F5 hidden](https://kalwardin-dronzer.github.io/traceqa-demo/?case=kqa-val-08891&condition=withheld)
+
+The first two-hop case in the frozen evaluation order, `kqa-val-02493`, asks when the person identified in the snapshot as Hayden Christensen’s spouse began working. Direct answering produced **1964**. The original planner named both relations but tried `spouse` in the forward direction and stopped. The revised planner followed F7 backward to **Rachel Bilson**, then F4 forward to **1998**, the reference answer. With F4 hidden, it abstained.
 
 In `kqa-val-10936`, the question asks when the football club headquartered in Darlington was established. The revised planner correctly reached **Darlington F.C.**, but treated that intermediate entity as the answer and skipped its inception date. The direct model returned the correct year, **1883**, under full evidence. A citation can verify an executed hop even when the plan stops too early.
 

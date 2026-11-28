@@ -15,8 +15,15 @@ ASSETS = {
     "/": ("index.html", "text/html"), "/index.html": ("index.html", "text/html"),
     "/static/style.css": ("style.css", "text/css"), "/static/app.js": ("app.js", "text/javascript"),
 }
-# A documented walkthrough with a complete two-hop trace and a missing second hop.
+# Keep the original walkthrough first for the historical diagnostic recording.
 WALKTHROUGH_ID = "kqa-val-09398"
+FEATURED_CASE_IDS = (
+    "kqa-val-08891",  # Elevation of Fiji's capital.
+    "kqa-val-04600",  # Archive code for the university in Southampton.
+    "kqa-val-09283",  # ISO subdivision code for Rhineland-Palatinate.
+    "kqa-val-04932",  # ISNI for the university in Bath.
+    "kqa-val-00911",  # The revised planner finds the wrong attribute for Palermo.
+)
 
 
 class Demo:
@@ -29,8 +36,14 @@ class Demo:
         self.scores = metrics(cases, report, self.rows)
 
     def catalog(self):
-        ordered = sorted(self.cases.values(), key=lambda c: (c["id"] != WALKTHROUGH_ID, -c["hops"]))
-        return {"cases": [self.public_case(case) for case in ordered], "model": self.report["model"]}
+        featured = [self.cases[case_id] for case_id in FEATURED_CASE_IDS if case_id in self.cases]
+        remaining = sorted((case for case in self.cases.values() if case["id"] not in FEATURED_CASE_IDS),
+                           key=lambda case: (case["id"] != WALKTHROUGH_ID, -case["hops"]))
+        return {
+            "cases": [self.public_case(case) for case in (*featured, *remaining)],
+            "featured_case_ids": [case["id"] for case in featured],
+            "model": self.report["model"],
+        }
 
     @staticmethod
     def public_case(case):

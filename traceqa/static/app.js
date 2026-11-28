@@ -1,6 +1,7 @@
 "use strict";
 
 const byId = (id) => document.getElementById(id);
+const projectTitle = byId("inspector-heading").textContent;
 const state = { cases: [], run: null, pending: null, metricsLoaded: false, metricsPending: false };
 
 function element(tag, text, className) {
@@ -41,7 +42,7 @@ function changeView() {
   const inactive = byId(results ? "inspector-link" : "results-link");
   active.setAttribute("aria-current", "page");
   inactive.removeAttribute("aria-current");
-  document.title = `${results ? "Benchmark results" : "Evidence inspector"} · TraceQA`;
+  document.title = results ? `Benchmark results · ${projectTitle}` : projectTitle;
   if (results && !state.metricsLoaded) loadMetrics();
 }
 
@@ -49,15 +50,23 @@ async function loadCases() {
   byId("case-error").hidden = true;
   byId("case-loading").hidden = false;
   try {
-    const { cases, model } = await request("/api/cases");
+    const { cases, featured_case_ids, model } = await request("/api/cases");
     if (!Array.isArray(cases) || !cases.length) throw new Error("Missing recorded cases");
     state.cases = cases;
     const select = byId("case-select");
-    select.replaceChildren(...cases.map((item, index) => {
+    const featuredIds = new Set(featured_case_ids);
+    const featured = element("optgroup");
+    featured.label = "Featured examples";
+    const remaining = element("optgroup");
+    remaining.label = "Other benchmark questions";
+    cases.forEach((item, index) => {
       const option = element("option", `${index + 1}. ${item.question}`);
       option.value = item.id;
-      return option;
-    }));
+      (featuredIds.has(item.id) ? featured : remaining).append(option);
+    });
+    select.replaceChildren(...(featured.children.length
+      ? [featured, remaining].filter(group => group.children.length)
+      : remaining.children));
     const params = new URLSearchParams(location.search);
     const requestedCase = params.get("case");
     if (cases.some(item => item.id === requestedCase)) select.value = requestedCase;
@@ -73,7 +82,7 @@ async function loadCases() {
 }
 
 function selectCase(condition = "full") {
-  const index = byId("case-select").selectedIndex;
+  const index = state.cases.findIndex(item => item.id === byId("case-select").value);
   const item = state.cases[index];
   if (!item) return;
   byId("question").textContent = item.question;

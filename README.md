@@ -1,33 +1,39 @@
-# TraceQA
+# Neuro-Symbolic Reasoning for Multi-Step Question Answering
 
-**Can a language model answer a question when the facts support it and abstain when a link is missing?** TraceQA compares direct answering, a model-generated graph program, and a revised planner that grounds its choices in the visible graph. All three use the same Gemma 3 1B weights.
+TraceQA tests whether a small language model can answer one- and two-hop questions from supplied facts and abstain when a required fact is missing. The revised planner uses Gemma 3 1B to choose a starting entity and relation labels. A Python executor grounds those choices in the visible facts and returns the answer with the fact IDs it used.
 
-On 100 fresh questions with complete evidence, the revised planner scored **70/100**, the direct model **50/100**, and the original planner **15/100**. Removing one supporting fact made the revised planner abstain on all 70 of its previously correct answers. Five incomplete cases still elicited an answer. [Fresh findings and failure analysis](results/FRESH.md) · [Original experiment](results/EXPERIMENT.md)
+[Live demo](https://kalwardin-dronzer.github.io/traceqa-demo/) · [Offline inspector](docs/index.html) · [Benchmark results and failure analysis](results/FRESH.md)
 
-## Try the inspector
+## Try the demo
 
-**Open `docs/index.html` in any modern browser.** This self-contained demo includes every recorded comparison and runs offline. You can send the file as an attachment. [Standalone demo file](docs/index.html)
+The demo opens on a question about the elevation of Fiji’s capital. With all facts visible, the revised planner follows F1 from Fiji to Suva and F5 from Suva to its elevation. Select **Hide one fact** to remove F5. The revised planner abstains while direct Gemma returns the elevation listed for Cebu City. [Fiji walkthrough](https://kalwardin-dronzer.github.io/traceqa-demo/?case=kqa-val-08891&condition=full)
 
-To serve the same interface locally, run this command from the repository root with Python 3.11 or later and open the address it prints.
+The question picker highlights five public-information examples and includes all 100 benchmark questions. Switch between the original and revised plans, click a fact ID to inspect its evidence, or open **Results** for the full comparison. The demo replays recorded runs.
+
+![TraceQA showing all three recorded answers for the Fiji elevation question](docs/inspector.png)
+
+Open `docs/index.html` directly to use the same inspector offline. To serve it locally, run this command from the repository root with Python 3.11 or later and open the address it prints.
 
 ```sh
 python -m traceqa serve
 ```
 
-Choose a question, switch between the original and revised execution traces, and click a fact ID to inspect its evidence. **Hide one fact** shows how each system responded when the final supporting edge was removed. **Results** shows all three systems' accuracy with complete evidence and abstention after deletion.
+Run `python -m traceqa export` to regenerate `docs/index.html` after changing the interface or recordings.
 
-![TraceQA comparing the direct answer and the two planner runs on a fresh question](docs/inspector.png)
+## Results on 100 fresh questions
 
-Regenerate the standalone demo after changing the interface or recording.
+| System | Correct with all facts | Abstained with one fact hidden |
+| --- | ---: | ---: |
+| Direct Gemma 3 1B | 50/100 | 0/100 |
+| Original planner | 15/100 | 95/100 |
+| Revised planner | **70/100** | **95/100** |
 
-```sh
-python -m traceqa export
-```
+The revised planner abstained on all 70 questions it had answered correctly before deletion. It still issued five answers with a fact hidden, and all five were also wrong with complete evidence. [Fresh evaluation](results/FRESH.md) · [Original two-system experiment](results/EXPERIMENT.md)
 
 ## How the experiment works
 
 1. **Construct the evidence.** Package each question with eight shuffled facts, including the verified path and distractors. The development, original evaluation, and fresh evaluation packs have disjoint questions and anchored reference programs. [Data and sampling](data/README.md)
-2. **Run three systems.** The direct model returns an answer or null. The original planner generates entities, relations and directions. The revised system extracts candidate anchors from question mentions, selects relations, and grounds the path in the graph. Each receives the same question and visible evidence. The revised planner derives its model input from that evidence. [Comparators](traceqa/model.py) · [Revised planner](traceqa/planner_v2.py) · [Executor](traceqa/graph.py)
+2. **Run three systems.** All use the same Gemma 3 1B weights and visible facts. Direct Gemma returns an answer or null. The original planner asks Gemma to generate the complete graph plan. The revised planner derives candidate entities and relations from the facts, asks Gemma to choose among them, and tests relation orders and edge directions in Python. It abstains when the selected relations fail to connect to a unique endpoint. [Comparators](traceqa/model.py) · [Revised planner](traceqa/planner_v2.py) · [Executor](traceqa/graph.py)
 3. **Intervene and repeat.** Remove the final reference-path fact and rerun each system. A graph check excludes alternate one- and two-edge routes to the reference answer after removal. Each recording stores the evidence hash, predictions, and returned plans and citations. [Raw fresh runs](results/fresh.json) · [Evaluation protocol](results/FRESH_PROTOCOL.md)
 
 The task measures reasoning over a supplied subgraph. Full-graph retrieval, longer chains, and aggregation fall outside this evaluation. A valid citation shows what the executor followed. It takes a separate comparison with the question and reference answer to find a valid path that answers the wrong question.
